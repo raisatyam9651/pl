@@ -151,3 +151,258 @@
   opacity: 0.85;
 }
 
+/* ElementsKit Testimonial Slider (Our Happy Patients on service pages) */
+.elementskit-testimonial-slider {
+  position: relative;
+  width: 100%;
+}
+
+.elementskit-testimonial-slider .ekit-main-swiper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.elementskit-testimonial-slider .swiper-wrapper {
+  display: flex;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.elementskit-testimonial-slider .swiper-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 4px;
+}
+
+.elementskit-single-testimonial-slider {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 28px 32px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.elementskit-commentor-bio {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.elementskit-commentor-image.ekit-testimonial--avatar {
+  flex: 0 0 68px;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #e2e8f0;
+}
+
+.elementskit-commentor-image.ekit-testimonial--avatar img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+
+.elementskit-profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.elementskit-author-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.elementskit-author-des {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.elementskit-commentor-content {
+  position: relative;
+}
+
+.elementskit-commentor-content p {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #334155;
+  margin: 0 0 14px;
+}
+
+.elementskit-watermark-icon {
+  display: none;
+}
+
+.elementskit-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.elementskit-stars li {
+  display: inline-flex;
+  line-height: 1;
+}
+
+.elementskit-stars li svg {
+  width: 16px;
+  height: 16px;
+  fill: #f59e0b;
+}
+
+.ekit-slider-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.ekit-slider-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.ekit-slider-btn:hover {
+  background: #000066;
+  border-color: #000066;
+  color: #ffffff;
+}
+
+.ekit-slider-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ekit-slider-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 0;
+  padding: 0;
+  background: #cbd5e1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.ekit-slider-dot.active {
+  background: #000066;
+  transform: scale(1.2);
+}
+
+
+
+/* DPDP Act 2023 Consent Checkbox & Cookie Banner */
+.dpdp-consent-wrap {
+  margin: 12px 0 14px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #334155;
+}
+
+.dpdp-consent-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  cursor: pointer;
+  font-weight: 400;
+}
+
+.dpdp-consent-checkbox {
+  margin-top: 3px;
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #000066;
+}
+
+.dpdp-consent-label a {
+  color: #000066;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.dpdp-cookie-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 999999;
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 14px 20px;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.22);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.dpdp-cookie-banner[hidden] {
+  display: none !important;
+}
+
+.dpdp-cookie-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.dpdp-cookie-text {
+  flex: 1 1 320px;
+  margin: 0;
+}
+
+.dpdp-cookie-text a {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+.dpdp-cookie-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.dpdp-cookie-btn {
+  background: #2563eb;
+  color: #ffffff;
+  border: 0;
+  border-radius: 5px;
+  padding: 8px 18px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.dpdp-cookie-btn:hover {
+  background: #1d4ed8;
+}

