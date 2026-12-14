@@ -482,3 +482,16 @@
   }
 }
 
+/* Hide Scroll-to-Top / Up Arrow */
+#ast-scroll-top,
+.ast-scroll-top-icon,
+.scroll-to-top,
+.back-to-top,
+#scroll-to-top {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+

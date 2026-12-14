@@ -166,6 +166,8 @@
     initAccordions();
     initTestimonialSliders();
     initDpdpBanner();
+    var st = document.getElementById('ast-scroll-top');
+    if (st && st.parentNode) st.parentNode.removeChild(st);
   }
 
   if (document.readyState === 'loading') {
