@@ -406,3 +406,79 @@
 .dpdp-cookie-btn:hover {
   background: #1d4ed8;
 }
+
+/* Floating Glossy Call & WhatsApp Buttons */
+.pl-floating-actions {
+  position: fixed;
+  right: 20px;
+  bottom: 76px;
+  z-index: 99998;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pl-float-btn {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28), inset 0 -3px 6px rgba(0, 0, 0, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pl-float-btn::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 6px;
+  right: 6px;
+  height: 46%;
+  border-radius: 50% 50% 45% 45%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0.12) 100%);
+  pointer-events: none;
+}
+
+.pl-float-btn:hover {
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.34), inset 0 -3px 6px rgba(0, 0, 0, 0.22);
+}
+
+.pl-float-btn svg {
+  position: relative;
+  z-index: 1;
+  width: 28px;
+  height: 28px;
+  fill: #ffffff;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+}
+
+.pl-float-call {
+  background: linear-gradient(180deg, #5ea2ff 0%, #2563eb 52%, #1d4ed8 100%);
+}
+
+.pl-float-whatsapp {
+  background: linear-gradient(180deg, #5ce68a 0%, #22c55e 52%, #15803d 100%);
+}
+
+@media (max-width: 600px) {
+  .pl-floating-actions {
+    right: 14px;
+    bottom: 84px;
+    gap: 10px;
+  }
+  .pl-float-btn {
+    width: 50px;
+    height: 50px;
+  }
+  .pl-float-btn svg {
+    width: 25px;
+    height: 25px;
+  }
+}
+
